@@ -30,4 +30,5 @@ jobs:
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
           ROBO_SALAS: ${{ secrets.ROBO_SALAS }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           PYTHONIOENCODING: utf-8

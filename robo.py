@@ -132,6 +132,45 @@ def decidir(cart, noticias, precos, agora_ms, regras=REGRAS):
     return c, decisoes
 
 
+def brl(v):
+    return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def texto_aviso(d, regras=REGRAS):
+    """Título e mensagem do aviso no celular para uma compra ou venda do robô."""
+    if d["acao"] == "compra":
+        alta = d.get("alta")
+        andou = f" A ação já tinha andado {alta:+.1f}% desde a notícia.".replace(".", ",", 1) if alta is not None else ""
+        return (f"Robô comprou {d['tk']}",
+                f"Comprou {d['qtd']} {d['tk']} a R$ {brl(d['preco'])} (R$ {brl(d['qtd'] * d['preco'])}). "
+                f"Notícia positiva: {d.get('titulo', '')}.{andou} Carteira simulada, dinheiro de mentira.")
+    motivos = dict(noticia_negativa=f"notícia negativa: {d.get('titulo', '')}", stop=f"caiu além do limite de {abs(regras['stop'])}%",
+                   alvo=f"bateu a meta de +{regras['alvo']}%", tempo=f"completou {regras['maxPregoes']} pregões")
+    ret = f"{d['ret']:+.1f}%".replace(".", ",")
+    return (f"Robô vendeu {d['tk']} ({ret})",
+            f"Vendeu {d['qtd']} {d['tk']} a R$ {brl(d['preco'])}. Motivo: {motivos.get(d['motivo'], d['motivo'])}. "
+            f"Carteira simulada, dinheiro de mentira.")
+
+
+def avisar(decisoes, sala):
+    """Manda um aviso no celular (app ntfy) para cada compra ou venda. O tópico fica no segredo NTFY_TOPIC."""
+    topico = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topico:
+        return
+    for d in decisoes:
+        if d["acao"] not in ("compra", "venda"):
+            continue
+        titulo, mensagem = texto_aviso(d)
+        corpo = json.dumps(dict(topic=topico, title=titulo, message=mensagem, tags=["robot"],
+                                click=f"https://rlsdmm.github.io/radar-b3/#{sala}")).encode("utf-8")
+        req = urllib.request.Request("https://ntfy.sh/", data=corpo, headers={"Content-Type": "application/json"})
+        try:
+            urllib.request.urlopen(req, timeout=15).read()
+            print("aviso enviado:", titulo)
+        except Exception as e:  # aviso que falha não impede o robô de gravar a carteira
+            print("aviso falhou:", e)
+
+
 def precos_atuais():
     acoes = ler("dados/acoes") or {}
     precos = {tk: d["preco"] for tk, d in acoes.items() if d.get("preco")}
@@ -174,6 +213,7 @@ def main():
         sys.path.insert(0, str(AQUI))
         from coletar import firebase_db
         firebase_db().reference(caminho).set(cart)
+        avisar(decisoes, sala)
 
 
 if __name__ == "__main__":
