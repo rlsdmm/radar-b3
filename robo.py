@@ -1,8 +1,9 @@
-"""Robô de notícias: joga na carteira simulada das salas do Radar B3 (dinheiro de mentira).
+"""Robôs de notícias: jogam na carteira simulada das salas do Radar B3 (dinheiro de mentira).
 
-Regras (as mesmas para todas as salas, também gravadas na carteira para a página mostrar):
+São dois robôs, com as regras gravadas na carteira para a página mostrar:
 - Compra R$ 600 de uma ação quando entra uma notícia positiva sobre ela no noticias.json,
-  se a ação ainda não subiu mais de 5% desde a notícia e o robô tiver menos de 5 ações.
+  se tiver menos de 5 ações. O cauteloso só compra se a ação ainda não subiu mais de 5%
+  desde a notícia; o apressado compra de qualquer jeito.
 - Vende tudo da ação no que acontecer primeiro: notícia negativa dela, queda de 8% sobre o
   preço pago, alta de 10%, ou 10 pregões desde a compra.
 - Só opera no pregão (dias úteis, 10h às 17h55 em Brasília), pelo último preço coletado.
@@ -20,9 +21,13 @@ import numpy as np
 
 AQUI = Path(__file__).parent
 DB_URL = "https://radar-b3-ibov-default-rtdb.firebaseio.com"
-BOT_ID = "robonoticias01"
 BRT = timezone(timedelta(hours=-3))
 REGRAS = dict(valorCompra=600, maxPosicoes=5, maxAltaNoticia=5, stop=-8, alvo=10, maxPregoes=10, janelaHoras=24)
+# Dois robôs com as mesmas regras, menos uma: o apressado compra mesmo que a ação já tenha subido desde a notícia.
+ROBOS = [
+    dict(id="robonoticias01", tipo="cauteloso", nome="Robô cauteloso", regras=REGRAS),
+    dict(id="robonoticias02", tipo="apressado", nome="Robô apressado", regras={**REGRAS, "maxAltaNoticia": None}),
+]
 
 
 def ler(caminho):
@@ -51,9 +56,13 @@ def ms(iso):
     return int(datetime.fromisoformat(iso).timestamp() * 1000)
 
 
-def nova_carteira(agora_ms):
-    return dict(nome="Robô de notícias", robo=True, inicial=3000, caixa=3000, cdiPct=100, criadaEm=agora_ms,
-                posicoes={}, historico=[], log=[], vistas=[], regras=REGRAS)
+def sem_nulos(d):
+    return {k: v for k, v in d.items() if v is not None}
+
+
+def nova_carteira(agora_ms, robo=ROBOS[0]):
+    return dict(nome=robo["nome"], robo=True, roboTipo=robo["tipo"], inicial=3000, caixa=3000, cdiPct=100, criadaEm=agora_ms,
+                posicoes={}, historico=[], log=[], vistas=[], regras=sem_nulos(robo["regras"]))
 
 
 def decidir(cart, noticias, precos, agora_ms, regras=REGRAS):
@@ -107,7 +116,8 @@ def decidir(cart, noticias, precos, agora_ms, regras=REGRAS):
             registrar(acao="ignorou", motivo="sem_preco", **base)
             continue
         alta = round((preco / n["precoRef"] - 1) * 100, 1) if n.get("precoRef") else None
-        if alta is not None and alta > regras["maxAltaNoticia"]:
+        limite_alta = regras.get("maxAltaNoticia")
+        if alta is not None and limite_alta is not None and alta > limite_alta:
             registrar(acao="ignorou", motivo="ja_subiu", alta=alta, **base)
         elif tk in c["posicoes"]:
             registrar(acao="ignorou", motivo="ja_tem", **base)
@@ -127,7 +137,7 @@ def decidir(cart, noticias, precos, agora_ms, regras=REGRAS):
     c["vistas"] = sorted(v for v in vistas if v in ids_atuais)
     c["log"] = (c["log"] + decisoes)[-60:]
     c["historico"] = c["historico"][-200:]
-    c["regras"] = regras
+    c["regras"] = sem_nulos(regras)
     c["rodouEm"] = agora_ms
     return c, decisoes
 
@@ -136,23 +146,23 @@ def brl(v):
     return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def texto_aviso(d, regras=REGRAS):
+def texto_aviso(d, regras=REGRAS, nome="Robô"):
     """Título e mensagem do aviso no celular para uma compra ou venda do robô."""
     if d["acao"] == "compra":
         alta = d.get("alta")
         andou = f" A ação já tinha andado {alta:+.1f}% desde a notícia.".replace(".", ",", 1) if alta is not None else ""
-        return (f"Robô comprou {d['tk']}",
+        return (f"{nome} comprou {d['tk']}",
                 f"Comprou {d['qtd']} {d['tk']} a R$ {brl(d['preco'])} (R$ {brl(d['qtd'] * d['preco'])}). "
                 f"Notícia positiva: {d.get('titulo', '')}.{andou} Carteira simulada, dinheiro de mentira.")
     motivos = dict(noticia_negativa=f"notícia negativa: {d.get('titulo', '')}", stop=f"caiu além do limite de {abs(regras['stop'])}%",
                    alvo=f"bateu a meta de +{regras['alvo']}%", tempo=f"completou {regras['maxPregoes']} pregões")
     ret = f"{d['ret']:+.1f}%".replace(".", ",")
-    return (f"Robô vendeu {d['tk']} ({ret})",
+    return (f"{nome} vendeu {d['tk']} ({ret})",
             f"Vendeu {d['qtd']} {d['tk']} a R$ {brl(d['preco'])}. Motivo: {motivos.get(d['motivo'], d['motivo'])}. "
             f"Carteira simulada, dinheiro de mentira.")
 
 
-def avisar(decisoes, sala):
+def avisar(decisoes, sala, robo=ROBOS[0]):
     """Manda um aviso no celular (app ntfy) para cada compra ou venda. O tópico fica no segredo NTFY_TOPIC."""
     topico = os.environ.get("NTFY_TOPIC", "").strip()
     if not topico:
@@ -160,7 +170,7 @@ def avisar(decisoes, sala):
     for d in decisoes:
         if d["acao"] not in ("compra", "venda"):
             continue
-        titulo, mensagem = texto_aviso(d)
+        titulo, mensagem = texto_aviso(d, robo["regras"], robo["nome"])
         corpo = json.dumps(dict(topic=topico, title=titulo, message=mensagem, tags=["robot"],
                                 click=f"https://rlsdmm.github.io/radar-b3/#{sala}")).encode("utf-8")
         req = urllib.request.Request("https://ntfy.sh/", data=corpo, headers={"Content-Type": "application/json"})
@@ -193,27 +203,30 @@ def main():
     noticias = json.loads((AQUI / "noticias.json").read_text(encoding="utf-8")).get("itens", [])
     precos = precos_atuais()
     for i, sala in enumerate(salas, 1):
-        caminho = f"salas/{sala}/carteiras/{BOT_ID}"
-        cart = ler(caminho)
-        if cart is None:
-            cart, decisoes = nova_carteira(agora_ms), []
-            print(f"sala {i}: robô criado com R$ 3.000")
-        elif not aberto:
-            print(f"sala {i}: pregão fechado, nada a fazer")
-            continue
-        else:
-            cart, decisoes = decidir(cart, noticias, precos, agora_ms)
-        for d in decisoes:
-            print(f"sala {i}: {d['acao']} {d['tk']} ({d['motivo']})")
-        if not decisoes:
-            print(f"sala {i}: nenhuma operação nesta rodada")
-        if seco:
-            print("(--seco) nada foi gravado")
-            continue
-        sys.path.insert(0, str(AQUI))
-        from coletar import firebase_db
-        firebase_db().reference(caminho).set(cart)
-        avisar(decisoes, sala)
+        for robo in ROBOS:
+            quem = f"sala {i}, {robo['tipo']}"
+            caminho = f"salas/{sala}/carteiras/{robo['id']}"
+            cart = ler(caminho)
+            if cart is None:
+                cart, decisoes = nova_carteira(agora_ms, robo), []
+                print(f"{quem}: robô criado com R$ 3.000")
+            elif not aberto:
+                print(f"{quem}: pregão fechado, nada a fazer")
+                continue
+            else:
+                cart, decisoes = decidir(cart, noticias, precos, agora_ms, robo["regras"])
+                cart["nome"], cart["roboTipo"] = robo["nome"], robo["tipo"]
+            for d in decisoes:
+                print(f"{quem}: {d['acao']} {d['tk']} ({d['motivo']})")
+            if not decisoes:
+                print(f"{quem}: nenhuma operação nesta rodada")
+            if seco:
+                print("(--seco) nada foi gravado")
+                continue
+            sys.path.insert(0, str(AQUI))
+            from coletar import firebase_db
+            firebase_db().reference(caminho).set(cart)
+            avisar(decisoes, sala, robo)
 
 
 if __name__ == "__main__":
