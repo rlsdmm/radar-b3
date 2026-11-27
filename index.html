@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Radar B3</title>
+<meta name="description" content="Ações do Ibovespa filtradas pelos seus critérios, cenário macro e carteira simulada com competição entre amigos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5fa8'/%3E%3Cpath d='M6 22l6-7 5 4 9-10' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: cabeçalho com status de atualização, painel de critérios, tabela ordenável como peça central */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --fg:#14202e; --muted:#5b6878; --line:#dde3ea;
+  --accent:#1f5fa8; --accent-soft:#e3edf8;
+  --good:#1d7a4f; --good-soft:#dff2e7; --warn:#a86a12; --warn-soft:#fbeed6; --bad:#b0392f; --bad-soft:#f8e1de;
+  --display:"Archivo",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f151d; --surface:#161e29; --fg:#e4eaf1; --muted:#93a1b2; --line:#263242;
+  --accent:#6ea8ec; --accent-soft:#1b2b40;
+  --good:#5cc790; --good-soft:#14301f; --warn:#e2a64a; --warn-soft:#33260f; --bad:#ef7d72; --bad-soft:#3a1916; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f151d; --surface:#161e29; --fg:#e4eaf1; --muted:#93a1b2; --line:#263242;
+  --accent:#6ea8ec; --accent-soft:#1b2b40;
+  --good:#5cc790; --good-soft:#14301f; --warn:#e2a64a; --warn-soft:#33260f; --bad:#ef7d72; --bad-soft:#3a1916; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:20px}
+header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end}
+header .t{display:grid;gap:6px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
+.lang button{all:unset;cursor:pointer;font:600 12px var(--mono);letter-spacing:.06em;padding:5px 12px;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--accent);color:var(--surface)}
+.lang button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:64ch;margin:0}
+.sync{display:grid;gap:8px;justify-items:end;min-width:0}
+.btn{font:600 15px var(--body);background:var(--accent);color:var(--surface);border:0;border-radius:10px;padding:10px 18px;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:progress}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent);padding:6px 12px;font-size:13px}
+.btn:focus-visible,.chip:focus-visible,th button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.stamp{font-size:13px;color:var(--muted);text-align:right}
+.stamp b{font-family:var(--mono);font-weight:600;color:var(--fg)}
+.stamp .livebadge{display:inline-block;font:600 10px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--good);background:var(--good-soft);border-radius:999px;padding:1px 7px;margin-left:4px;vertical-align:1px}
+.live{display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--muted);cursor:pointer}
+.live input{accent-color:var(--accent);margin:0}
+.progress{width:260px;max-width:100%;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.msg{font-size:13.5px;border-radius:10px;padding:10px 14px;background:var(--accent-soft);color:var(--fg)}
+.msg.err{background:var(--bad-soft);color:var(--bad)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:14px}
+.crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.crit label{display:grid;gap:6px;font-size:13px;color:var(--muted);min-width:0}
+.crit .val{font:600 14px var(--mono);color:var(--fg)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+select{font:14px var(--body);padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:5px 12px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.count{font-size:13px;color:var(--muted)}
+.tablebox{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{padding-left:14px} th:last-child,td:last-child{padding-right:14px}
+th.l,td.l{text-align:left}
+thead th{background:var(--surface);font:600 12px var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);vertical-align:bottom}
+th button{all:unset;cursor:pointer;display:inline-flex;gap:3px;align-items:center;white-space:normal;line-height:1.25}
+th button:hover{color:var(--fg)}
+th button .arr{font-size:10px;color:var(--accent)}
+th[aria-sort] button{color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--accent-soft)}
+.tk{font-family:var(--mono);font-weight:600;font-size:14px}
+.sec{font-size:12px;color:var(--muted);display:block}
+.mono{font-family:var(--mono);font-size:13.5px}
+.pill{display:inline-block;min-width:38px;text-align:center;font:600 13px var(--mono);padding:2px 8px;border-radius:6px}
+.p-good{background:var(--good-soft);color:var(--good)} .p-warn{background:var(--warn-soft);color:var(--warn)} .p-bad{background:var(--bad-soft);color:var(--bad)}
+.pot{display:inline-flex;align-items:center;gap:8px;justify-content:flex-end}
+.bar{width:56px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.neg{color:var(--bad)} .pos{color:var(--good)}
+td.news{white-space:normal;min-width:160px;max-width:240px;font-size:13px;color:var(--muted)}
+th:first-child,td:first-child{position:sticky;left:0;z-index:1;background:var(--surface);box-shadow:1px 0 0 var(--line)}
+tbody tr:hover td:first-child{background:var(--accent-soft)}
+@media (min-width:721px) and (max-width:1320px){#t th:last-child,#t td.news{display:none} #t th:nth-last-child(2),#t td:nth-last-child(2){padding-right:14px}}
+@media (max-width:720px){
+  .tablebox{background:transparent;border:0;overflow:visible}
+  table,tbody{display:block}
+  thead{display:none}
+  tbody{display:grid;gap:10px}
+  tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+  tbody tr:hover{background:var(--surface)}
+  tbody td{display:grid;gap:2px;padding:0;border:0;text-align:left;white-space:normal;min-width:0}
+  tbody td::before{content:attr(data-label);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+  tbody td:first-child{grid-column:1/-1;padding:0;display:flex;gap:8px;align-items:baseline;position:static;box-shadow:none;background:transparent}
+  tbody td:first-child::before{content:none}
+  tbody td:last-child{padding:0}
+  td.news{grid-column:1/-1;max-width:none;min-width:0}
+  td.scorecell{grid-column:1/-1} .parts{max-width:none}
+  td.news:empty{display:none}
+  .pot{justify-content:flex-start}
+  td.empty{grid-column:1/-1}
+}
+.empty{padding:32px;text-align:center;color:var(--muted)}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.legend div{min-width:0}
+.legend h3{font:700 14px var(--display);margin:0 0 4px}
+.legend p{margin:0;color:var(--muted);font-size:14px}
+.notes{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13.5px}
+.notes ul{margin:0;padding-left:18px;display:grid;gap:4px}
+@media (prefers-reduced-motion: reduce){.progress i{transition:none}}
+.macro{display:grid;gap:16px}
+.macro h2{font:700 20px var(--display);margin:0}
+.macro .sub{font-size:13px;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:2px;min-width:0}
+.kpi .k{font-size:12px;color:var(--muted)}
+.kpi .v{font:600 20px var(--mono);letter-spacing:-.01em}
+.kpi .d{font:12px var(--mono);color:var(--muted)}
+.kpi svg{width:100%;height:28px;display:block;margin-top:4px}
+.kpi svg path.l{fill:none;stroke:var(--accent);stroke-width:1.5}
+.kpi svg path.a{fill:var(--accent-soft);stroke:none}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.box h3{font:700 15px var(--display);margin:0}
+.box ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px}
+.efeitos{display:grid;gap:8px}
+.ef{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:baseline;font-size:14px}
+.ef .m{grid-column:2;font-size:13px;color:var(--muted)}
+.tag{display:inline-block;font:600 11px var(--body);letter-spacing:.03em;text-transform:uppercase;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.t-favoravel{background:var(--good-soft);color:var(--good)} .t-misto{background:var(--warn-soft);color:var(--warn)} .t-desfavoravel{background:var(--bad-soft);color:var(--bad)}
+.t-neutro{background:var(--accent-soft);color:var(--muted)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px;vertical-align:middle}
+.d-favoravel{background:var(--good)} .d-misto{background:var(--warn)} .d-desfavoravel{background:var(--bad)} .d-neutro{background:var(--muted)}
+.fontes{font-size:12.5px;color:var(--muted)} .fontes a{color:var(--accent)}
+.pesos{border-top:1px solid var(--line);padding-top:12px}
+.pesos summary{cursor:pointer;font:600 14px var(--body);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.pesos summary .sub{font-weight:400;font-size:13px;color:var(--muted)}
+.pesos .crit{margin-top:12px}
+.score{display:inline-flex;align-items:center;gap:8px}
+.score b{font:600 14px var(--mono);min-width:24px;text-align:right}
+.score .bar{width:72px;height:8px;border-radius:4px}
+.score .bar i{background:var(--good)}
+.score.mid .bar i{background:var(--warn)} .score.low .bar i{background:var(--bad)}
+.parts{display:block;font-size:11px;color:var(--muted);white-space:normal;max-width:150px;line-height:1.3;margin-top:2px}
+.sim{display:grid;gap:16px}
+.sim h2{font:700 20px var(--display);margin:0}
+.sim .sub{font-size:13px;color:var(--muted);max-width:70ch}
+.simgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.simgrid{grid-template-columns:minmax(0,1fr)}}
+.form{display:grid;gap:10px}
+.form label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+.form input,.form select{font:15px var(--body);padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg);width:100%;box-sizing:border-box}
+.form .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.prev{font-size:13px;color:var(--muted);background:var(--bg);border-radius:8px;padding:10px 12px;display:grid;gap:4px}
+.prev b{color:var(--fg);font-family:var(--mono);font-weight:600}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mini .kpi{background:var(--bg)}
+.vs{font-size:14px;padding:10px 12px;border-radius:8px}
+.vs.win{background:var(--good-soft);color:var(--good)} .vs.lose{background:var(--bad-soft);color:var(--bad)}
+.btn.sm{padding:4px 10px;font-size:13px}
+.btn.danger{background:var(--bad)}
+.hist{font-size:13px;color:var(--muted)} .hist summary{cursor:pointer;font-weight:600;color:var(--fg)}
+.hist ol{margin:8px 0 0;padding-left:18px;display:grid;gap:4px;font-family:var(--mono);font-size:12.5px}
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rank li{display:grid;grid-template-columns:28px 32px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--bg);border-radius:10px;padding:10px 12px}
+.rank li.me{outline:2px solid var(--accent)}
+.rank .pos{font:700 18px var(--display);color:var(--muted);text-align:center}
+.rank li:first-child .pos{color:var(--warn)}
+.rank img{width:32px;height:32px;border-radius:50%}
+.rank .nm{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .nm small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.rank .pc{font:600 16px var(--mono);text-align:right}
+.rank .pc small{display:block;font:400 12px var(--mono);color:var(--muted)}
+.reset{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+
+/* base (o artifact colocava isto sozinho) */
+:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;-webkit-text-size-adjust:100%}
+img{max-width:100%}
+.rank .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 15px var(--display)}
+.linkrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.linkrow input{flex:1 1 220px;min-width:0;font:13px var(--mono);padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.quem{display:flex;flex-wrap:wrap;gap:8px}
+.btn.ghost{background:transparent}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="t">
+      <div class="top">
+        <div class="eyebrow" data-i18n="eyebrow"></div>
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" lang="pt">PT</button><button type="button" data-lang="en" lang="en">EN</button>
+        </div>
+      </div>
+      <h1>Radar B3</h1>
+      <p class="lede" data-i18n="lede"></p>
+    </div>
+    <div class="sync">
+      <div class="stamp" id="stamp" data-i18n="loadingData"></div>
+      <div class="stamp" data-i18n="autoNote"></div>
+    </div>
+  </header>
+
+  <div class="msg" id="msg" hidden></div>
+
+  <section class="macro" aria-labelledby="hMacro">
+    <div><h2 id="hMacro" data-i18n="macroTitle"></h2><div class="sub" id="macroStamp" data-i18n="loadingInd"></div></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="cols">
+      <div class="box"><h3 data-i18n="whatsGoingOn"></h3><ul id="resumo"><li data-i18n="loading"></li></ul><div class="fontes" id="fontes"></div></div>
+      <div class="box"><h3 data-i18n="sectorEffect"></h3><div class="efeitos" id="efeitos"></div>
+        <div class="fontes" data-i18n="sectorNote"></div></div>
+    </div>
+  </section>
+
+  <section class="panel" data-i18n-aria="criteria">
+    <div class="crit">
+      <label for="fQueda"><span><span data-i18n="fQueda"></span> <span class="val" id="vQueda"></span></span>
+        <input type="range" id="fQueda" min="10" max="95" step="5" value="40"></label>
+      <label for="fNota"><span><span data-i18n="fNota"></span> <span class="val" id="vNota"></span></span>
+        <input type="range" id="fNota" min="1" max="5" step="0.1" value="2"></label>
+      <label for="fN"><span><span data-i18n="fN"></span> <span class="val" id="vN"></span></span>
+        <input type="range" id="fN" min="0" max="15" step="1" value="6"></label>
+      <label for="fPos"><span><span data-i18n="fPos1"></span> <span class="val" id="vPos"></span> <span data-i18n="fPos2"></span></span>
+        <input type="range" id="fPos" min="0" max="80" step="5" value="0"></label>
+    </div>
+    <details class="pesos" id="pesosBox">
+      <summary><span data-i18n="weights"></span> <span class="sub" data-i18n="weightsSub"></span></summary>
+      <div class="crit" id="pesos"></div>
+    </details>
+    <div class="chips" id="chips" role="group" data-i18n-aria="bySector"></div>
+    <div class="count" id="count"></div>
+  </section>
+
+  <div class="tablebox">
+    <table id="t">
+      <thead><tr>
+        <th class="l" data-k="tk"><button type="button"><span data-i18n="hStock"></span> <span class="arr"></span></button></th>
+        <th class="l" data-k="score"><button type="button"><span data-i18n="hScore"></span> <span class="arr"></span></button></th>
+        <th data-k="preco"><button type="button"><span data-i18n="hPrice"></span> <span class="arr"></span></button></th>
+        <th data-k="alvo"><button type="button"><span data-i18n="hTarget"></span> <span class="arr"></span></button></th>
+        <th data-k="pot"><button type="button"><span data-i18n="hUpside"></span> <span class="arr"></span></button></th>
+        <th data-k="nota"><button type="button"><span data-i18n="hRating"></span> <span class="arr"></span></button></th>
+        <th data-k="n"><button type="button"><span data-i18n="hAnalysts"></span> <span class="arr"></span></button></th>
+        <th data-k="vol"><button type="button"><span data-i18n="hVol"></span> <span class="arr"></span></button></th>
+        <th data-k="queda"><button type="button"><span data-i18n="hDrop"></span> <span class="arr"></span></button></th>
+        <th data-k="pos3m"><button type="button"><span data-i18n="hPos3m"></span> <span class="arr"></span></button></th>
+        <th data-k="med3m"><button type="button"><span data-i18n="hMed3m"></span> <span class="arr"></span></button></th>
+        <th data-k="pior3m"><button type="button"><span data-i18n="hWorst3m"></span> <span class="arr"></span></button></th>
+        <th class="l" data-i18n="hNews"></th>
+      </tr></thead>
+      <tbody><tr><td colspan="13" class="empty" data-i18n="loadingStocks"></td></tr></tbody>
+    </table>
+  </div>
+
+  <section class="sim" aria-labelledby="hSim">
+    <div><h2 id="hSim" data-i18n="simTitle"></h2>
+      <div class="sub" data-i18n="simSub"></div></div>
+
+    <div class="box" id="salaNova" hidden>
+      <h3 data-i18n="noSalaTitle"></h3>
+      <div class="sub" data-i18n="noSalaSub"></div>
+      <div><button class="btn" type="button" id="criarSala" data-i18n="createRoom"></button></div>
+      <form class="form" id="fEntrar">
+        <label for="eCodigo"><span data-i18n="joinRoom"></span><input id="eCodigo" type="text" autocomplete="off" spellcheck="false"></label>
+        <div><button class="btn ghost" type="submit" data-i18n="join"></button></div>
+      </form>
+    </div>
+
+    <div class="box" id="salaLink" hidden>
+      <div class="linkrow"><span class="sub" data-i18n="roomLink"></span>
+        <input id="linkSala" type="text" readonly aria-label="Link">
+        <button class="btn sm" type="button" id="copiar" data-i18n="copy"></button></div>
+    </div>
+
+    <div class="box" id="quemSou" hidden>
+      <h3 data-i18n="whoAmI"></h3>
+      <div class="quem" id="quemLista"></div>
+    </div>
+
+    <div class="box" id="simNovo" hidden>
+      <h3 data-i18n="createTitle"></h3>
+      <form class="form" id="fNovo">
+        <label for="nNome"><span data-i18n="yourName"></span><input id="nNome" type="text" maxlength="30" autocomplete="nickname"></label>
+        <div class="row">
+          <label for="nValor"><span data-i18n="createAmount"></span><input id="nValor" type="number" min="100" max="3000" step="any" value="3000" inputmode="decimal"></label>
+          <label for="nCdi"><span data-i18n="createCdi"></span><input id="nCdi" type="number" min="50" max="200" step="any" value="100" inputmode="decimal"></label>
+        </div>
+        <span class="sub" data-i18n="createNote"></span>
+        <div><button class="btn" type="submit" data-i18n="createBtn"></button></div>
+      </form>
+    </div>
+
+    <div class="simgrid" id="simMain" hidden>
+      <div class="box">
+        <h3><span data-i18n="result"></span> · <span id="meuNome"></span> <button class="btn sm ghost" type="button" id="renomear" data-i18n="rename"></button></h3>
+        <div class="mini" id="simKpis"></div>
+        <div class="vs" id="simVs"></div>
+      </div>
+      <div class="box">
+        <h3 data-i18n="buy"></h3>
+        <form class="form" id="fCompra">
+          <div class="row">
+            <label for="cAcao"><span data-i18n="hStock"></span><select id="cAcao"></select></label>
+            <label for="cValor"><span data-i18n="amountBRL"></span><input id="cValor" type="number" min="1" step="any" inputmode="decimal"></label>
+          </div>
+          <div class="prev" id="cPrev"></div>
+          <div><button class="btn" type="submit" id="cBtn" data-i18n="buy"></button></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="box" id="rankBox" hidden>
+      <h3 data-i18n="compTitle"></h3>
+      <div class="sub" data-i18n="compSub"></div>
+      <ol class="rank" id="rank"></ol>
+    </div>
+
+    <div class="tablebox" id="posBox" hidden>
+      <table id="pos">
+        <thead><tr><th class="l" data-i18n="hStock"></th><th data-i18n="pQty"></th><th data-i18n="pPaid"></th><th data-i18n="pNow"></th><th data-i18n="pValue"></th><th data-i18n="result"></th><th data-i18n="pSince"></th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div id="simFim" hidden>
+      <details class="hist"><summary data-i18n="history"></summary><ol id="simHist"></ol></details>
+      <div class="reset" style="margin-top:12px">
+        <button class="btn ghost" type="button" id="rBtn" data-i18n="restart"></button>
+        <span id="rConf" hidden><span data-i18n="restartWarn"></span> <button class="btn sm danger" type="button" id="rSim" data-i18n="restartYes"></button> <button class="btn sm ghost" type="button" id="rNao" data-i18n="cancel"></button></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="legend" data-i18n-aria="howToRead">
+    <div><h3 data-i18n="legUpdH"></h3><p data-i18n="legUpd"></p></div>
+    <div><h3 data-i18n="hScore"></h3><p data-i18n="legScore"></p></div>
+    <div><h3 data-i18n="legRatingH"></h3><p data-i18n="legRating"></p></div>
+    <div><h3 data-i18n="leg3mH"></h3><p data-i18n="leg3m"></p></div>
+    <div><h3 data-i18n="legDropH"></h3><p data-i18n="legDrop"></p></div>
+  </section>
+
+  <footer class="notes">
+    <ul>
+      <li data-i18n="foot1"></li>
+      <li data-i18n="foot2"></li>
+      <li data-i18n="foot3"></li>
+    </ul>
+  </footer>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const DB_URL="https://radar-b3-ibov-default-rtdb.firebaseio.com";
+
+// ---- idioma / language ----
+const I18N={
+pt:{
+  eyebrow:"Ibovespa · seus critérios",
+  lede:"As ações do Ibovespa que passam nos critérios que você escolher, com a opinião dos analistas e como cada uma se saiu em janelas de 3 meses nos últimos 3 anos.",
+  autoNote:"Atualiza sozinho: preços a cada 15 min no pregão e coleta completa nos dias úteis às 18h30.",
+  loadingData:"Carregando dados…", loading:"Carregando…", loadingInd:"Carregando indicadores…", loadingStocks:"Carregando as ações…",
+  macroTitle:"Cenário macroeconômico", whatsGoingOn:"O que está acontecendo", sectorEffect:"Efeito nos setores",
+  sectorNote:"Leitura das notícias, não previsão. A bolinha ao lado de cada ação na tabela mostra o efeito no setor dela.",
+  criteria:"Critérios", bySector:"Filtrar por setor", howToRead:"Como ler",
+  fQueda:"Pior queda em 3 anos de até", fNota:"Nota dos analistas até", fN:"Mínimo de analistas", fPos1:"No positivo em pelo menos", fPos2:"das janelas de 3 meses",
+  any:"qualquer", weights:"Pesos da pontuação", weightsSub:"quanto cada fator conta na pontuação de 0 a 100",
+  w0:"não conta", w1:"peso 1", w2:"peso 2", w3:"peso 3",
+  pAn:"Opinião dos analistas", pAnD:"nota baixa e mais analistas", pPot:"Potencial até o alvo", pPotD:"alvo médio acima do preço",
+  pEst:"Estabilidade", pEstD:"menor volatilidade e menor pior queda", pHist:"Histórico de 3 meses", pHistD:"mais janelas no positivo",
+  pCen:"Cenário do setor", pCenD:"efeito do cenário macro",
+  pAnS:"Analistas", pPotS:"Potencial", pEstS:"Estabilidade", pHistS:"Histórico", pCenS:"Cenário",
+  hStock:"Ação", hScore:"Pontuação", hPrice:"Preço", hTarget:"Alvo médio", hUpside:"Potencial", hRating:"Nota", hAnalysts:"Analistas",
+  hVol:"Volatilidade", hDrop:"Pior queda 3a", hPos3m:"3 meses +", hMed3m:"Típico 3m", hWorst3m:"Pior 3m", hNews:"Notícia",
+  all:"Todos", count:"{n} de {t} ações passam nos critérios",
+  noData:"Nenhum dado ainda. A coleta roda sozinha nos dias úteis.",
+  noMatch:"Nenhuma ação passa nesses critérios. Afrouxe algum filtro acima.",
+  outlook:"Cenário {e}", ef_favoravel:"favorável", ef_misto:"misto", ef_neutro:"neutro", ef_desfavoravel:"desfavorável",
+  stampNone:"Sem dados", stampPrices:"Preços", stampAnalysts:"Analistas", liveBadge:"ao vivo",
+  kSelic:"Selic (meta)", kIpca12:"Inflação em 12 meses", kFocusIpca:"Inflação esperada", kFocusSelic:"Selic esperada",
+  kIbov:"Ibovespa", kDolar:"Dólar", kBrent:"Petróleo Brent", kJuros10:"Juros dos EUA (10 anos)",
+  dBC:"Banco Central", dIpcaUntil:"IPCA até {d}", dFocusFor:"Focus, para {a}", dFocusEnd:"Focus, fim de {a}", d1m:"{v}% em 1 mês", pts:"pts",
+  indStamp:"Indicadores de {d} · Banco Central e Yahoo Finance", indNone:"Sem indicadores ainda.", indErr:"Não deu para ler os indicadores.",
+  cenNone:"Sem análise ainda.", cenFrom:"Análise de {d}. Fontes:",
+  legUpdH:"Atualização", legUpd:"Um robô no GitHub busca os preços a cada 15 minutos durante o pregão e, nos dias úteis às 18h30, refaz as contas com 3 anos de histórico e atualiza analistas e indicadores. O texto do cenário é revisto toda sexta.",
+  legScore:"De 0 a 100: compara cada ação com as outras em cada fator e faz a média com os pesos que você escolheu. Abaixo da barra aparece quanto ela fez em cada fator. Resume os dados da página; não diz o que vai subir.",
+  legRatingH:"Nota e alvo", legRating:"Média dos analistas, de 1 (compra forte) a 5 (venda), e o preço-alvo para 12 meses.",
+  leg3mH:"3 meses", leg3m:"\"3 meses +\" é em quantas janelas de 3 meses a ação terminou no positivo. \"Típico\" é o retorno mediano e \"Pior\" a maior perda nessas janelas.",
+  legDropH:"Pior queda", legDrop:"O maior tombo do pico ao fundo em 3 anos, com dividendos já descontados no preço.",
+  foot1:"Dados do Yahoo Finance e do Banco Central. Confira os preços na sua corretora antes de decidir.",
+  foot2:"Desempenho passado não garante resultado futuro. Os filtros mostram o que passa nos seus critérios, não o que vai subir.",
+  foot3:"Esta página organiza dados públicos e não é recomendação de investimento.",
+  simTitle:"Carteira simulada", simSub:"Dinheiro de mentira, preços reais. Compre e venda pelo último preço coletado e veja se você ganharia da caixinha. Nada aqui envolve dinheiro de verdade.",
+  noSalaTitle:"Competição entre amigos", noSalaSub:"Crie uma sala e mande o link para quem vai competir com você. Cada um monta a própria carteira com até R$ 3.000 de mentira.",
+  createRoom:"Criar sala", joinRoom:"Ou cole o link ou o código de uma sala", join:"Entrar", badCode:"Esse link ou código não parece de uma sala do Radar.",
+  roomLink:"Link da sala (mande para quem vai competir):", copy:"Copiar", copied:"Copiado",
+  whoAmI:"Quem é você nesta sala?", imNew:"Sou novo aqui",
+  createTitle:"Criar sua carteira", yourName:"Seu nome", createAmount:"Quanto dinheiro de mentira (R$)", createCdi:"A caixinha rende quanto do CDI (%)",
+  createNote:"Confira no app do seu banco quanto a sua caixinha rende. A comparação usa esse número.", createBtn:"Criar carteira",
+  errName:"Escreva seu nome (até 30 letras).", rename:"Mudar nome", askName:"Seu nome na competição",
+  result:"Resultado", buy:"Comprar", amountBRL:"Valor (R$)",
+  compTitle:"Competição", compSub:"Cada pessoa da sala tem a própria carteira (até R$ 3.000). Ganha quem tiver o maior resultado em %.",
+  pQty:"Qtd", pPaid:"Preço pago", pNow:"Preço atual", pValue:"Valor hoje", pSince:"Desde",
+  history:"Histórico de operações", restart:"Recomeçar carteira", restartWarn:"Isso apaga as posições e o histórico.", restartYes:"Apagar e recomeçar", cancel:"Cancelar",
+  you:"você", rankSub:"começou com {v} em {d} · {n} ação(ões)",
+  sellAll:"Vender tudo", noPos:"Nenhuma ação na carteira. Use o formulário Comprar acima.",
+  kTotal:"Valor total", kTotalD:"começou com {v}", kResult:"Resultado", kInStocks:"Em ações", kInStocksD:"{n} posição(ões)", kCash:"Dinheiro livre", kCashD:"disponível para comprar",
+  vsWait:"Comparação com a caixinha aparece quando os indicadores carregarem.",
+  vsText:"Se tivesse deixado {i} na caixinha ({p}% do CDI), teria ~{c}. Você está {w} da caixinha por {d}. Valores sem imposto.", winning:"ganhando", losing:"perdendo",
+  histBuy:"Comprou", histSell:"Vendeu", histLine:"{d} · {a} {q} {tk} a {p} = {t}", noOps:"Nenhuma operação ainda.",
+  pickStock:"Escolha a ação e o valor.", prevBuy:"{q} ação(ões) a <b>{p}</b> = <b>{t}</b>", leftover:" (sobram {v})",
+  tooLittle:"Esse valor não compra nem 1 ação. Uma {tk} custa <b>{p}</b>.", onlyCash:"Você só tem {v} livre.",
+  past3m:"No passado, em 3 meses: típico <b>{m}%</b> ({mr}), pior <b>{w}%</b> ({wr}).", cdi3m:"Na caixinha, 3 meses renderiam cerca de <b>{v}</b>.",
+  errRange:"Escolha um valor entre R$ 100 e R$ 3.000.", errCdi:"Informe quanto do CDI a caixinha rende, por exemplo 100.",
+  created:"Carteira criada com {v} de mentira.", bought:"Comprou {q} {tk} por {v} (de mentira).", sold:"Vendeu {q} {tk} por {v}: {r} nessa ação.",
+  errSave:"Não deu para salvar a carteira ({c}). Tente de novo.", deleted:"Carteira apagada. Crie uma nova abaixo.", errDelete:"Não deu para apagar ({c}).",
+  noDb:"Não deu para carregar os dados. Verifique sua conexão e recarregue.", errRead:"Não deu para ler os dados ({c}). Recarregue a página."
+},
+en:{
+  eyebrow:"Ibovespa · your criteria",
+  lede:"The Ibovespa stocks that pass the criteria you choose, with analyst opinions and how each one did over 3-month windows in the last 3 years.",
+  autoNote:"Updates by itself: prices every 15 min during trading and a full collection on weekdays at 6:30 pm (Brasília).",
+  loadingData:"Loading data…", loading:"Loading…", loadingInd:"Loading indicators…", loadingStocks:"Loading stocks…",
+  macroTitle:"Macroeconomic outlook", whatsGoingOn:"What's going on", sectorEffect:"Effect on sectors",
+  sectorNote:"A reading of the news, not a forecast. The dot next to each stock in the table shows the effect on its sector.",
+  criteria:"Criteria", bySector:"Filter by sector", howToRead:"How to read",
+  fQueda:"Worst 3-year drop up to", fNota:"Analyst rating up to", fN:"Minimum analysts", fPos1:"Positive in at least", fPos2:"of 3-month windows",
+  any:"any", weights:"Score weights", weightsSub:"how much each factor counts in the 0 to 100 score",
+  w0:"ignored", w1:"weight 1", w2:"weight 2", w3:"weight 3",
+  pAn:"Analyst opinion", pAnD:"low rating and more analysts", pPot:"Upside to target", pPotD:"average target above price",
+  pEst:"Stability", pEstD:"lower volatility and smaller worst drop", pHist:"3-month track record", pHistD:"more positive windows",
+  pCen:"Sector outlook", pCenD:"effect of the macro outlook",
+  pAnS:"Analysts", pPotS:"Upside", pEstS:"Stability", pHistS:"Track", pCenS:"Outlook",
+  hStock:"Stock", hScore:"Score", hPrice:"Price", hTarget:"Avg target", hUpside:"Upside", hRating:"Rating", hAnalysts:"Analysts",
+  hVol:"Volatility", hDrop:"Worst drop 3y", hPos3m:"3 months +", hMed3m:"Typical 3m", hWorst3m:"Worst 3m", hNews:"News",
+  all:"All", count:"{n} of {t} stocks pass the criteria",
+  noData:"No data yet. Collection runs by itself on weekdays.",
+  noMatch:"No stock passes these criteria. Loosen one of the filters above.",
+  outlook:"Outlook: {e}", ef_favoravel:"favorable", ef_misto:"mixed", ef_neutro:"neutral", ef_desfavoravel:"unfavorable",
+  stampNone:"No data", stampPrices:"Prices", stampAnalysts:"Analysts", liveBadge:"live",
+  kSelic:"Selic (policy rate)", kIpca12:"12-month inflation", kFocusIpca:"Expected inflation", kFocusSelic:"Expected Selic",
+  kIbov:"Ibovespa", kDolar:"US dollar", kBrent:"Brent crude", kJuros10:"US 10-year yield",
+  dBC:"Central Bank of Brazil", dIpcaUntil:"IPCA through {d}", dFocusFor:"Focus survey, for {a}", dFocusEnd:"Focus survey, end of {a}", d1m:"{v}% in 1 month", pts:"pts",
+  indStamp:"Indicators from {d} · Central Bank of Brazil and Yahoo Finance", indNone:"No indicators yet.", indErr:"Could not read the indicators.",
+  cenNone:"No analysis yet.", cenFrom:"Analysis from {d}. Sources (in Portuguese):",
+  legUpdH:"Updates", legUpd:"A bot on GitHub fetches prices every 15 minutes during trading and, on weekdays at 6:30 pm, redoes the math with 3 years of history and updates analysts and indicators. The outlook text is reviewed every Friday.",
+  legScore:"From 0 to 100: compares each stock with the others on each factor and averages them with the weights you chose. Below the bar you see how it did on each factor. It summarizes the page's data; it does not say what will go up.",
+  legRatingH:"Rating and target", legRating:"Average analyst rating, from 1 (strong buy) to 5 (sell), and the 12-month price target.",
+  leg3mH:"3 months", leg3m:"\"3 months +\" is the share of 3-month windows in which the stock ended positive. \"Typical\" is the median return and \"Worst\" the biggest loss in those windows.",
+  legDropH:"Worst drop", legDrop:"The biggest peak-to-trough fall in 3 years, with dividends already adjusted in the price.",
+  foot1:"Data from Yahoo Finance and the Central Bank of Brazil. Check prices with your broker before deciding.",
+  foot2:"Past performance does not guarantee future results. The filters show what passes your criteria, not what will go up.",
+  foot3:"This page organizes public data and is not investment advice.",
+  simTitle:"Paper portfolio", simSub:"Fake money, real prices. Buy and sell at the last collected price and see if you would beat a savings account that pays a share of Brazil's CDI rate. No real money is involved.",
+  noSalaTitle:"Competition among friends", noSalaSub:"Create a room and send the link to whoever will compete with you. Each person builds their own portfolio with up to R$ 3,000 of fake money.",
+  createRoom:"Create room", joinRoom:"Or paste a room link or code", join:"Join", badCode:"That link or code does not look like a Radar room.",
+  roomLink:"Room link (send it to whoever will compete):", copy:"Copy", copied:"Copied",
+  whoAmI:"Who are you in this room?", imNew:"I'm new here",
+  createTitle:"Create your portfolio", yourName:"Your name", createAmount:"How much fake money (R$)", createCdi:"Your savings account pays what % of CDI",
+  createNote:"CDI is Brazil's interbank rate; most Brazilian savings accounts pay a percentage of it. The comparison uses this number.", createBtn:"Create portfolio",
+  errName:"Write your name (up to 30 letters).", rename:"Rename", askName:"Your name in the competition",
+  result:"Result", buy:"Buy", amountBRL:"Amount (R$)",
+  compTitle:"Competition", compSub:"Each person in the room has their own portfolio (up to R$ 3,000). Highest % return wins.",
+  pQty:"Qty", pPaid:"Price paid", pNow:"Current price", pValue:"Value today", pSince:"Since",
+  history:"Trade history", restart:"Restart portfolio", restartWarn:"This deletes your positions and history.", restartYes:"Delete and restart", cancel:"Cancel",
+  you:"you", rankSub:"started with {v} on {d} · {n} stock(s)",
+  sellAll:"Sell all", noPos:"No stocks in the portfolio. Use the Buy form above.",
+  kTotal:"Total value", kTotalD:"started with {v}", kResult:"Result", kInStocks:"In stocks", kInStocksD:"{n} position(s)", kCash:"Cash", kCashD:"available to buy",
+  vsWait:"The savings comparison appears when the indicators load.",
+  vsText:"Had you kept {i} in savings ({p}% of CDI), you would have ~{c}. You are {w} savings by {d}. Before taxes.", winning:"beating", losing:"losing to",
+  histBuy:"Bought", histSell:"Sold", histLine:"{d} · {a} {q} {tk} at {p} = {t}", noOps:"No trades yet.",
+  pickStock:"Choose the stock and the amount.", prevBuy:"{q} share(s) at <b>{p}</b> = <b>{t}</b>", leftover:" ({v} left over)",
+  tooLittle:"That amount does not buy even 1 share. One {tk} costs <b>{p}</b>.", onlyCash:"You only have {v} in cash.",
+  past3m:"In the past, over 3 months: typical <b>{m}%</b> ({mr}), worst <b>{w}%</b> ({wr}).", cdi3m:"In savings, 3 months would earn about <b>{v}</b>.",
+  errRange:"Choose an amount between R$ 100 and R$ 3,000.", errCdi:"Enter what % of CDI your savings pays, for example 100.",
+  created:"Portfolio created with {v} of fake money.", bought:"Bought {q} {tk} for {v} (fake money).", sold:"Sold {q} {tk} for {v}: {r} on this stock.",
+  errSave:"Could not save the portfolio ({c}). Try again.", deleted:"Portfolio deleted. Create a new one below.", errDelete:"Could not delete ({c}).",
+  noDb:"Could not load the data. Check your connection and reload.", errRead:"Could not read the data ({c}). Reload the page."
+}};
+const SETOR_EN={"Banco":"Banks","Seguros":"Insurance","Petróleo e gás":"Oil & gas","Mineração e siderurgia":"Mining & steel","Papel e celulose":"Pulp & paper",
+  "Energia":"Utilities (power)","Saneamento":"Water & sanitation","Indústria":"Industrials","Shopping":"Shopping malls","Saúde":"Healthcare",
+  "Varejo e consumo":"Retail & consumer","Alimentos e agro":"Food & agribusiness","Telecom e tecnologia":"Telecom & tech","Construção":"Homebuilders",
+  "Transporte e logística":"Transport & logistics","Educação":"Education"};
+let LANG=(()=>{try{const s=localStorage.getItem("radar.lang");if(s==="pt"||s==="en")return s}catch(e){}
+  return (navigator.languages||[navigator.language||"pt"]).some(l=>/^pt/i.test(l))?"pt":"en"})();
+let LOC=LANG==="pt"?"pt-BR":"en-US";
+function t(k,v){let s=(I18N[LANG][k]??I18N.pt[k]??k);if(v)for(const x in v)s=s.split("{"+x+"}").join(v[x]);return s}
+const setorNome=s=>LANG==="en"?(SETOR_EN[s]||s):s;
+const loc=(o,campo)=>LANG==="en"&&o&&o[campo+"_en"]?o[campo+"_en"]:(o&&o[campo]);
+function aplicarTextos(){
+  document.documentElement.lang=LANG==="pt"?"pt-BR":"en";
+  document.querySelectorAll("[data-i18n]").forEach(el=>el.textContent=t(el.dataset.i18n));
+  document.querySelectorAll("[data-i18n-aria]").forEach(el=>el.setAttribute("aria-label",t(el.dataset.i18nAria)));
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===LANG));
+}
+function mudarIdioma(l){
+  if(l===LANG)return; LANG=l; LOC=l==="pt"?"pt-BR":"en-US";
+  try{localStorage.setItem("radar.lang",l)}catch(e){}
+  aplicarTextos(); montarPesos(); chips(); stamp(); render(); renderSim(); renderIndicadores(ULT_IND); renderCenario(ULT_CEN);
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>mudarIdioma(b.dataset.lang)));
+
+let RAW=[], ROWS=[], AOVIVO=null, fdb=null, key="score", dir=-1, setor="__all", EF={}, ULT_IND=null, ULT_CEN=null, CARREGOU=false;
+const brl=v=>v==null?"—":v.toLocaleString(LOC,{minimumFractionDigits:2,maximumFractionDigits:2});
+const dec=v=>v==null?"—":v.toLocaleString(LOC,{minimumFractionDigits:1,maximumFractionDigits:1});
+const dec2=v=>v==null?"—":v.toLocaleString(LOC,{minimumFractionDigits:2,maximumFractionDigits:2});
+const quando=ms=>ms?new Date(ms).toLocaleString(LOC,{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"}):"—";
+const dia=ms=>new Date(ms).toLocaleDateString(LOC);
+const notaCls=v=>v==null?"":v<=1.5?"p-good":v<=2.5?"p-warn":"p-bad";
+const posCls=v=>v>=65?"p-good":v>=55?"p-warn":"p-bad";
+function msg(text,err){const m=$("msg");m.textContent=text;m.className="msg"+(err?" err":"");m.hidden=!text}
+
+// ---- cenário macro ----
+const KPI=[
+  ["selic","kSelic",v=>dec2(v.valor)+"%",v=>t("dBC")],
+  ["ipca12","kIpca12",v=>dec2(v.valor)+"%",v=>t("dIpcaUntil",{d:(v.data||"").slice(3)})],
+  ["focusIpca","kFocusIpca",v=>dec2(v.valor)+"%",v=>t("dFocusFor",{a:v.ano})],
+  ["focusSelic","kFocusSelic",v=>dec2(v.valor)+"%",v=>t("dFocusEnd",{a:v.ano})],
+  ["ibov","kIbov",v=>Math.round(v.valor).toLocaleString(LOC)+" "+t("pts"),v=>varTxt(v.var1m)],
+  ["dolar","kDolar",v=>"R$ "+dec2(v.valor),v=>varTxt(v.var1m)],
+  ["brent","kBrent",v=>"US$ "+dec2(v.valor),v=>varTxt(v.var1m)],
+  ["juros10","kJuros10",v=>dec2(v.valor)+"%",v=>varTxt(v.var1m)],
+];
+function varTxt(v){return v==null?"":t("d1m",{v:(v>0?"+":"")+dec(v)})}
+function spark(s){
+  if(!s||s.length<2)return"";const W=150,H=28,mn=Math.min(...s),mx=Math.max(...s),k=mx-mn||1;
+  const pts=s.map((v,i)=>[i/(s.length-1)*W,H-2-(v-mn)/k*(H-4)]);
+  const d=pts.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><path class="a" d="${d}L${W} ${H}L0 ${H}Z"/><path class="l" d="${d}"/></svg>`;
+}
+let SELIC=null;
+function renderIndicadores(doc){
+  ULT_IND=doc;
+  const it=doc&&doc.itens||{};
+  if(it.selic&&SELIC!==it.selic.valor){SELIC=it.selic.valor;renderSim()}
+  $("kpis").innerHTML=KPI.filter(([k])=>it[k]).map(([k,nome,fv,fd])=>`<div class="kpi"><span class="k">${t(nome)}</span><span class="v">${fv(it[k])}</span><span class="d">${esc(fd(it[k]))}</span>${spark(it[k].serie)}</div>`).join("");
+  $("macroStamp").textContent=doc&&doc.em?t("indStamp",{d:quando(doc.em)}):(CARREGOU?t("indNone"):t("loadingInd"));
+}
+function renderCenario(c){
+  ULT_CEN=c;
+  if(!c){$("resumo").innerHTML=`<li>${esc(CARREGOU?t("cenNone"):t("loading"))}</li>`;$("efeitos").textContent="";return}
+  const resumo=LANG==="en"&&c.resumo_en?c.resumo_en:c.resumo;
+  $("resumo").innerHTML=(resumo||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+  $("fontes").innerHTML=esc(t("cenFrom",{d:c.atualizadoEm}))+" "+(c.fontes||[]).filter(f=>/^https:\/\//.test(f.url)).map(f=>`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nome)}</a>`).join(", ");
+  const ordem={favoravel:0,misto:1,neutro:2,desfavoravel:3};
+  EF={};(c.setores||[]).forEach(s=>EF[s.setor]=s.efeito);
+  $("efeitos").innerHTML=[...(c.setores||[])].sort((a,b)=>ordem[a.efeito]-ordem[b.efeito]).map(s=>`<div class="ef"><span class="tag t-${esc(s.efeito)}">${esc(t("ef_"+s.efeito))}</span><b>${esc(setorNome(s.setor))}</b><span class="m">${esc(loc(s,"motivo"))}</span></div>`).join("");
+  render();
+}
+
+// ---- critérios ----
+const F={fQueda:["vQueda",v=>v+"%"],fNota:["vNota",v=>v>=5?t("any"):dec(+v)],fN:["vN",v=>v],fPos:["vPos",v=>v+"%"]};
+for(const id in F){const el=$(id);try{const s=localStorage.getItem("radar."+id);if(s!=null)el.value=s}catch(e){}
+  el.addEventListener("input",()=>{try{localStorage.setItem("radar."+id,el.value)}catch(e){}render()})}
+
+// ---- pontuação ----
+const PESOS=["pAn","pPot","pEst","pHist","pCen"];
+const W={};
+PESOS.forEach(id=>{let v=1;try{const s=localStorage.getItem("radar."+id);if(s!=null)v=+s}catch(e){}W[id]=v});
+function montarPesos(){
+  $("pesos").innerHTML="";
+  PESOS.forEach(id=>{
+    const l=document.createElement("label");l.htmlFor=id;
+    l.innerHTML=`<span>${esc(t(id))} <span class="val" id="v_${id}"></span></span><input type="range" id="${id}" min="0" max="3" step="1" value="${W[id]}"><span>${esc(t(id+"D"))}</span>`;
+    $("pesos").appendChild(l);
+    const el=l.querySelector("input");el.addEventListener("input",()=>{W[id]=+el.value;try{localStorage.setItem("radar."+id,el.value)}catch(e){}render()});
+  });
+}
+function pct(rows,f){ // posição relativa 0..1 entre todas as ações (1 = melhor)
+  const vals=rows.map(f).filter(v=>v!=null).sort((a,b)=>a-b), n=vals.length;
+  return v=>{if(v==null||n<2)return null;let lo=0;while(lo<n&&vals[lo]<v)lo++;let hi=lo;while(hi<n&&vals[hi]===v)hi++;return((lo+hi-1)/2)/(n-1)};
+}
+function pontuar(rows){
+  const cenV={favoravel:1,misto:.5,neutro:.5,desfavoravel:0};
+  const pNota=pct(rows,r=>r.nota!=null&&(r.n||0)>=3?-r.nota:null), pPot=pct(rows,r=>r.pot),
+    pVol=pct(rows,r=>-r.vol), pQ=pct(rows,r=>r.queda), pH=pct(rows,r=>r.pos3m);
+  rows.forEach(r=>{
+    const est=[pVol(-r.vol),pQ(r.queda)].filter(v=>v!=null);
+    const c={pAn:pNota(r.nota!=null&&(r.n||0)>=3?-r.nota:null),pPot:pPot(r.pot),pEst:est.length?est.reduce((a,b)=>a+b)/est.length:null,
+      pHist:pH(r.pos3m),pCen:EF[r.setor]!=null?cenV[EF[r.setor]]:null};
+    let s=0,w=0;for(const k in c)if(c[k]!=null&&W[k]){s+=c[k]*W[k];w+=W[k]}
+    r.score=w?Math.round(s/w*100):null; r.parts=c;
+  });
+}
+document.querySelectorAll("th[data-k] button").forEach(b=>b.addEventListener("click",()=>{
+  const k=b.parentElement.dataset.k; if(key===k)dir=-dir; else{key=k;dir=1}; render()}));
+
+function chips(){
+  const secs=[...new Set(ROWS.map(r=>r.setor))].sort((a,b)=>setorNome(a).localeCompare(setorNome(b),LOC));
+  $("chips").innerHTML="";
+  ["__all",...secs].forEach(s=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=s==="__all"?t("all"):setorNome(s);
+    b.setAttribute("aria-pressed",s===setor);b.onclick=()=>{setor=s;chips();render()};$("chips").appendChild(b)});
+}
+
+function render(){
+  for(const id in F){const[v,f]=F[id];$(v).textContent=f($(id).value)}
+  const q=-$("fQueda").value, nota=+$("fNota").value, nmin=+$("fN").value, pos=+$("fPos").value;
+  PESOS.forEach(id=>{const el=$("v_"+id);if(el)el.textContent=t("w"+W[id])});
+  const todas=ROWS.map(r=>({...r,pot:r.alvo&&r.preco?(r.alvo/r.preco-1)*100:null}));
+  pontuar(todas);
+  let rows=todas
+    .filter(r=>r.queda>=q && (nota>=5||(r.nota!=null&&r.nota<=nota)) && (r.n||0)>=nmin && r.pos3m>=pos && (setor==="__all"||r.setor===setor));
+  rows.sort((a,b)=>{const x=a[key],y=b[key];if(x==null)return 1;if(y==null)return -1;return(x>y?1:x<y?-1:0)*dir});
+  document.querySelectorAll("#t th").forEach(th=>{const a=th.querySelector(".arr");
+    if(th.dataset.k===key){th.setAttribute("aria-sort",dir>0?"ascending":"descending");if(a)a.textContent=dir>0?"▲":"▼"}
+    else{th.removeAttribute("aria-sort");if(a)a.textContent=""}});
+  $("count").textContent=t("count",{n:rows.length,t:ROWS.length});
+  const tb=document.querySelector("#t tbody");
+  if(!ROWS.length){tb.innerHTML=`<tr><td colspan="13" class="empty">${esc(CARREGOU?t("noData"):t("loadingStocks"))}</td></tr>`;return}
+  if(!rows.length){tb.innerHTML=`<tr><td colspan="13" class="empty">${esc(t("noMatch"))}</td></tr>`;return}
+  const L=k=>esc(t(k));
+  tb.innerHTML=rows.map(r=>`<tr>
+    <td class="l"><span class="tk">${esc(r.tk)}</span><span class="sec">${EF[r.setor]?`<span class="dot d-${EF[r.setor]}" title="${esc(t("outlook",{e:t("ef_"+EF[r.setor])}))}"></span>`:""}${esc(setorNome(r.setor))}</span></td>
+    <td class="l scorecell" data-label="${L("hScore")}">${r.score==null?"—":`<span class="score ${r.score>=60?"":r.score>=40?"mid":"low"}"><b>${r.score}</b><span class="bar" aria-hidden="true"><i style="width:${r.score}%"></i></span></span><span class="parts">${PESOS.filter(k=>W[k]&&r.parts[k]!=null).map(k=>esc(t(k+"S"))+" "+Math.round(r.parts[k]*100)).join(" · ")}</span>`}</td>
+    <td class="mono" data-label="${L("hPrice")}">${brl(r.preco)}</td>
+    <td class="mono" data-label="${L("hTarget")}">${brl(r.alvo)}</td>
+    <td data-label="${L("hUpside")}">${r.pot==null?"—":`<span class="pot"><span class="mono ${r.pot<0?"neg":""}">${r.pot>0?"+":""}${Math.round(r.pot)}%</span><span class="bar" aria-hidden="true"><i style="width:${Math.max(0,Math.min(100,r.pot))}%"></i></span></span>`}</td>
+    <td data-label="${L("hRating")}"><span>${r.nota==null?"—":`<span class="pill ${notaCls(r.nota)}">${dec(r.nota)}</span>`}</span></td>
+    <td class="mono" data-label="${L("hAnalysts")}">${r.n??"—"}</td>
+    <td class="mono" data-label="${L("hVol")}">${dec(r.vol)}%</td>
+    <td class="mono neg" data-label="${L("hDrop")}">${dec(r.queda)}%</td>
+    <td data-label="${L("hPos3m")}"><span><span class="pill ${posCls(r.pos3m)}">${Math.round(r.pos3m)}%</span></span></td>
+    <td class="mono ${r.med3m<0?"neg":"pos"}" data-label="${L("hMed3m")}">${r.med3m>0?"+":""}${dec(r.med3m)}%</td>
+    <td class="mono neg" data-label="${L("hWorst3m")}">${dec(r.pior3m)}%</td>
+    <td class="l news">${esc(loc(r,"noticia")||"")}</td></tr>`).join("");
+}
+
+function pregao(d){ // dia útil, 10h às 18h no horário de São Paulo
+  const sp=new Date(d.toLocaleString("en-US",{timeZone:"America/Sao_Paulo"})), h=sp.getHours()+sp.getMinutes()/60, w=sp.getDay();
+  return w>=1&&w<=5&&h>=10&&h<18;
+}
+function juntar(){ // o preço ao vivo vale quando é mais novo que a última coleta completa da ação
+  ROWS=RAW.map(r=>{const p=AOVIVO&&AOVIVO.p&&AOVIVO.p[r.tk];return p&&AOVIVO.em>(r.precosEm||0)?{...r,preco:p}:r});
+}
+function stamp(){
+  if(!ROWS.length){$("stamp").textContent=CARREGOU?t("stampNone"):t("loadingData");return}
+  const p0=Math.max(...RAW.map(r=>r.precosEm||0)), a=Math.max(...ROWS.map(r=>r.analistasEm||0));
+  const vivo=AOVIVO&&AOVIVO.em>p0, p=vivo?AOVIVO.em:p0;
+  $("stamp").innerHTML=`${esc(t("stampPrices"))}: <b>${quando(p)}</b>${vivo&&pregao(new Date(p))&&Date.now()-p<40*60e3?`<span class="livebadge">${esc(t("liveBadge"))}</span>`:""}<br>${esc(t("stampAnalysts"))}: <b>${quando(a)}</b>`;
+}
+
+// ---- sala e carteira simulada ----
+const SALA_RE=/^[a-z0-9]{10,40}$/;
+let SALA=null, PID=null, CART=null, CARTS={}, salvando=false, salaRef=null;
+const LIMITE=3000;
+const novoCodigo=n=>{const a="abcdefghijkmnpqrstuvwxyz23456789";const r=crypto.getRandomValues(new Uint8Array(n));return[...r].map(x=>a[x%a.length]).join("")};
+const pidKey=()=>"radar.pid."+SALA;
+function lerPid(){try{return localStorage.getItem(pidKey())}catch(e){return null}}
+function gravarPid(p){try{p?localStorage.setItem(pidKey(),p):localStorage.removeItem(pidKey())}catch(e){}}
+const R$=v=>"R$ "+brl(v);
+const sinal=v=>(v>0?"+":v<0?"−":"")+"R$ "+brl(Math.abs(v));
+const precoDe=tk=>{const r=ROWS.find(x=>x.tk===tk);return r?r.preco:null};
+function caixinha(c){
+  if(!c||SELIC==null)return null;
+  const dias=Math.max(0,(Date.now()-c.criadaEm)/864e5), taxa=(SELIC-0.1)/100*(c.cdiPct/100);
+  return c.inicial*Math.pow(1+taxa,dias/365);
+}
+async function salvar(novo){
+  if(!salaRef||!PID||salvando)return false; salvando=true;
+  try{await salaRef.child("carteiras/"+PID).set(novo);return true}
+  catch(e){msg(t("errSave",{c:e&&e.code||e&&e.message||"error"}),true);return false}
+  finally{salvando=false}
+}
+function totalDe(c){
+  let v=c.caixa||0;for(const[tk,p]of Object.entries(c.posicoes||{}))v+=p.qtd*(precoDe(tk)??p.custo/p.qtd);return v;
+}
+function cor(s){let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))%360;return`hsl(${h} 55% 45%)`}
+function renderRank(){
+  const ids=Object.keys(CARTS);
+  $("rankBox").hidden=!SALA||!ids.length;
+  if(!ids.length)return;
+  const lista=ids.map(id=>{const c=CARTS[id],tt=totalDe(c);return{id,c,t:tt,pct:(tt/c.inicial-1)*100}}).sort((a,b)=>b.pct-a.pct);
+  const ol=$("rank");ol.innerHTML="";
+  lista.forEach((x,i)=>{
+    const li=document.createElement("li");if(x.id===PID)li.className="me";
+    const pos=document.createElement("span");pos.className="pos";pos.textContent=i+1;
+    const av=document.createElement("span");av.className="av";av.style.background=cor(x.id);av.textContent=(x.c.nome||"?").trim().charAt(0).toUpperCase();
+    const nm=document.createElement("span");nm.className="nm";nm.textContent=(x.c.nome||"?")+(x.id===PID?` (${t("you")})`:"");
+    const sm=document.createElement("small");sm.textContent=t("rankSub",{v:R$(x.c.inicial),d:dia(x.c.criadaEm),n:Object.keys(x.c.posicoes||{}).length});nm.appendChild(sm);
+    const pc=document.createElement("span");pc.className="pc "+(x.pct<0?"neg":"pos");pc.textContent=(x.pct>=0?"+":"")+dec(x.pct)+"%";
+    const s2=document.createElement("small");s2.textContent=sinal(x.t-x.c.inicial);pc.appendChild(s2);
+    li.append(pos,av,nm,pc);ol.appendChild(li);
+  });
+}
+let ESCOLHER_NOVO=false;
+function renderSim(){
+  $("salaNova").hidden=!!SALA;
+  $("salaLink").hidden=!SALA;
+  if(SALA)$("linkSala").value=location.origin+location.pathname+"#"+SALA;
+  renderRank();
+  const outros=Object.keys(CARTS).filter(id=>id!==PID);
+  const semPid=SALA&&CARTS_OK&&!CART;
+  $("quemSou").hidden=!(semPid&&outros.length&&!ESCOLHER_NOVO);
+  if(!$("quemSou").hidden){
+    const box=$("quemLista");box.innerHTML="";
+    outros.forEach(id=>{const b=document.createElement("button");b.type="button";b.className="btn ghost";b.textContent=CARTS[id].nome||"?";
+      b.onclick=()=>{PID=id;gravarPid(id);CART=CARTS[id];renderSim()};box.appendChild(b)});
+    const n=document.createElement("button");n.type="button";n.className="btn";n.textContent=t("imNew");n.onclick=()=>{ESCOLHER_NOVO=true;renderSim()};box.appendChild(n);
+  }
+  $("simNovo").hidden=!(semPid&&(!outros.length||ESCOLHER_NOVO));
+  ["simMain","posBox","simFim"].forEach(id=>$(id).hidden=!CART);
+  if(!CART)return;
+  $("meuNome").textContent=CART.nome||"";
+  const pos=Object.entries(CART.posicoes||{});
+  let valorPos=0;
+  const L=k=>esc(t(k));
+  const linhas=pos.map(([tk,p])=>{const pr=precoDe(tk)??p.custo/p.qtd, v=p.qtd*pr, res=v-p.custo;valorPos+=v;
+    return`<tr><td class="l"><span class="tk">${esc(tk)}</span></td><td class="mono" data-label="${L("pQty")}">${p.qtd}</td>
+      <td class="mono" data-label="${L("pPaid")}">${brl(p.custo/p.qtd)}</td><td class="mono" data-label="${L("pNow")}">${brl(pr)}</td>
+      <td class="mono" data-label="${L("pValue")}">${brl(v)}</td>
+      <td class="mono ${res<0?"neg":"pos"}" data-label="${L("result")}">${sinal(res)} (${res>=0?"+":""}${dec(res/p.custo*100)}%)</td>
+      <td class="mono" data-label="${L("pSince")}">${dia(p.desde)}</td>
+      <td data-label=""><button class="btn sm ghost" type="button" data-vender="${esc(tk)}">${L("sellAll")}</button></td></tr>`});
+  $("pos").querySelector("tbody").innerHTML=linhas.join("")||`<tr><td colspan="8" class="empty">${L("noPos")}</td></tr>`;
+  const total=CART.caixa+valorPos, res=total-CART.inicial, cx=caixinha(CART);
+  $("simKpis").innerHTML=[
+    [t("kTotal"),R$(total),t("kTotalD",{v:R$(CART.inicial)})],
+    [t("kResult"),sinal(res),(res>=0?"+":"")+dec(res/CART.inicial*100)+"%"],
+    [t("kInStocks"),R$(valorPos),t("kInStocksD",{n:pos.length})],
+    [t("kCash"),R$(CART.caixa),t("kCashD")],
+  ].map(([k,v,d])=>`<div class="kpi"><span class="k">${esc(k)}</span><span class="v">${v}</span><span class="d">${esc(d)}</span></div>`).join("");
+  const vs=$("simVs");
+  if(cx==null){vs.className="vs";vs.textContent=t("vsWait")}
+  else{const dif=total-cx;vs.className="vs "+(dif>=0?"win":"lose");
+    vs.textContent=t("vsText",{i:R$(CART.inicial),p:CART.cdiPct,c:R$(cx),w:t(dif>=0?"winning":"losing"),d:R$(Math.abs(dif))})}
+  $("simHist").innerHTML=[...(CART.historico||[])].reverse().map(h=>`<li>${esc(t("histLine",{d:dia(h.t),a:t(h.tipo==="compra"?"histBuy":"histSell"),q:h.qtd,tk:h.tk,p:brl(h.preco),t:R$(h.qtd*h.preco)}))}</li>`).join("")||`<li>${L("noOps")}</li>`;
+  opcoesCompra(); prevCompra();
+}
+function opcoesCompra(){
+  const sel=$("cAcao"), atual=sel.value;
+  const lista=[...ROWS].sort((a,b)=>a.tk.localeCompare(b.tk));
+  const chave=LANG+lista.map(r=>r.tk).join();
+  if(sel.dataset.k!==chave){sel.innerHTML=lista.map(r=>`<option value="${esc(r.tk)}">${esc(r.tk)} · ${esc(setorNome(r.setor))}</option>`).join("");sel.dataset.k=chave;if(atual)sel.value=atual}
+  if(!$("cValor").value&&CART)$("cValor").value=Math.min(500,Math.floor(CART.caixa));
+}
+function prevCompra(){
+  const r=ROWS.find(x=>x.tk===$("cAcao").value), v=+$("cValor").value, p=$("cPrev");
+  if(!r||!CART||!(v>0)){p.textContent=t("pickStock");$("cBtn").disabled=true;return}
+  const qtd=Math.floor(v/r.preco), custo=qtd*r.preco;
+  const taxa3m=SELIC==null?null:Math.pow(1+(SELIC-0.1)/100*CART.cdiPct/100,0.25)-1;
+  let h=`<span>${t("prevBuy",{q:qtd,p:brl(r.preco),t:R$(custo)})}${qtd&&v-custo>=0.01?esc(t("leftover",{v:R$(v-custo)})):""}</span>`;
+  if(qtd<1)h=`<span>${t("tooLittle",{tk:esc(r.tk),p:R$(r.preco)})}</span>`;
+  else if(custo>CART.caixa+0.001)h+=`<span class="neg">${esc(t("onlyCash",{v:R$(CART.caixa)}))}</span>`;
+  else h+=`<span>${t("past3m",{m:(r.med3m>0?"+":"")+dec(r.med3m),mr:sinal(custo*r.med3m/100),w:dec(r.pior3m),wr:sinal(custo*r.pior3m/100)})}</span>`+
+    (taxa3m!=null?`<span>${t("cdi3m",{v:sinal(custo*taxa3m)})}</span>`:"");
+  p.innerHTML=h; $("cBtn").disabled=qtd<1||custo>CART.caixa+0.001;
+}
+$("cAcao").addEventListener("change",prevCompra);
+$("cValor").addEventListener("input",prevCompra);
+$("fNovo").addEventListener("submit",async e=>{e.preventDefault();
+  const nome=$("nNome").value.trim(), v=+$("nValor").value, c=+$("nCdi").value;
+  if(!nome||nome.length>30){msg(t("errName"),true);return}
+  if(!(v>=100)||v>LIMITE){msg(t("errRange"),true);return}
+  if(!(c>0)){msg(t("errCdi"),true);return}
+  PID=novoCodigo(12); gravarPid(PID);
+  if(await salvar({nome,inicial:v,caixa:v,cdiPct:c,criadaEm:Date.now(),posicoes:{},historico:[]}))msg(t("created",{v:R$(v)}));
+  else{PID=null;gravarPid(null)}
+});
+$("fCompra").addEventListener("submit",async e=>{e.preventDefault();
+  const r=ROWS.find(x=>x.tk===$("cAcao").value), v=+$("cValor").value; if(!r||!CART)return;
+  const qtd=Math.floor(v/r.preco), custo=qtd*r.preco; if(qtd<1||custo>CART.caixa+0.001)return;
+  const posicoes={...(CART.posicoes||{})}, ant=posicoes[r.tk];
+  posicoes[r.tk]=ant?{qtd:ant.qtd+qtd,custo:ant.custo+custo,desde:ant.desde}:{qtd,custo,desde:Date.now()};
+  const historico=[...(CART.historico||[]),{t:Date.now(),tipo:"compra",tk:r.tk,qtd,preco:r.preco}].slice(-200);
+  $("cBtn").disabled=true;
+  if(await salvar({...CART,caixa:Math.round((CART.caixa-custo)*100)/100,posicoes,historico})){msg(t("bought",{q:qtd,tk:r.tk,v:R$(custo)}));$("cValor").value=""}
+  prevCompra();
+});
+$("pos").addEventListener("click",async e=>{
+  const tk=e.target.dataset&&e.target.dataset.vender; if(!tk||!CART)return;
+  const p=CART.posicoes[tk], pr=precoDe(tk); if(!p||pr==null)return;
+  const posicoes={...CART.posicoes}; delete posicoes[tk];
+  const historico=[...(CART.historico||[]),{t:Date.now(),tipo:"venda",tk,qtd:p.qtd,preco:pr}].slice(-200);
+  e.target.disabled=true;
+  if(await salvar({...CART,caixa:Math.round((CART.caixa+p.qtd*pr)*100)/100,posicoes,historico}))msg(t("sold",{q:p.qtd,tk,v:R$(p.qtd*pr),r:sinal(p.qtd*pr-p.custo)}));
+});
+$("renomear").addEventListener("click",async()=>{
+  const n=(prompt(t("askName"),CART&&CART.nome||"")||"").trim();
+  if(!n||!CART)return; if(n.length>30){msg(t("errName"),true);return}
+  await salvar({...CART,nome:n});
+});
+$("rBtn").addEventListener("click",()=>{$("rConf").hidden=false;$("rBtn").hidden=true});
+$("rNao").addEventListener("click",()=>{$("rConf").hidden=true;$("rBtn").hidden=false});
+$("rSim").addEventListener("click",async()=>{
+  if(!salaRef||!PID)return; $("rSim").disabled=true;
+  try{await salaRef.child("carteiras/"+PID).remove();gravarPid(null);PID=null;CART=null;ESCOLHER_NOVO=true;msg(t("deleted"))}
+  catch(e){msg(t("errDelete",{c:e&&e.code||"error"}),true)}
+  $("rSim").disabled=false;$("rConf").hidden=true;$("rBtn").hidden=false;renderSim();
+});
+$("copiar").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText($("linkSala").value);$("copiar").textContent=t("copied");setTimeout(()=>$("copiar").textContent=t("copy"),1500)}
+  catch(e){$("linkSala").select()}
+});
+$("criarSala").addEventListener("click",()=>{location.hash=novoCodigo(14)});
+$("fEntrar").addEventListener("submit",e=>{e.preventDefault();
+  const v=$("eCodigo").value.trim(), m=v.match(/#?([a-z0-9]{10,40})\s*$/i);
+  if(!m||!SALA_RE.test(m[1].toLowerCase())){msg(t("badCode"),true);return}
+  location.hash=m[1].toLowerCase();
+});
+
+let CARTS_OK=false;
+function abrirSala(){
+  const h=location.hash.slice(1).toLowerCase();
+  if(salaRef){salaRef.child("carteiras").off();salaRef=null}
+  SALA=SALA_RE.test(h)?h:null; CARTS={}; CART=null; CARTS_OK=false; ESCOLHER_NOVO=false;
+  PID=SALA?lerPid():null;
+  if(SALA&&fdb){
+    salaRef=fdb.ref("salas/"+SALA);
+    salaRef.child("carteiras").on("value",s=>{
+      CARTS=s.val()||{}; CARTS_OK=true;
+      if(PID&&!CARTS[PID]&&!salvando){/* carteira apagada em outro aparelho */}
+      CART=PID&&CARTS[PID]||null; renderSim();
+    },e=>msg(t("errRead",{c:e&&e.code||"error"}),true));
+  }
+  renderSim();
+}
+window.addEventListener("hashchange",()=>{msg("");abrirSala()});
+
+// ---- início ----
+aplicarTextos(); montarPesos(); render(); renderCenario(null); renderIndicadores(null);
+fetch("cenario.json",{cache:"no-cache"}).then(r=>r.json()).then(renderCenario).catch(()=>{});
+if(!window.firebase){msg(t("noDb"),true)}
+else{
+  firebase.initializeApp({databaseURL:DB_URL}); fdb=firebase.database();
+  fdb.ref("dados/acoes").on("value",s=>{
+    const v=s.val()||{}; RAW=Object.entries(v).map(([tk,d])=>({tk,...d})); CARREGOU=true;
+    juntar(); chips(); stamp(); render(); renderSim();
+  },e=>msg(t("errRead",{c:e&&e.code||"error"}),true));
+  fdb.ref("dados/precos").on("value",s=>{AOVIVO=s.val();juntar();stamp();render();renderSim()});
+  fdb.ref("dados/indicadores").on("value",s=>renderIndicadores(s.val()),()=>{$("macroStamp").textContent=t("indErr")});
+}
+abrirSala();
+setInterval(stamp,60e3);
+</script>
+</body>
+</html>

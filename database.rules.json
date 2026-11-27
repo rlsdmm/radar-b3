@@ -1,0 +1,21 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "dados": {
+      ".read": true,
+      ".write": false
+    },
+    "salas": {
+      "$sala": {
+        ".read": "$sala.length >= 10 && $sala.length <= 40",
+        "carteiras": {
+          "$pid": {
+            ".write": "$sala.length >= 10 && $sala.length <= 40 && $pid.length >= 6 && $pid.length <= 40",
+            ".validate": "!newData.exists() || (newData.child('inicial').isNumber() && newData.child('inicial').val() >= 100 && newData.child('inicial').val() <= 3000 && newData.child('caixa').isNumber() && newData.child('nome').isString() && newData.child('nome').val().length >= 1 && newData.child('nome').val().length <= 30)"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# gerados pela coleta
+radar.json
+macro.json
+atualizar/
+docs/
+__pycache__/
+*.pyc
+# versão antiga do site (artifact do claude.ai)
+radar.html
+# nunca commitar chaves
+sa.json
+*service-account*.json
+*-key.json

@@ -1,0 +1,27 @@
+name: Preços ao vivo
+
+# A cada 15 minutos durante o pregão (10h às 17h45 em Brasília = 13h às 20h45 UTC), dias úteis.
+on:
+  schedule:
+    - cron: "*/15 13-20 * * 1-5"
+  workflow_dispatch:
+
+concurrency:
+  group: precos
+  cancel-in-progress: true
+
+jobs:
+  precos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python coletar.py --precos --firebase
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          PYTHONIOENCODING: utf-8
