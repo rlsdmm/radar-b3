@@ -1,0 +1,55 @@
+{
+ "atualizadoEm": 1795784400000,
+ "itens": [
+  {
+   "tk": "PCAR3",
+   "data": "2026-11-26T10:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "GPA diz em fato relevante que negocia acordo de dívidas tributárias com a Receita, ainda sem nada assinado",
+   "titulo_en": "GPA says in a material fact it is negotiating a tax debt settlement with the Revenue Service, with nothing signed yet",
+   "fonte": "Fato relevante (CVM)",
+   "url": "",
+   "precoRef": 3.52
+  },
+  {
+   "tk": "EMBJ3",
+   "data": "2026-11-25T11:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Embraer chega a cair cerca de 7% após novas tarifas dos EUA que incluem aviões prontos",
+   "titulo_en": "Embraer falls as much as about 7% after new US tariffs that include finished aircraft",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-25112026/",
+   "precoRef": 107.50
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-11-23T08:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Petrobras aprova R$ 15,6 bi em dividendos extras e plano de US$ 122 bi para 2027-2031; compra 42% da Neomille (etanol de milho)",
+   "titulo_en": "Petrobras approves R$ 15.6 bn in extra dividends and a US$ 122 bn plan for 2027-2031; buys 42% of Neomille (corn ethanol)",
+   "fonte": "AVNews",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/petrobras-r-1560-bi-em-dividendos-e-plano-maior",
+   "precoRef": 42.67
+  },
+  {
+   "tk": "RADL3",
+   "data": "2026-11-23T08:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "RD Saúde aprova recompra de até R$ 600 milhões em ações",
+   "titulo_en": "RD Saúde approves a buyback of up to R$ 600 million in shares",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/empresas/rd-saude-radl3-vai-as-compras-empresa-aprova-recompra-de-ate-r-600-milhoes-em-acoes-lmrs/",
+   "precoRef": 13.72
+  },
+  {
+   "tk": "BRAV3",
+   "data": "2026-11-23T08:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Brava conclui a compra dos 65% restantes do Polo Pescada, que eram da Petrobras",
+   "titulo_en": "Brava completes the purchase of the remaining 65% of the Pescada cluster from Petrobras",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/rd-saude-radl3-brava-energia-brav3-jbs-jbss32-e-outros-destaques-desta-segunda-feira-mlem/",
+   "precoRef": 12.83
+  }
+ ]
+}

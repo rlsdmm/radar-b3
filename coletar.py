@@ -138,15 +138,17 @@ def precos_agora():
     """Preço atual das ações (para os preços ao vivo durante o pregão)."""
     d = yf.download([t + ".SA" for t in SETOR], period="5d", interval="1d", auto_adjust=False,
                     progress=False, threads=False)["Close"]
-    p = {}
+    p, pa = {}, {}  # preço atual e fechamento do pregão anterior (para a variação do dia)
     for t in SETOR:
         col = t + ".SA"
         if col in d:
             s = d[col].dropna()
             if len(s):
                 p[t] = round(float(s.iloc[-1]), 2)
+            if len(s) > 1:
+                pa[t] = round(float(s.iloc[-2]), 2)
     print(len(p), "preços ao vivo")
-    return dict(em=int(time.time() * 1000), p=p)
+    return dict(em=int(time.time() * 1000), p=p, pa=pa)
 
 
 def firebase_db():

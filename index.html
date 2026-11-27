@@ -187,6 +187,22 @@ img{max-width:100%}
 .linkrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .linkrow input{flex:1 1 220px;min-width:0;font:13px var(--mono);padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
 .quem{display:flex;flex-wrap:wrap;gap:8px}
+.news{display:grid;gap:12px}
+.news h2{font:700 20px var(--display);margin:0}
+.news .sub{font-size:13px;color:var(--muted)}
+.newslist{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.nw{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--muted);border-radius:12px;padding:12px 14px;display:grid;gap:6px;min-width:0}
+.nw.tom-positiva{border-left-color:var(--good)} .nw.tom-negativa{border-left-color:var(--bad)}
+.nw .top{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12px;color:var(--muted)}
+.nw .tk{font-size:13px;color:var(--fg)}
+.nw a{color:var(--fg);font-weight:600;font-size:14px;text-decoration:none;line-height:1.35}
+.nw a:hover{text-decoration:underline}
+.nw .mv{display:flex;flex-wrap:wrap;gap:4px 14px;font:12.5px var(--mono);color:var(--muted)}
+.nw .mv b{font-weight:600}
+.tag.t-positiva{background:var(--good-soft);color:var(--good)} .tag.t-negativa{background:var(--bad-soft);color:var(--bad)} .tag.t-neutra{background:var(--accent-soft);color:var(--muted)}
+.nbadge{display:inline-block;width:8px;height:8px;border-radius:2px;margin-left:5px;vertical-align:middle;background:var(--muted)}
+.nbadge.t-positiva{background:var(--good)} .nbadge.t-negativa{background:var(--bad)}
+.newsempty{color:var(--muted);font-size:14px}
 .btn.ghost{background:transparent}
 </style>
 </head>
@@ -219,6 +235,12 @@ img{max-width:100%}
       <div class="box"><h3 data-i18n="sectorEffect"></h3><div class="efeitos" id="efeitos"></div>
         <div class="fontes" data-i18n="sectorNote"></div></div>
     </div>
+  </section>
+
+  <section class="news" aria-labelledby="hNews">
+    <div><h2 id="hNews" data-i18n="newsTitle"></h2><div class="sub" id="newsStamp" data-i18n="loading"></div></div>
+    <div class="newslist" id="newsList"></div>
+    <div class="fontes" data-i18n="newsNote"></div>
   </section>
 
   <section class="panel" data-i18n-aria="criteria">
@@ -425,7 +447,11 @@ pt:{
   errRange:"Escolha um valor entre R$ 100 e R$ 3.000.", errCdi:"Informe quanto do CDI a caixinha rende, por exemplo 100.",
   created:"Carteira criada com {v} de mentira.", bought:"Comprou {q} {tk} por {v} (de mentira).", sold:"Vendeu {q} {tk} por {v}: {r} nessa ação.",
   errSave:"Não deu para salvar a carteira ({c}). Tente de novo.", deleted:"Carteira apagada. Crie uma nova abaixo.", errDelete:"Não deu para apagar ({c}).",
-  noDb:"Não deu para carregar os dados. Verifique sua conexão e recarregue.", errRead:"Não deu para ler os dados ({c}). Recarregue a página."
+  noDb:"Não deu para carregar os dados. Verifique sua conexão e recarregue.", errRead:"Não deu para ler os dados ({c}). Recarregue a página.",
+  newsTitle:"Radar de notícias", newsStamp:"Atualizado em {d} · revisado nos dias úteis às 9h e às 13h",
+  newsNote:"A etiqueta é a leitura da notícia para a empresa, não um sinal de compra ou venda. Quando a notícia chega aqui, o mercado muitas vezes já reagiu: compare com quanto a ação já se mexeu.",
+  newsNone:"Nenhuma notícia relevante nos últimos dias.", tom_positiva:"positiva", tom_negativa:"negativa", tom_neutra:"neutra",
+  sinceNews:"desde a notícia", today:"no dia", newsBadge:"Notícia {t} recente"
 },
 en:{
   eyebrow:"Ibovespa · your criteria",
@@ -486,7 +512,11 @@ en:{
   errRange:"Choose an amount between R$ 100 and R$ 3,000.", errCdi:"Enter what % of CDI your savings pays, for example 100.",
   created:"Portfolio created with {v} of fake money.", bought:"Bought {q} {tk} for {v} (fake money).", sold:"Sold {q} {tk} for {v}: {r} on this stock.",
   errSave:"Could not save the portfolio ({c}). Try again.", deleted:"Portfolio deleted. Create a new one below.", errDelete:"Could not delete ({c}).",
-  noDb:"Could not load the data. Check your connection and reload.", errRead:"Could not read the data ({c}). Reload the page."
+  noDb:"Could not load the data. Check your connection and reload.", errRead:"Could not read the data ({c}). Reload the page.",
+  newsTitle:"News radar", newsStamp:"Updated {d} · reviewed on weekdays at 9 am and 1 pm (Brasília)",
+  newsNote:"The tag is a reading of the news for the company, not a buy or sell signal. By the time news gets here, the market has often already reacted: compare with how much the stock has already moved.",
+  newsNone:"No relevant news in the last few days.", tom_positiva:"positive", tom_negativa:"negative", tom_neutra:"neutral",
+  sinceNews:"since the news", today:"on the day", newsBadge:"Recent {t} news"
 }};
 const SETOR_EN={"Banco":"Banks","Seguros":"Insurance","Petróleo e gás":"Oil & gas","Mineração e siderurgia":"Mining & steel","Papel e celulose":"Pulp & paper",
   "Energia":"Utilities (power)","Saneamento":"Water & sanitation","Indústria":"Industrials","Shopping":"Shopping malls","Saúde":"Healthcare",
@@ -507,7 +537,7 @@ function aplicarTextos(){
 function mudarIdioma(l){
   if(l===LANG)return; LANG=l; LOC=l==="pt"?"pt-BR":"en-US";
   try{localStorage.setItem("radar.lang",l)}catch(e){}
-  aplicarTextos(); montarPesos(); chips(); stamp(); render(); renderSim(); renderIndicadores(ULT_IND); renderCenario(ULT_CEN);
+  aplicarTextos(); montarPesos(); chips(); stamp(); render(); renderSim(); renderIndicadores(ULT_IND); renderCenario(ULT_CEN); renderNews();
 }
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>mudarIdioma(b.dataset.lang)));
 
@@ -621,7 +651,7 @@ function render(){
   if(!rows.length){tb.innerHTML=`<tr><td colspan="13" class="empty">${esc(t("noMatch"))}</td></tr>`;return}
   const L=k=>esc(t(k));
   tb.innerHTML=rows.map(r=>`<tr>
-    <td class="l"><span class="tk">${esc(r.tk)}</span><span class="sec">${EF[r.setor]?`<span class="dot d-${EF[r.setor]}" title="${esc(t("outlook",{e:t("ef_"+EF[r.setor])}))}"></span>`:""}${esc(setorNome(r.setor))}</span></td>
+    <td class="l"><span class="tk">${esc(r.tk)}</span>${(()=>{const n=ultimaNoticia(r.tk);return n?`<span class="nbadge t-${esc(n.tom)}" title="${esc(t("newsBadge",{t:t("tom_"+n.tom)}))}"></span>`:""})()}<span class="sec">${EF[r.setor]?`<span class="dot d-${EF[r.setor]}" title="${esc(t("outlook",{e:t("ef_"+EF[r.setor])}))}"></span>`:""}${esc(setorNome(r.setor))}</span></td>
     <td class="l scorecell" data-label="${L("hScore")}">${r.score==null?"—":`<span class="score ${r.score>=60?"":r.score>=40?"mid":"low"}"><b>${r.score}</b><span class="bar" aria-hidden="true"><i style="width:${r.score}%"></i></span></span><span class="parts">${PESOS.filter(k=>W[k]&&r.parts[k]!=null).map(k=>esc(t(k+"S"))+" "+Math.round(r.parts[k]*100)).join(" · ")}</span>`}</td>
     <td class="mono" data-label="${L("hPrice")}">${brl(r.preco)}</td>
     <td class="mono" data-label="${L("hTarget")}">${brl(r.alvo)}</td>
@@ -633,8 +663,32 @@ function render(){
     <td data-label="${L("hPos3m")}"><span><span class="pill ${posCls(r.pos3m)}">${Math.round(r.pos3m)}%</span></span></td>
     <td class="mono ${r.med3m<0?"neg":"pos"}" data-label="${L("hMed3m")}">${r.med3m>0?"+":""}${dec(r.med3m)}%</td>
     <td class="mono neg" data-label="${L("hWorst3m")}">${dec(r.pior3m)}%</td>
-    <td class="l news">${esc(loc(r,"noticia")||"")}</td></tr>`).join("");
+    <td class="l news">${(()=>{const n=ultimaNoticia(r.tk);return n?`<span class="tag t-${esc(n.tom)}">${esc(t("tom_"+n.tom))}</span> ${esc(loc(n,"titulo"))}`:esc(loc(r,"noticia")||"")})()}</td></tr>`).join("");
 }
+
+// ---- radar de notícias ----
+let NEWS=null;
+const pctTxt=v=>v==null||!isFinite(v)?"—":(v>0?"+":"")+dec(v)+"%";
+function noticiasRecentes(dias){
+  const lim=Date.now()-dias*864e5;
+  return ((NEWS&&NEWS.itens)||[]).filter(n=>n&&n.tk&&new Date(n.data).getTime()>=lim).sort((a,b)=>new Date(b.data)-new Date(a.data));
+}
+function ultimaNoticia(tk){return noticiasRecentes(5).find(n=>n.tk===tk)}
+function varDia(tk){const p=AOVIVO&&AOVIVO.p&&AOVIVO.p[tk], a=AOVIVO&&AOVIVO.pa&&AOVIVO.pa[tk];return p&&a?(p/a-1)*100:null}
+function renderNews(){
+  if(!NEWS){$("newsStamp").textContent=t("loading");return}
+  $("newsStamp").textContent=t("newsStamp",{d:quando(NEWS.atualizadoEm)});
+  const lista=noticiasRecentes(5), box=$("newsList");
+  if(!lista.length){box.innerHTML=`<div class="newsempty">${esc(t("newsNone"))}</div>`;return}
+  box.innerHTML=lista.map(n=>{
+    const pr=precoDe(n.tk), desde=pr&&n.precoRef?(pr/n.precoRef-1)*100:null, dd=varDia(n.tk);
+    const url=/^https:\/\//.test(n.url||"")?n.url:null, tit=esc(loc(n,"titulo"));
+    return `<article class="nw tom-${esc(n.tom)}"><div class="top"><span class="tk">${esc(n.tk)}</span><span class="tag t-${esc(n.tom)}">${esc(t("tom_"+n.tom))}</span><span>${esc(quando(new Date(n.data).getTime()))}${n.fonte?" · "+esc(n.fonte):""}</span></div>
+      ${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${tit}</a>`:`<span>${tit}</span>`}
+      <div class="mv"><span>${esc(t("sinceNews"))}: <b class="${desde<0?"neg":desde>0?"pos":""}">${pctTxt(desde)}</b></span><span>${esc(t("today"))}: <b class="${dd<0?"neg":dd>0?"pos":""}">${pctTxt(dd)}</b></span></div></article>`;
+  }).join("");
+}
+function carregarNoticias(){fetch("noticias.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j){NEWS=j;renderNews();render()}}).catch(()=>{})}
 
 function pregao(d){ // dia útil, 10h às 18h no horário de São Paulo
   const sp=new Date(d.toLocaleString("en-US",{timeZone:"America/Sao_Paulo"})), h=sp.getHours()+sp.getMinutes()/60, w=sp.getDay();
@@ -835,13 +889,15 @@ else{
   firebase.initializeApp({databaseURL:DB_URL}); fdb=firebase.database();
   fdb.ref("dados/acoes").on("value",s=>{
     const v=s.val()||{}; RAW=Object.entries(v).map(([tk,d])=>({tk,...d})); CARREGOU=true;
-    juntar(); chips(); stamp(); render(); renderSim();
+    juntar(); chips(); stamp(); render(); renderSim(); renderNews();
   },e=>msg(t("errRead",{c:e&&e.code||"error"}),true));
-  fdb.ref("dados/precos").on("value",s=>{AOVIVO=s.val();juntar();stamp();render();renderSim()});
+  fdb.ref("dados/precos").on("value",s=>{AOVIVO=s.val();juntar();stamp();render();renderSim();renderNews()});
   fdb.ref("dados/indicadores").on("value",s=>renderIndicadores(s.val()),()=>{$("macroStamp").textContent=t("indErr")});
 }
 abrirSala();
+carregarNoticias();
 setInterval(stamp,60e3);
+setInterval(carregarNoticias,10*60e3);
 </script>
 </body>
 </html>
