@@ -203,6 +203,12 @@ img{max-width:100%}
 .nbadge{display:inline-block;width:8px;height:8px;border-radius:2px;margin-left:5px;vertical-align:middle;background:var(--muted)}
 .nbadge.t-positiva{background:var(--good)} .nbadge.t-negativa{background:var(--bad)}
 .newsempty{color:var(--muted);font-size:14px}
+.rank .av.robo{background:var(--accent)!important;font-size:13px}
+.robobox{border-top:1px solid var(--line);padding-top:10px;font-size:13.5px}
+.robobox summary{cursor:pointer;font-weight:600}
+.robobox ul{margin:10px 0;padding-left:18px;display:grid;gap:4px;color:var(--muted)}
+.robobox ol{margin:6px 0 0;padding-left:18px;display:grid;gap:5px;font-size:13px}
+.robobox ol li.compra::marker{color:var(--good)} .robobox ol li.venda::marker{color:var(--bad)} .robobox ol li.ignorou{color:var(--muted)}
 .btn.ghost{background:transparent}
 </style>
 </head>
@@ -344,6 +350,12 @@ img{max-width:100%}
       <h3 data-i18n="compTitle"></h3>
       <div class="sub" data-i18n="compSub"></div>
       <ol class="rank" id="rank"></ol>
+      <details class="robobox" id="roboBox" hidden>
+        <summary data-i18n="roboTitle"></summary>
+        <ul id="roboRegras"></ul>
+        <div class="sub" id="roboStamp"></div>
+        <ol id="roboLog"></ol>
+      </details>
     </div>
 
     <div class="tablebox" id="posBox" hidden>
@@ -451,7 +463,15 @@ pt:{
   newsTitle:"Radar de notícias", newsStamp:"Atualizado em {d} · revisado nos dias úteis às 9h e às 13h",
   newsNote:"A etiqueta é a leitura da notícia para a empresa, não um sinal de compra ou venda. Quando a notícia chega aqui, o mercado muitas vezes já reagiu: compare com quanto a ação já se mexeu.",
   newsNone:"Nenhuma notícia relevante nos últimos dias.", tom_positiva:"positiva", tom_negativa:"negativa", tom_neutra:"neutra",
-  sinceNews:"desde a notícia", today:"no dia", newsBadge:"Notícia {t} recente"
+  sinceNews:"desde a notícia", today:"no dia", newsBadge:"Notícia {t} recente",
+  botName:"Robô de notícias", roboTitle:"Como o robô de notícias joga e o que ele fez",
+  roboR1:"Compra {v} de uma ação quando entra uma notícia positiva sobre ela, se a ação ainda não subiu mais de {a}% desde a notícia e ele tiver menos de {m} ações.",
+  roboR2:"Vende tudo da ação no que acontecer primeiro: notícia negativa dela, queda de {s}% sobre o preço pago, alta de {g}% ou {p} pregões desde a compra.",
+  roboR3:"Só opera durante o pregão, pelo último preço coletado (a cada 15 minutos). As notícias chegam às 9h e às 13h. É tudo dinheiro de mentira.",
+  roboStamp:"Última rodada: {d}", roboNone:"Ainda não fez nenhuma operação. Ele age quando entra uma notícia positiva nova, ou negativa de uma ação que ele tem.",
+  lg_compra:"{d} · Comprou {q} {tk} a {p}. Notícia positiva: \"{n}\"", lg_compra_alta:" (a ação já tinha andado {a}% desde a notícia)",
+  lg_venda:"{d} · Vendeu {q} {tk} a {p} ({r}%). ", lg_noticia_negativa:"Notícia negativa: \"{n}\"", lg_stop:"Caiu além do limite de {s}%.", lg_alvo:"Bateu a meta de +{g}%.", lg_tempo:"Completou {p} pregões.",
+  lg_ignorou:"{d} · Não comprou {tk}. ", lg_ja_subiu:"Já tinha subido {a}% desde a notícia \"{n}\".", lg_ja_tem:"Já tem essa ação.", lg_limite:"Já está com {m} ações.", lg_sem_caixa:"Sem dinheiro livre.", lg_sem_preco:"Sem preço para a ação."
 },
 en:{
   eyebrow:"Ibovespa · your criteria",
@@ -516,7 +536,15 @@ en:{
   newsTitle:"News radar", newsStamp:"Updated {d} · reviewed on weekdays at 9 am and 1 pm (Brasília)",
   newsNote:"The tag is a reading of the news for the company, not a buy or sell signal. By the time news gets here, the market has often already reacted: compare with how much the stock has already moved.",
   newsNone:"No relevant news in the last few days.", tom_positiva:"positive", tom_negativa:"negative", tom_neutra:"neutral",
-  sinceNews:"since the news", today:"on the day", newsBadge:"Recent {t} news"
+  sinceNews:"since the news", today:"on the day", newsBadge:"Recent {t} news",
+  botName:"News bot", roboTitle:"How the news bot plays and what it did",
+  roboR1:"Buys {v} of a stock when positive news about it comes in, if the stock has not risen more than {a}% since the news and it holds fewer than {m} stocks.",
+  roboR2:"Sells the whole position on whatever comes first: negative news about it, a {s}% drop from the price paid, a {g}% gain, or {p} trading days since buying.",
+  roboR3:"Only trades during market hours, at the last collected price (every 15 minutes). News arrives at 9 am and 1 pm. It is all fake money.",
+  roboStamp:"Last run: {d}", roboNone:"No trades yet. It acts when new positive news comes in, or negative news about a stock it holds.",
+  lg_compra:"{d} · Bought {q} {tk} at {p}. Positive news: \"{n}\"", lg_compra_alta:" (the stock had already moved {a}% since the news)",
+  lg_venda:"{d} · Sold {q} {tk} at {p} ({r}%). ", lg_noticia_negativa:"Negative news: \"{n}\"", lg_stop:"Fell past the {s}% limit.", lg_alvo:"Hit the +{g}% target.", lg_tempo:"Completed {p} trading days.",
+  lg_ignorou:"{d} · Did not buy {tk}. ", lg_ja_subiu:"It had already risen {a}% since the news \"{n}\".", lg_ja_tem:"Already holds it.", lg_limite:"Already holds {m} stocks.", lg_sem_caixa:"No cash available.", lg_sem_preco:"No price for the stock."
 }};
 const SETOR_EN={"Banco":"Banks","Seguros":"Insurance","Petróleo e gás":"Oil & gas","Mineração e siderurgia":"Mining & steel","Papel e celulose":"Pulp & paper",
   "Energia":"Utilities (power)","Saneamento":"Water & sanitation","Indústria":"Industrials","Shopping":"Shopping malls","Saúde":"Healthcare",
@@ -739,13 +767,33 @@ function renderRank(){
   lista.forEach((x,i)=>{
     const li=document.createElement("li");if(x.id===PID)li.className="me";
     const pos=document.createElement("span");pos.className="pos";pos.textContent=i+1;
-    const av=document.createElement("span");av.className="av";av.style.background=cor(x.id);av.textContent=(x.c.nome||"?").trim().charAt(0).toUpperCase();
-    const nm=document.createElement("span");nm.className="nm";nm.textContent=(x.c.nome||"?")+(x.id===PID?` (${t("you")})`:"");
+    const nomeX=x.c.robo?t("botName"):(x.c.nome||"?");
+    const av=document.createElement("span");av.className="av"+(x.c.robo?" robo":"");av.style.background=cor(x.id);av.textContent=x.c.robo?"R":nomeX.trim().charAt(0).toUpperCase();
+    const nm=document.createElement("span");nm.className="nm";nm.textContent=nomeX+(x.id===PID?` (${t("you")})`:"");
     const sm=document.createElement("small");sm.textContent=t("rankSub",{v:R$(x.c.inicial),d:dia(x.c.criadaEm),n:Object.keys(x.c.posicoes||{}).length});nm.appendChild(sm);
     const pc=document.createElement("span");pc.className="pc "+(x.pct<0?"neg":"pos");pc.textContent=(x.pct>=0?"+":"")+dec(x.pct)+"%";
     const s2=document.createElement("small");s2.textContent=sinal(x.t-x.c.inicial);pc.appendChild(s2);
     li.append(pos,av,nm,pc);ol.appendChild(li);
   });
+  renderRobo();
+}
+function renderRobo(){
+  const bot=Object.values(CARTS).find(c=>c&&c.robo);
+  $("roboBox").hidden=!bot;
+  if(!bot)return;
+  const g=bot.regras||{}, R$v=v=>"R$ "+brl(v);
+  $("roboRegras").innerHTML=[t("roboR1",{v:R$v(g.valorCompra||600),a:g.maxAltaNoticia??5,m:g.maxPosicoes||5}),
+    t("roboR2",{s:Math.abs(g.stop??8),g:g.alvo??10,p:g.maxPregoes??10}),t("roboR3")].map(x=>`<li>${esc(x)}</li>`).join("");
+  $("roboStamp").textContent=bot.rodouEm?t("roboStamp",{d:quando(bot.rodouEm)}):"";
+  const log=[...(Array.isArray(bot.log)?bot.log:Object.values(bot.log||{}))].reverse().slice(0,15);
+  $("roboLog").innerHTML=log.length?log.map(d=>{
+    const n=LANG==="en"&&d.titulo_en?d.titulo_en:(d.titulo||""), base={d:quando(d.t),q:d.qtd,tk:d.tk,p:brl(d.preco),n};
+    let s;
+    if(d.acao==="compra")s=t("lg_compra",base)+(d.alta!=null?t("lg_compra_alta",{a:(d.alta>0?"+":"")+dec(d.alta)}):"");
+    else if(d.acao==="venda")s=t("lg_venda",{...base,r:(d.ret>0?"+":"")+dec(d.ret)})+t("lg_"+d.motivo,{n,s:Math.abs(g.stop??8),g:g.alvo??10,p:g.maxPregoes??10});
+    else s=t("lg_ignorou",base)+t("lg_"+d.motivo,{n,a:(d.alta>0?"+":"")+dec(d.alta),m:g.maxPosicoes||5});
+    return `<li class="${esc(d.acao)}">${esc(s)}</li>`;
+  }).join(""):`<li class="ignorou">${esc(t("roboNone"))}</li>`;
 }
 let ESCOLHER_NOVO=false;
 function renderSim(){
@@ -753,7 +801,7 @@ function renderSim(){
   $("salaLink").hidden=!SALA;
   if(SALA)$("linkSala").value=location.origin+location.pathname+"#"+SALA;
   renderRank();
-  const outros=Object.keys(CARTS).filter(id=>id!==PID);
+  const outros=Object.keys(CARTS).filter(id=>id!==PID&&!(CARTS[id]&&CARTS[id].robo));
   const semPid=SALA&&CARTS_OK&&!CART;
   $("quemSou").hidden=!(semPid&&outros.length&&!ESCOLHER_NOVO);
   if(!$("quemSou").hidden){

@@ -25,3 +25,9 @@ jobs:
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
           PYTHONIOENCODING: utf-8
+      # Robô de notícias da carteira simulada (dinheiro de mentira), logo depois dos preços novos
+      - run: python robo.py
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          ROBO_SALAS: ${{ secrets.ROBO_SALAS }}
+          PYTHONIOENCODING: utf-8
