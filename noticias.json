@@ -1,6 +1,36 @@
 {
- "atualizadoEm": 1795784400000,
+ "atualizadoEm": 1795795415472,
  "itens": [
+  {
+   "tk": "PETR4",
+   "data": "2026-11-27T12:30:00-03:00",
+   "tom": "negativa",
+   "titulo": "Petrobras cai mais de 3% após reportagem dizer que ela ficaria com 100% de um bloco na Bacia de Campos, hoje dividido com ExxonMobil e QatarEnergy",
+   "titulo_en": "Petrobras falls more than 3% after a report says it would take 100% of a Campos Basin block now shared with ExxonMobil and QatarEnergy",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/por-que-petrobras-petr4-recua-em-dia-de-euforia-no-ibovespa/",
+   "precoRef": 43.19
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-11-26T20:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Banco do Brasil responde à CVM e diz que não mudou os critérios de perdas esperadas no crédito ao agro",
+   "titulo_en": "Banco do Brasil replies to the CVM and says it has not changed its expected-loss criteria for agribusiness loans",
+   "fonte": "Suno",
+   "url": "https://suno.com.br/noticias/bbas3-banco-do-brasil-agro-271126",
+   "precoRef": 16.54
+  },
+  {
+   "tk": "AXIA3",
+   "data": "2026-11-26T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Axia aprova resgate de R$ 6 bilhões em ações preferenciais classe C, a R$ 46,16 cada, com opção de converter em ações ordinárias",
+   "titulo_en": "Axia approves a R$ 6 billion redemption of class C preferred shares at R$ 46.16 each, with the option to convert into common shares",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/axia-energia-axia3-aprova-resgate-de-r-6-bilhoes-em-acoes-preferenciais-classe-c/",
+   "precoRef": 48.77
+  },
   {
    "tk": "PCAR3",
    "data": "2026-11-26T10:00:00-03:00",
@@ -19,7 +49,17 @@
    "titulo_en": "Embraer falls as much as about 7% after new US tariffs that include finished aircraft",
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-25112026/",
-   "precoRef": 107.50
+   "precoRef": 107.5
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-11-25T09:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Santander rebaixa Petrobras de compra para neutra e reduz preço-alvo, citando mais risco no novo plano de investimentos",
+   "titulo_en": "Santander downgrades Petrobras from buy to neutral and cuts its price target, citing higher risk in the new investment plan",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/petr4-santander-rebaixa-acoes-da-petrobras-para-neutra-com-percepcao-maior-de-risco/",
+   "precoRef": 40.55
   },
   {
    "tk": "PETR4",
@@ -50,6 +90,16 @@
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/rd-saude-radl3-brava-energia-brav3-jbs-jbss32-e-outros-destaques-desta-segunda-feira-mlem/",
    "precoRef": 12.83
+  },
+  {
+   "tk": "B3SA3",
+   "data": "2026-11-22T20:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "UBS BB rebaixa a B3 de compra para neutra e corta o preço-alvo, citando juros altos por mais tempo",
+   "titulo_en": "UBS BB downgrades B3 from buy to neutral and cuts its price target, citing interest rates staying high for longer",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ubs-bb-rebaixa-b3-b3sa3-para-neutra-e-corta-preco-alvo-em-40-veja-os-motivos-lmrs/",
+   "precoRef": 14.28
   }
  ]
 }
