@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "*/15 13-20 * * 1-5"
   workflow_dispatch:
+    inputs:
+      rever_dias:
+        description: "Robôs olham de novo as notícias dos últimos N dias (0 = rodada normal)"
+        default: "0"
 
 concurrency:
   group: precos
@@ -26,7 +30,7 @@ jobs:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
           PYTHONIOENCODING: utf-8
       # Robô de notícias da carteira simulada (dinheiro de mentira), logo depois dos preços novos
-      - run: python robo.py
+      - run: python robo.py --rever "${{ github.event.inputs.rever_dias || '0' }}"
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
           ROBO_SALAS: ${{ secrets.ROBO_SALAS }}

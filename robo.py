@@ -65,13 +65,16 @@ def nova_carteira(agora_ms, robo=ROBOS[0]):
                 posicoes={}, historico=[], log=[], vistas=[], regras=sem_nulos(robo["regras"]))
 
 
-def decidir(cart, noticias, precos, agora_ms, regras=REGRAS):
-    """Aplica as regras. Devolve a carteira nova e as decisões desta rodada (sem gravar nada)."""
+def decidir(cart, noticias, precos, agora_ms, regras=REGRAS, rever_desde_ms=None):
+    """Aplica as regras. Devolve a carteira nova e as decisões desta rodada (sem gravar nada).
+    rever_desde_ms: olha de novo as notícias publicadas desde esse momento, mesmo as já vistas
+    ou de antes do robô existir (usado uma vez, à mão, pelo workflow)."""
     c = json.loads(json.dumps(cart))
     for k, v in (("posicoes", {}), ("historico", []), ("log", []), ("vistas", [])):
         if not c.get(k):
             c[k] = v
-    vistas = set(c["vistas"])
+    vistas = set() if rever_desde_ms else set(c["vistas"])
+    corte = rever_desde_ms if rever_desde_ms else c["criadaEm"] - regras["janelaHoras"] * 3600_000
     decisoes = []
 
     def registrar(**d):
@@ -108,8 +111,8 @@ def decidir(cart, noticias, precos, agora_ms, regras=REGRAS):
         vistas.add(nid(n))
         if n.get("tom") != "positiva":
             continue
-        if ms(n["data"]) < c["criadaEm"] - regras["janelaHoras"] * 3600_000:
-            continue  # notícia de antes do robô existir
+        if ms(n["data"]) < corte:
+            continue  # notícia de antes do robô existir (ou de antes do período revisto)
         tk, preco = n["tk"], precos.get(n["tk"])
         base = dict(tk=tk, titulo=n.get("titulo"), titulo_en=n.get("titulo_en"))
         if not preco:
@@ -200,6 +203,10 @@ def main():
     agora = datetime.now(timezone.utc)
     agora_ms = int(agora.timestamp() * 1000)
     aberto = pregao_aberto(agora)
+    rever = int(sys.argv[sys.argv.index("--rever") + 1]) if "--rever" in sys.argv else 0
+    rever_desde = agora_ms - rever * 86400_000 if rever > 0 else None
+    if rever_desde:
+        print(f"revendo as notícias dos últimos {rever} dias")
     noticias = json.loads((AQUI / "noticias.json").read_text(encoding="utf-8")).get("itens", [])
     precos = precos_atuais()
     for i, sala in enumerate(salas, 1):
@@ -214,7 +221,7 @@ def main():
                 print(f"{quem}: pregão fechado, nada a fazer")
                 continue
             else:
-                cart, decisoes = decidir(cart, noticias, precos, agora_ms, robo["regras"])
+                cart, decisoes = decidir(cart, noticias, precos, agora_ms, robo["regras"], rever_desde)
                 cart["nome"], cart["roboTipo"] = robo["nome"], robo["tipo"]
             for d in decisoes:
                 print(f"{quem}: {d['acao']} {d['tk']} ({d['motivo']})")
