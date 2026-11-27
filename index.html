@@ -204,6 +204,17 @@ img{max-width:100%}
 .nbadge.t-positiva{background:var(--good)} .nbadge.t-negativa{background:var(--bad)}
 .newsempty{color:var(--muted);font-size:14px}
 .rank .av.robo{font-size:13px}
+.rank li{cursor:pointer}
+.rank li:hover{background:var(--accent-soft)}
+.rank li:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.rank .seta{grid-column:4;justify-self:end;font-size:11px;color:var(--muted);margin-top:-6px}
+.rkpos{grid-column:1/-1;display:grid;gap:6px;border-top:1px solid var(--line);padding-top:8px;margin-top:2px;cursor:default}
+.rkpos .ln{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:8px;align-items:center;font:12.5px var(--mono)}
+.rkpos .ln .q{color:var(--muted);min-width:0;white-space:normal}
+.rkpos .ln b{text-align:right;line-height:1.25}
+.rkpos .ln b small{display:block;font-weight:400;font-size:11.5px}
+.rkpos .cx{font-size:12.5px;color:var(--muted)}
+.rankhint{font-size:12.5px;color:var(--muted)}
 .robobox{border-top:1px solid var(--line);padding-top:10px;font-size:13.5px}
 .robobox summary{cursor:pointer;font-weight:600}
 .robobox ul{margin:10px 0;padding-left:18px;display:grid;gap:4px;color:var(--muted)}
@@ -349,6 +360,7 @@ img{max-width:100%}
     <div class="box" id="rankBox" hidden>
       <h3 data-i18n="compTitle"></h3>
       <div class="sub" data-i18n="compSub"></div>
+      <div class="rankhint" data-i18n="rankHint"></div>
       <ol class="rank" id="rank"></ol>
       <div id="robos"></div>
     </div>
@@ -459,6 +471,7 @@ pt:{
   newsNote:"A etiqueta é a leitura da notícia para a empresa, não um sinal de compra ou venda. Quando a notícia chega aqui, o mercado muitas vezes já reagiu: compare com quanto a ação já se mexeu.",
   newsNone:"Nenhuma notícia relevante nos últimos dias.", tom_positiva:"positiva", tom_negativa:"negativa", tom_neutra:"neutra",
   sinceNews:"desde a notícia", today:"no dia", newsBadge:"Notícia {t} recente",
+  rankHint:"Toque num participante para ver as ações dele.", rkNone:"Sem ações agora.", rkCash:"Dinheiro livre: {v}", rkLine:"{q} × {p} → {a}",
   botName:"Robô de notícias", bot_cauteloso:"Robô cauteloso", bot_apressado:"Robô apressado", roboTitle:"Como o {n} joga e o que ele fez",
   roboR1:"Compra {v} de uma ação quando entra uma notícia positiva sobre ela, se a ação ainda não subiu mais de {a}% desde a notícia e ele tiver menos de {m} ações.",
   roboR1b:"Compra {v} de uma ação sempre que entra uma notícia positiva sobre ela, não importa quanto a ação já subiu, se ele tiver menos de {m} ações.",
@@ -533,6 +546,7 @@ en:{
   newsNote:"The tag is a reading of the news for the company, not a buy or sell signal. By the time news gets here, the market has often already reacted: compare with how much the stock has already moved.",
   newsNone:"No relevant news in the last few days.", tom_positiva:"positive", tom_negativa:"negative", tom_neutra:"neutral",
   sinceNews:"since the news", today:"on the day", newsBadge:"Recent {t} news",
+  rankHint:"Tap a player to see their stocks.", rkNone:"No stocks right now.", rkCash:"Cash: {v}", rkLine:"{q} × {p} → {a}",
   botName:"News bot", bot_cauteloso:"Careful bot", bot_apressado:"Eager bot", roboTitle:"How the {n} plays and what it did",
   roboR1:"Buys {v} of a stock when positive news about it comes in, if the stock has not risen more than {a}% since the news and it holds fewer than {m} stocks.",
   roboR1b:"Buys {v} of a stock whenever positive news about it comes in, no matter how much the stock has already risen, if it holds fewer than {m} stocks.",
@@ -770,9 +784,27 @@ function renderRank(){
     const sm=document.createElement("small");sm.textContent=t("rankSub",{v:R$(x.c.inicial),d:dia(x.c.criadaEm),n:Object.keys(x.c.posicoes||{}).length});nm.appendChild(sm);
     const pc=document.createElement("span");pc.className="pc "+(x.pct<0?"neg":"pos");pc.textContent=(x.pct>=0?"+":"")+dec(x.pct)+"%";
     const s2=document.createElement("small");s2.textContent=sinal(x.t-x.c.inicial);pc.appendChild(s2);
-    li.append(pos,av,nm,pc);ol.appendChild(li);
+    li.append(pos,av,nm,pc);
+    const aberto=RANK_ABERTO.has(x.id);
+    li.tabIndex=0;li.setAttribute("role","button");li.setAttribute("aria-expanded",aberto);
+    const seta=document.createElement("span");seta.className="seta";seta.textContent=aberto?"▲":"▼";seta.setAttribute("aria-hidden","true");li.appendChild(seta);
+    const alternar=()=>{aberto?RANK_ABERTO.delete(x.id):RANK_ABERTO.add(x.id);renderRank()};
+    li.addEventListener("click",e=>{if(!e.target.closest(".rkpos"))alternar()});
+    li.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();alternar()}});
+    if(aberto)li.appendChild(carteiraMini(x.c));
+    ol.appendChild(li);
   });
   renderRobo();
+}
+const RANK_ABERTO=new Set();
+function carteiraMini(c){
+  const box=document.createElement("div");box.className="rkpos";
+  const pos=Object.entries(c.posicoes||{}).sort((a,b)=>a[0].localeCompare(b[0]));
+  box.innerHTML=(pos.length?pos.map(([tk,p])=>{
+    const pago=p.custo/p.qtd, atual=precoDe(tk)??pago, res=p.qtd*atual-p.custo, pc=(atual/pago-1)*100;
+    return `<div class="ln"><span class="tk">${esc(tk)}</span><span class="q">${esc(t("rkLine",{q:p.qtd,p:brl(pago),a:brl(atual)}))}</span><b class="${res<0?"neg":res>0?"pos":""}">${pc>0?"+":""}${dec(pc)}%<small>${sinal(res)}</small></b></div>`;
+  }).join(""):`<div class="cx">${esc(t("rkNone"))}</div>`)+`<div class="cx">${esc(t("rkCash",{v:R$(c.caixa||0)}))}</div>`;
+  return box;
 }
 const nomeRobo=c=>I18N.pt["bot_"+c.roboTipo]?t("bot_"+c.roboTipo):t("botName");
 const ROBO_ABERTO=new Set();
