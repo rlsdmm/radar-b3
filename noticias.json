@@ -1,6 +1,46 @@
 {
- "atualizadoEm": 1795795415472,
+ "atualizadoEm": 1796125478098,
  "itens": [
+  {
+   "tk": "MGLU3",
+   "data": "2026-11-30T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Magazine Luiza sobe 14,8% e lidera as altas do Ibovespa, com a queda dos juros futuros após a indicação de Trabuco para a Fazenda",
+   "titulo_en": "Magazine Luiza rises 14.8% and leads Ibovespa gainers as futures rates fall after Trabuco's nomination as finance minister",
+   "fonte": "Exame",
+   "url": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026",
+   "precoRef": 10.59
+  },
+  {
+   "tk": "GGBR4",
+   "data": "2026-11-30T08:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Gerdau reduz o plano de investimentos de 2026 de R$ 4,7 bi para R$ 4,4 bi e prevê R$ 4,2 bi para 2027",
+   "titulo_en": "Gerdau cuts its 2026 investment plan from R$4.7 bn to R$4.4 bn and plans R$4.2 bn for 2027",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/gerdau-ggbr4-corta-capex-de-2026-para-r-44-bilhoes-2027-tera-r-42-bilhoes-em-investimentos-ccgg/",
+   "precoRef": 25.89
+  },
+  {
+   "tk": "FLRY3",
+   "data": "2026-11-30T08:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Fleury aprova R$ 174,2 milhões em JCP, cerca de R$ 0,32 por ação, para quem tiver a ação em 3 de dezembro",
+   "titulo_en": "Fleury approves R$174.2 million in interest on equity, about R$0.32 per share, for holders on December 3",
+   "fonte": "Investidor10",
+   "url": "https://investidor10.com.br/noticias/fleury-flry3-distribui-r-174-milhoes-em-jcp-veja-quem-recebe-124185/",
+   "precoRef": 24.3
+  },
+  {
+   "tk": "AXIA3",
+   "data": "2026-11-27T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Axia vende 77 milhões de ações preferenciais da ISA Energia por R$ 2,1 bilhões e fica com cerca de 6% da empresa",
+   "titulo_en": "Axia sells 77 million ISA Energia preferred shares for R$2.1 billion and keeps about 6% of the company",
+   "fonte": "Agência iNFRA",
+   "url": "https://agenciainfra.com/blog/axia-vende-r-21-bi-em-acoes-da-isa-energia-e-reduz-participacao-a-6/",
+   "precoRef": 50.67
+  },
   {
    "tk": "PETR4",
    "data": "2026-11-27T12:30:00-03:00",
@@ -60,46 +100,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/petr4-santander-rebaixa-acoes-da-petrobras-para-neutra-com-percepcao-maior-de-risco/",
    "precoRef": 40.55
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-11-23T08:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Petrobras aprova R$ 15,6 bi em dividendos extras e plano de US$ 122 bi para 2027-2031; compra 42% da Neomille (etanol de milho)",
-   "titulo_en": "Petrobras approves R$ 15.6 bn in extra dividends and a US$ 122 bn plan for 2027-2031; buys 42% of Neomille (corn ethanol)",
-   "fonte": "AVNews",
-   "url": "https://www.ativovirtual.com.br/avnews/artigos/petrobras-r-1560-bi-em-dividendos-e-plano-maior",
-   "precoRef": 42.67
-  },
-  {
-   "tk": "RADL3",
-   "data": "2026-11-23T08:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "RD Saúde aprova recompra de até R$ 600 milhões em ações",
-   "titulo_en": "RD Saúde approves a buyback of up to R$ 600 million in shares",
-   "fonte": "Seu Dinheiro",
-   "url": "https://www.seudinheiro.com/2026/empresas/rd-saude-radl3-vai-as-compras-empresa-aprova-recompra-de-ate-r-600-milhoes-em-acoes-lmrs/",
-   "precoRef": 13.72
-  },
-  {
-   "tk": "BRAV3",
-   "data": "2026-11-23T08:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Brava conclui a compra dos 65% restantes do Polo Pescada, que eram da Petrobras",
-   "titulo_en": "Brava completes the purchase of the remaining 65% of the Pescada cluster from Petrobras",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/rd-saude-radl3-brava-energia-brav3-jbs-jbss32-e-outros-destaques-desta-segunda-feira-mlem/",
-   "precoRef": 12.83
-  },
-  {
-   "tk": "B3SA3",
-   "data": "2026-11-22T20:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "UBS BB rebaixa a B3 de compra para neutra e corta o preço-alvo, citando juros altos por mais tempo",
-   "titulo_en": "UBS BB downgrades B3 from buy to neutral and cuts its price target, citing interest rates staying high for longer",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/ubs-bb-rebaixa-b3-b3sa3-para-neutra-e-corta-preco-alvo-em-40-veja-os-motivos-lmrs/",
-   "precoRef": 14.28
   }
  ]
 }
