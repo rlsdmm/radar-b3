@@ -1,6 +1,26 @@
 {
- "atualizadoEm": 1796125478098,
+ "atualizadoEm": 1796126567151,
  "itens": [
+  {
+   "tk": "CMIG4",
+   "data": "2026-11-30T20:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Cemig elege Otto Levy Reis, diretor da CSN Mineração, como novo presidente a partir de 6 de janeiro de 2027",
+   "titulo_en": "Cemig elects Otto Levy Reis, an executive at CSN Mineração, as its new CEO starting January 6, 2027",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/cemig-elege-otto-reis-como-novo-presidente-da-companhia/",
+   "precoRef": 11.47
+  },
+  {
+   "tk": "EQTL3",
+   "data": "2026-11-30T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Equatorial aprova R$ 288,9 milhões em JCP, R$ 0,23 por ação, para quem tiver a ação em 3 de dezembro",
+   "titulo_en": "Equatorial approves R$ 288.9 million in interest on equity, R$ 0.23 per share, for shareholders on December 3",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/16817/equatorial-eqtl3-aprova-jcp-de-r-023-por-acao-data-com-em-3-12",
+   "precoRef": 38.85
+  },
   {
    "tk": "MGLU3",
    "data": "2026-11-30T17:00:00-03:00",
@@ -30,6 +50,16 @@
    "fonte": "Investidor10",
    "url": "https://investidor10.com.br/noticias/fleury-flry3-distribui-r-174-milhoes-em-jcp-veja-quem-recebe-124185/",
    "precoRef": 24.3
+  },
+  {
+   "tk": "RDOR3",
+   "data": "2026-11-27T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Rede D'Or antecipa de 30 para 9 de dezembro o pagamento de R$ 2,1 bilhões em dividendos já aprovados",
+   "titulo_en": "Rede D'Or moves up the payment of R$ 2.1 billion in already approved dividends from December 30 to December 9",
+   "fonte": "Gazeta Mercantil",
+   "url": "https://gazetamercantil.com/rede-dor-rdor3-antecipa-pagamento-dividendos-dezembro-2026",
+   "precoRef": 39.57
   },
   {
    "tk": "AXIA3",
