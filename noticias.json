@@ -1,6 +1,36 @@
 {
- "atualizadoEm": 1796126567151,
+ "atualizadoEm": 1796168416088,
  "itens": [
+  {
+   "tk": "RENT3",
+   "data": "2026-12-01T13:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Localiza cai cerca de 9% após Goldman Sachs dizer que a queda dos preços dos carros na Tabela Fipe pode elevar a depreciação da frota",
+   "titulo_en": "Localiza falls about 9% after Goldman Sachs says lower car prices in the Fipe table may raise fleet depreciation",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/localiza-e-movida-desabam-na-b3-queda-nos-precos-dos-carros-usados-ameaca-lucros-das-locadoras",
+   "precoRef": 34.87
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-01T12:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Banco do Brasil lidera as altas do Ibovespa após reportagens de que o governo avalia trocar o presidente do banco",
+   "titulo_en": "Banco do Brasil leads Ibovespa gains after reports that the government is considering replacing the bank's CEO",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/bbas3-acoes-do-banco-do-brasil-saltam-4-com-especulacoes-sobre-nomes-para-ceo/",
+   "precoRef": 16.68
+  },
+  {
+   "tk": "VALE3",
+   "data": "2026-12-01T09:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Primeira prévia do Ibovespa para 2027 reduz o peso da Vale no índice de 11,2% para 9,6%",
+   "titulo_en": "First preview of the 2027 Ibovespa portfolio cuts Vale's weight in the index from 11.2% to 9.6%",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-de-cara-nova-em-2027-veja-as-duas-acoes-que-podem-entrar-no-principal-indice-da-bolsa-brasileira/",
+   "precoRef": 57.6
+  },
   {
    "tk": "CMIG4",
    "data": "2026-11-30T20:00:00-03:00",
