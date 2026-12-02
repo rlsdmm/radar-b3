@@ -1,6 +1,16 @@
 {
- "atualizadoEm": 1796223476508,
+ "atualizadoEm": 1796227369097,
  "itens": [
+  {
+   "tk": "PETR4",
+   "data": "2026-12-02T12:33:00-03:00",
+   "tom": "neutra",
+   "titulo": "Presidente da Petrobras diz que a queda das ações após a eleição é temporária e que a empresa pode voltar a pagar dividendos extras se as finanças permitirem",
+   "titulo_en": "Petrobras CEO says the post-election drop in its shares is temporary and that the company may resume extra dividends if its finances allow",
+   "fonte": "Reuters",
+   "url": "https://br.investing.com/news/commodities-news/petrobras-considera-queda-no-mercado-como-algo-temporario-e-espera-retorno-dos-investidores-2143174",
+   "precoRef": 41.79
+  },
   {
    "tk": "EGIE3",
    "data": "2026-12-02T10:23:00-03:00",
@@ -30,6 +40,16 @@
    "fonte": "Fato relevante (CVM)",
    "url": "https://visnoinvest.com.br/news/16851/azzas-azza3-aprova-reorganizacao-e-cisao-para-criar-arezzo-co-e-soma",
    "precoRef": 15.8
+  },
+  {
+   "tk": "SBSP3",
+   "data": "2026-12-01T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Arsesp aprova reajuste médio de 6,2% nas tarifas da Sabesp a partir de janeiro; o resto do ajuste de 21,6% será coberto pelo fundo estadual Fausp",
+   "titulo_en": "Arsesp approves an average 6.2% increase in Sabesp's tariffs from January; the rest of the 21.6% adjustment will be covered by the state Fausp fund",
+   "fonte": "Agência iNFRA",
+   "url": "https://agenciainfra.com/blog/sabesp-tera-reajuste-medio-de-62-nas-tarifas-a-partir-de-janeiro/",
+   "precoRef": 29.63
   },
   {
    "tk": "VBBR3",
