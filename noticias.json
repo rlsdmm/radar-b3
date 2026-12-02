@@ -1,6 +1,26 @@
 {
- "atualizadoEm": 1796212946918,
+ "atualizadoEm": 1796223476508,
  "itens": [
+  {
+   "tk": "EGIE3",
+   "data": "2026-12-02T10:23:00-03:00",
+   "tom": "positiva",
+   "titulo": "Morgan Stanley eleva a recomendação da Engie Brasil para neutra e reduz o preço-alvo de R$ 35 para R$ 33",
+   "titulo_en": "Morgan Stanley upgrades Engie Brasil to neutral and cuts its price target from R$35 to R$33",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/morgan-mantem-recomendacao-de-compra-para-axia-e-copel-e-eleva-engie-para-neutra/",
+   "precoRef": 26.34
+  },
+  {
+   "tk": "CPLE3",
+   "data": "2026-12-02T10:23:00-03:00",
+   "tom": "positiva",
+   "titulo": "Morgan Stanley mantém recomendação de compra para a Copel e eleva o preço-alvo de R$ 18,50 para R$ 19,50",
+   "titulo_en": "Morgan Stanley keeps a buy rating on Copel and raises its price target from R$18.50 to R$19.50",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/morgan-mantem-recomendacao-de-compra-para-axia-e-copel-e-eleva-engie-para-neutra/",
+   "precoRef": 15.87
+  },
   {
    "tk": "AZZA3",
    "data": "2026-12-01T21:58:00-03:00",
@@ -22,6 +42,16 @@
    "precoRef": 32.84
   },
   {
+   "tk": "VALE3",
+   "data": "2026-12-01T14:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Vale diz que pode cortar cerca de 5 milhões de toneladas da produção prevista se o minério de ferro continuar barato",
+   "titulo_en": "Vale says it could cut about 5 million tonnes from planned output if iron ore prices stay low",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/parte-da-producao-de-minerio-de-ferro-sera-interrompida-por-baixos-precos-diz-vale/",
+   "precoRef": 57.6
+  },
+  {
    "tk": "RENT3",
    "data": "2026-12-01T13:00:00-03:00",
    "tom": "negativa",
@@ -32,6 +62,16 @@
    "precoRef": 34.87
   },
   {
+   "tk": "SUZB3",
+   "data": "2026-12-01T12:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Suzano aumenta preços da celulose em dezembro: US$ 20 por tonelada na China e US$ 50 nas Américas e na Europa",
+   "titulo_en": "Suzano raises pulp prices for December: US$20 per tonne in China and US$50 in the Americas and Europe",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/suzano-aumenta-precos-de-celulose-em-dezembro/",
+   "precoRef": 53.06
+  },
+  {
    "tk": "BBAS3",
    "data": "2026-12-01T12:00:00-03:00",
    "tom": "positiva",
@@ -40,6 +80,16 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/bbas3-acoes-do-banco-do-brasil-saltam-4-com-especulacoes-sobre-nomes-para-ceo/",
    "precoRef": 16.68
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-01T10:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Petrobras amplia as opções de contratos de venda de gás natural, com prazos de 1 a 4 anos e preços ligados ao Brent ou ao Henry Hub",
+   "titulo_en": "Petrobras expands its natural gas sales contract options, with 1- to 4-year terms and prices linked to Brent or Henry Hub",
+   "fonte": "Reuters",
+   "url": "https://br.investing.com/news/commodities-news/petrobras-anuncia-ampliacao-de-opcoes-de-contratos-de-gas-natural-para-clientes-2141659",
+   "precoRef": 41.83
   },
   {
    "tk": "VALE3",
@@ -180,16 +230,6 @@
    "fonte": "Fato relevante (CVM)",
    "url": "",
    "precoRef": 3.52
-  },
-  {
-   "tk": "EMBJ3",
-   "data": "2026-11-25T11:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Embraer chega a cair cerca de 7% após novas tarifas dos EUA que incluem aviões prontos",
-   "titulo_en": "Embraer falls as much as about 7% after new US tariffs that include finished aircraft",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-25112026/",
-   "precoRef": 107.5
   }
  ]
 }
