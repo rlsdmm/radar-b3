@@ -1,6 +1,26 @@
 {
- "atualizadoEm": 1796168987463,
+ "atualizadoEm": 1796212946918,
  "itens": [
+  {
+   "tk": "AZZA3",
+   "data": "2026-12-01T21:58:00-03:00",
+   "tom": "neutra",
+   "titulo": "Azzas aprova reorganização com cisão que separa Arezzo&Co e Soma em duas empresas na bolsa",
+   "titulo_en": "Azzas approves a reorganization with a spin-off that splits Arezzo&Co and Soma into two listed companies",
+   "fonte": "Fato relevante (CVM)",
+   "url": "https://visnoinvest.com.br/news/16851/azzas-azza3-aprova-reorganizacao-e-cisao-para-criar-arezzo-co-e-soma",
+   "precoRef": 15.8
+  },
+  {
+   "tk": "VBBR3",
+   "data": "2026-12-01T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Vibra aprova R$ 557 milhões em JCP, cerca de R$ 0,47 por ação, para quem tiver a ação em 30 de dezembro",
+   "titulo_en": "Vibra approves R$ 557 million in interest on capital, about R$ 0.47 per share, for holders on December 30",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/16847/vibra-vbbr3-aprova-jcp-de-r-04655-por-acao-data-com-em-30-12",
+   "precoRef": 32.84
+  },
   {
    "tk": "RENT3",
    "data": "2026-12-01T13:00:00-03:00",
@@ -32,6 +52,16 @@
    "precoRef": 57.6
   },
   {
+   "tk": "VALE3",
+   "data": "2026-12-01T08:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Vale prevê produzir de 325 a 340 milhões de toneladas de minério de ferro em 2027, perto dos 335 milhões de 2026",
+   "titulo_en": "Vale expects to produce 325 to 340 million tonnes of iron ore in 2027, close to the 335 million of 2026",
+   "fonte": "InvestNews",
+   "url": "https://investnews.com.br/negocios/vale-mantem-producao-de-minerio-de-ferro-estavel-apesar-de-cenario-mais-dificil-em-2027/",
+   "precoRef": 57.6
+  },
+  {
    "tk": "CMIG4",
    "data": "2026-11-30T20:00:00-03:00",
    "tom": "neutra",
@@ -60,6 +90,16 @@
    "fonte": "Exame",
    "url": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026",
    "precoRef": 10.59
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-11-30T09:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "JPMorgan rebaixa Petrobras de compra para neutra e corta o preço-alvo de PETR4 de R$ 56,50 para R$ 50",
+   "titulo_en": "JPMorgan downgrades Petrobras from overweight to neutral and cuts the PETR4 price target from R$ 56.50 to R$ 50",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/acoes/petrobras-petr4-cai-apos-rebaixamento-jp-morgan/",
+   "precoRef": 42.14
   },
   {
    "tk": "GGBR4",
@@ -150,16 +190,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-25112026/",
    "precoRef": 107.5
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-11-25T09:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Santander rebaixa Petrobras de compra para neutra e reduz preço-alvo, citando mais risco no novo plano de investimentos",
-   "titulo_en": "Santander downgrades Petrobras from buy to neutral and cuts its price target, citing higher risk in the new investment plan",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/petr4-santander-rebaixa-acoes-da-petrobras-para-neutra-com-percepcao-maior-de-risco/",
-   "precoRef": 40.55
   }
  ]
 }
