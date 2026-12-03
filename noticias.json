@@ -1,6 +1,16 @@
 {
- "atualizadoEm": 1796299350968,
+ "atualizadoEm": 1796313748543,
  "itens": [
+  {
+   "tk": "TOTS3",
+   "data": "2026-12-03T10:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Citi rebaixa a Totvs de compra para neutra, com preço-alvo de R$ 40, e também corta VTEX e LWSA",
+   "titulo_en": "Citi downgrades Totvs from buy to neutral with a R$ 40 price target, and also cuts VTEX and LWSA",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/totvs-tots3-citi-ve-pouco-espaco-para-novas-altas-e-corta-recomendacao-para-neutra/",
+   "precoRef": 35.03
+  },
   {
    "tk": "ISAE4",
    "data": "2026-12-02T20:00:00-03:00",
@@ -12,6 +22,36 @@
    "precoRef": 26.61
   },
   {
+   "tk": "VBBR3",
+   "data": "2026-12-02T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Vibra aprova R$ 1,05 bilhão em dividendos, cerca de R$ 0,88 por ação, pagos em março e junho de 2027",
+   "titulo_en": "Vibra approves R$ 1.05 billion in dividends, about R$ 0.88 per share, paid in March and June 2027",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/vibra-energia-vbbr3-aprova-r-105-bilhao-em-dividendos/",
+   "precoRef": 32.2
+  },
+  {
+   "tk": "EGIE3",
+   "data": "2026-12-02T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Engie vence o primeiro leilão de baterias do país com dois projetos de 300 MW na Bahia e receita fixa de R$ 263,7 milhões por ano",
+   "titulo_en": "Engie wins Brazil's first battery auction with two 300 MW projects in Bahia and fixed revenue of R$ 263.7 million a year",
+   "fonte": "Engie",
+   "url": "https://www.engie.com.br/imprensa/press-releases/engie-brasil-vence-leilao-inedito-de-baterias/",
+   "precoRef": 25.79
+  },
+  {
+   "tk": "CPFE3",
+   "data": "2026-12-02T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "CPFL vence o leilão de baterias com três projetos de 30 MW em Itá (SC), com receita estimada de R$ 74 milhões por ano",
+   "titulo_en": "CPFL wins the battery auction with three 30 MW projects in Itá (SC), with estimated revenue of R$ 74 million a year",
+   "fonte": "Canal Solar",
+   "url": "https://canalsolar.com.br/primeiro-leilao-de-baterias-vencedores-brasil/",
+   "precoRef": 43.94
+  },
+  {
    "tk": "SUZB3",
    "data": "2026-12-02T19:00:00-03:00",
    "tom": "neutra",
@@ -20,6 +60,36 @@
    "fonte": "Comunicado ao mercado",
    "url": "",
    "precoRef": 51.15
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-02T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Magazine Luiza cai 11,1% e lidera as quedas do Ibovespa, depois que o PIB do 3º trimestre recuou 0,4%",
+   "titulo_en": "Magazine Luiza falls 11.1% and leads the Ibovespa's losses after third-quarter GDP shrank 0.4%",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-brasil-hoje-quarta-2",
+   "precoRef": 12.04
+  },
+  {
+   "tk": "EMBJ3",
+   "data": "2026-12-02T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Embraer sobe 3,5% e lidera as altas do Ibovespa, com investidores buscando empresas menos dependentes da economia brasileira",
+   "titulo_en": "Embraer rises 3.5% and leads the Ibovespa's gains as investors seek companies less dependent on Brazil's economy",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-brasil-hoje-quarta-2",
+   "precoRef": 106.69
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-02T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Banco do Brasil cai 4,8% e puxa a queda dos bancos no Ibovespa após o PIB mais fraco que o esperado",
+   "titulo_en": "Banco do Brasil falls 4.8% and leads banks lower on the Ibovespa after weaker-than-expected GDP",
+   "fonte": "InfoMoney",
+   "url": "https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026",
+   "precoRef": 17.15
   },
   {
    "tk": "CSNA3",
@@ -280,16 +350,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/axia-energia-axia3-aprova-resgate-de-r-6-bilhoes-em-acoes-preferenciais-classe-c/",
    "precoRef": 48.77
-  },
-  {
-   "tk": "PCAR3",
-   "data": "2026-11-26T10:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "GPA diz em fato relevante que negocia acordo de dívidas tributárias com a Receita, ainda sem nada assinado",
-   "titulo_en": "GPA says in a material fact it is negotiating a tax debt settlement with the Revenue Service, with nothing signed yet",
-   "fonte": "Fato relevante (CVM)",
-   "url": "",
-   "precoRef": 3.52
   }
  ]
 }
