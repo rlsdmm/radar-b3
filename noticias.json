@@ -1,6 +1,46 @@
 {
- "atualizadoEm": 1796227369097,
+ "atualizadoEm": 1796299350968,
  "itens": [
+  {
+   "tk": "ISAE4",
+   "data": "2026-12-02T20:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Fundos da SPX passam a ter cerca de 7,86% das ações preferenciais da ISA Energia e dizem não buscar o controle",
+   "titulo_en": "SPX funds now hold about 7.86% of ISA Energia's preferred shares and say they do not seek control",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/momento-b3-sanepar-suzano-cpfl-energia-isa-energia-e-os-principais-destaques-desta-quinta-feira-03",
+   "precoRef": 26.61
+  },
+  {
+   "tk": "SUZB3",
+   "data": "2026-12-02T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Suzano conclui a compra de 10% da Imetame Logística Porto, que constrói um porto em Aracruz (ES), após aprovação do Cade",
+   "titulo_en": "Suzano completes the purchase of 10% of Imetame Logística Porto, which is building a port in Aracruz (ES), after antitrust approval",
+   "fonte": "Comunicado ao mercado",
+   "url": "",
+   "precoRef": 51.15
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-02T15:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "CSN cai cerca de 8% sem fato novo, com analistas preocupados com a dívida de R$ 44,9 bilhões e o consumo de caixa",
+   "titulo_en": "CSN falls about 8% with no new announcement, as analysts worry about its R$ 44.9 billion debt and cash burn",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/csn-csna3-acoes-desabam-divida-analistas/",
+   "precoRef": 3.81
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-02T13:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Acionistas do Magazine Luiza aprovam tirar do estatuto a \"pílula de veneno\", que obrigava quem chegasse a 20% da empresa a comprar todas as ações; a ação cai 11,1% no dia",
+   "titulo_en": "Magazine Luiza shareholders approve removing the \"poison pill\" that forced anyone reaching 20% of the company to bid for all shares; the stock falls 11.1% on the day",
+   "fonte": "InvestNews",
+   "url": "https://investnews.com.br/negocios/magazine-luiza-opa-poison-pill-estatuto/",
+   "precoRef": 12.04
+  },
   {
    "tk": "PETR4",
    "data": "2026-12-02T12:33:00-03:00",
