@@ -1,6 +1,46 @@
 {
- "atualizadoEm": 1796313748543,
+ "atualizadoEm": 1796385742511,
  "itens": [
+  {
+   "tk": "AZZA3",
+   "data": "2026-12-03T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Azzas cai 7,5% e lidera as quedas do Ibovespa, com varejo pressionado pela alta dos juros",
+   "titulo_en": "Azzas falls 7.5% and leads Ibovespa losers, with retailers hit by higher interest rates",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-111-pressionado-por-incertezas-fiscais-davs/",
+   "precoRef": 15.0
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-03T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Magazine Luiza cai mais 7,3% e soma perda de cerca de 18% em dois pregões, com a alta dos juros",
+   "titulo_en": "Magazine Luiza falls another 7.3%, down about 18% over two sessions, as interest rates rise",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-111-pressionado-por-incertezas-fiscais-davs/",
+   "precoRef": 10.7
+  },
+  {
+   "tk": "BRAV3",
+   "data": "2026-12-03T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Brava Energia cai 6% e fecha a R$ 12,27, sem fato novo da empresa",
+   "titulo_en": "Brava Energia falls 6% to close at R$ 12.27, with no new company news",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
+   "precoRef": 13.06
+  },
+  {
+   "tk": "SUZB3",
+   "data": "2026-12-03T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Suzano sobe 1,8% e lidera as altas do Ibovespa, com a alta do dólar",
+   "titulo_en": "Suzano rises 1.8% and leads Ibovespa gainers as the dollar strengthens",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/mercados-brasil-fechamento-b3-ibovespa-hoje-qui",
+   "precoRef": 51.15
+  },
   {
    "tk": "TOTS3",
    "data": "2026-12-03T10:00:00-03:00",
@@ -10,6 +50,16 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/totvs-tots3-citi-ve-pouco-espaco-para-novas-altas-e-corta-recomendacao-para-neutra/",
    "precoRef": 35.03
+  },
+  {
+   "tk": "PCAR3",
+   "data": "2026-12-03T08:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Justiça nega reconhecer no Brasil a reestruturação francesa do Casino e mantém as obrigações de indenizar o GPA; ainda cabe recurso",
+   "titulo_en": "Court refuses to recognize Casino's French restructuring in Brazil and keeps its indemnity obligations to GPA; the ruling can be appealed",
+   "fonte": "Reuters",
+   "url": "https://br.investing.com/news/stock-market-news/justica-da-vitoria-ao-gpa-em-disputa-com-o-grupo-casino-2144183",
+   "precoRef": 3.72
   },
   {
    "tk": "ISAE4",
@@ -330,26 +380,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/por-que-petrobras-petr4-recua-em-dia-de-euforia-no-ibovespa/",
    "precoRef": 43.19
-  },
-  {
-   "tk": "BBAS3",
-   "data": "2026-11-26T20:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Banco do Brasil responde à CVM e diz que não mudou os critérios de perdas esperadas no crédito ao agro",
-   "titulo_en": "Banco do Brasil replies to the CVM and says it has not changed its expected-loss criteria for agribusiness loans",
-   "fonte": "Suno",
-   "url": "https://suno.com.br/noticias/bbas3-banco-do-brasil-agro-271126",
-   "precoRef": 16.54
-  },
-  {
-   "tk": "AXIA3",
-   "data": "2026-11-26T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Axia aprova resgate de R$ 6 bilhões em ações preferenciais classe C, a R$ 46,16 cada, com opção de converter em ações ordinárias",
-   "titulo_en": "Axia approves a R$ 6 billion redemption of class C preferred shares at R$ 46.16 each, with the option to convert into common shares",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/axia-energia-axia3-aprova-resgate-de-r-6-bilhoes-em-acoes-preferenciais-classe-c/",
-   "precoRef": 48.77
   }
  ]
 }
