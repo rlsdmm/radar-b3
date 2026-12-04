@@ -1,66 +1,66 @@
 {
- "atualizadoEm": "27/11/2026",
+ "atualizadoEm": "04/12/2026",
  "resumo": [
-  "Fazenda: Luiz Carlos Trabuco, presidente do conselho do Bradesco, aceitou o convite de Lula em 26/11 e assume a Fazenda em janeiro de 2027. O Ibovespa subiu cerca de 6% na semana e fechou a sexta perto de 176,6 mil pontos. O dólar caiu cerca de 7% na semana, a maior queda semanal desde 2008, e fechou perto de R$ 5,51, mas uma fonte registrou R$ 5,55.",
-  "Contas públicas: o nome agradou, e os juros futuros caíram, com a taxa do Tesouro Prefixado 2032 indo de 14,82% para 14,12%. A meta fiscal de 2027 ainda está em negociação e os gastos obrigatórios crescem mais rápido que a receita. Para o economista-chefe da XP, o maior desafio de Trabuco será negociar no Congresso uma reforma desses gastos.",
-  "Juros: a Selic está em 13,75% e o mercado espera manutenção no Copom de 8 e 9 de dezembro. No Focus de 23/11, a Selic esperada para o fim de 2027 subiu de 12,75% para 13%. Economistas dizem que o juro deve ficar alto por mais tempo, e o HSBC só vê cortes depois de março de 2027.",
-  "Inflação: o IPCA-15 de novembro subiu 0,22%, abaixo dos 0,35% esperados, um alívio. Mesmo assim, o Focus elevou a inflação esperada para 5,15% em 2026 e 5,12% em 2027, acima do teto de 4,5%. As edições do Focus citadas pelas fontes não batem entre si, então os números exatos devem ser conferidos no Banco Central.",
-  "Exterior: o Irã continua atacando navios no estreito de Ormuz, onde o tráfego está em cerca de metade do normal. O Brent fechou a sexta perto de US$ 95, com alta de cerca de 3% na semana. Nos EUA, o mercado dá mais de 90% de chance de o Fed subir os juros em 9 de dezembro, e os juros de 10 anos estão perto de 4,9%."
+  "Fazenda: em 1º/12, Luiz Carlos Trabuco fez o primeiro discurso como futuro ministro e prometeu cumprir a meta fiscal e conter a alta dos gastos a partir de 2027. Mesmo assim, o otimismo da semana passada esfriou. O Ibovespa caiu 3,56% na semana e fechou a sexta perto de 170,3 mil pontos, e o dólar subiu cerca de 3,5%, para perto de R$ 5,71.",
+  "Contas públicas: o governo adiou para a semana que vem, por volta de 7 ou 8/12, o envio ao Congresso da segunda etapa do ajuste fiscal, com uma PEC e um projeto de lei. As fontes divergem sobre o tamanho: há estimativas de R$ 50 bilhões a R$ 80 bilhões. Segundo as reportagens, o mercado não gostou do atraso, e a dívida deve passar de cerca de 83% para 87% do PIB em 2027 pelas projeções do Prisma Fiscal.",
+  "Juros: a Selic está em 13,75% e o mercado espera manutenção no Copom de 8 e 9 de dezembro. No Focus de 30/11, a Selic esperada para o fim de 2026 ficou em 13,75%. A economia perdeu força: o PIB caiu 0,4% no terceiro trimestre, a primeira queda desde 2021, pior que a queda de 0,2% a 0,3% esperada pelos analistas.",
+  "Inflação: o Focus de 30/11 elevou a inflação esperada para 5,17% em 2026 e 5,19% em 2027, acima do teto de 4,5%. A previsão do dólar para o fim de 2026 subiu de R$ 5,55 para R$ 5,60. A coleta desse Focus terminou em 27/11, logo depois do anúncio de Trabuco.",
+  "Exterior: o Brent fechou a sexta perto de US$ 91,6, abaixo dos cerca de US$ 95 da semana anterior, com estoques altos nos EUA, mas a troca de contrato no começo da semana atrapalha a comparação. As notícias sobre Ormuz divergem: o Irã relatou ataques com minas a petroleiros, enquanto analistas citam fluxo de navios se recuperando. Nos EUA, o emprego caiu em novembro, o juro de 10 anos recuou para perto de 5%, e o mercado ainda dá mais de 90% de chance de alta do Fed em 9/12."
  ],
  "setores": [
   {
    "setor": "Petróleo e gás",
    "efeito": "favoravel",
-   "motivo": "Brent perto de US$ 95 com ataques em Ormuz. Riscos: dólar mais barato reduz a receita em reais e há imposto de 12% na exportação de óleo.",
-   "motivo_en": "Brent near US$ 95 with attacks in Hormuz. Risks: a cheaper dollar cuts revenue in reais and there is a 12% tax on crude exports."
+   "motivo": "Brent perto de US$ 92 segue alto com a tensão em Ormuz, e o dólar mais caro ajuda a receita em reais. Riscos: estoques altos nos EUA pesaram no preço na semana e há imposto de 12% na exportação de óleo.",
+   "motivo_en": "Brent near US$ 92 remains high with tension in Hormuz, and a stronger dollar helps revenue in reais. Risks: high US inventories weighed on prices this week and there is a 12% tax on crude exports."
   },
   {
    "setor": "Papel e celulose",
    "efeito": "misto",
-   "motivo": "Exportadoras: a queda de cerca de 7% do dólar na semana reduz a receita em reais, que antes era o principal apoio.",
-   "motivo_en": "Exporters: the dollar falling about 7% in the week cuts their revenue in reais, which had been their main support."
+   "motivo": "Exportadoras: a alta de cerca de 3,5% do dólar na semana ajuda a receita em reais, mas recupera só parte da queda da semana anterior.",
+   "motivo_en": "Exporters: the dollar rising about 3.5% in the week helps revenue in reais, but recovers only part of the previous week's drop."
   },
   {
    "setor": "Saneamento",
    "efeito": "favoravel",
-   "motivo": "Visto como defensivo, com contratos longos. A Sabesp agradou no balanço.",
-   "motivo_en": "Seen as defensive, with long contracts. Sabesp's earnings pleased the market."
+   "motivo": "Visto como defensivo, com contratos longos, o que pesa a favor numa semana de bolsa em queda.",
+   "motivo_en": "Seen as defensive, with long contracts, which helps in a week of falling stocks."
   },
   {
    "setor": "Seguros",
    "efeito": "favoravel",
-   "motivo": "Juros altos aumentam o ganho com o dinheiro das reservas.",
-   "motivo_en": "High rates increase the income earned on reserves."
+   "motivo": "Juros altos aumentam o ganho com o dinheiro das reservas, e a Selic deve seguir em 13,75%.",
+   "motivo_en": "High rates increase the income earned on reserves, and the Selic is expected to stay at 13.75%."
   },
   {
    "setor": "Mineração e siderurgia",
    "efeito": "misto",
-   "motivo": "O dólar mais barato reduz a receita das exportadoras, o minério anda de lado e a siderurgia sofre com importados.",
-   "motivo_en": "A cheaper dollar cuts exporters' revenue, iron ore is flat and steelmakers suffer from imports."
+   "motivo": "O dólar mais caro na semana ajuda as exportadoras, mas a siderurgia sofre com importados e a economia brasileira desacelerou.",
+   "motivo_en": "A stronger dollar this week helps exporters, but steelmakers suffer from imports and Brazil's economy slowed."
   },
   {
    "setor": "Indústria",
    "efeito": "misto",
-   "motivo": "Exportação ajuda, mas a demanda no Brasil desacelera. A WEG decepcionou no balanço.",
-   "motivo_en": "Exports help, but demand in Brazil is slowing. WEG's earnings disappointed."
+   "motivo": "A indústria cresceu no PIB do terceiro trimestre e a exportação ajuda, mas a demanda no Brasil desacelera.",
+   "motivo_en": "Industry grew in third-quarter GDP and exports help, but demand in Brazil is slowing."
   },
   {
    "setor": "Energia",
    "efeito": "misto",
-   "motivo": "Defensivo por contratos longos e ajudado pela queda dos juros futuros, mas tem muita dívida e a Selic deve ficar alta por mais tempo.",
-   "motivo_en": "Defensive thanks to long contracts and helped by falling future rates, but carries a lot of debt and the Selic should stay high for longer."
+   "motivo": "Defensivo por contratos longos, mas tem muita dívida, e a Selic deve ficar alta por mais tempo com o atraso do ajuste fiscal.",
+   "motivo_en": "Defensive thanks to long contracts, but carries a lot of debt, and the Selic should stay high for longer with the fiscal package delayed."
   },
   {
    "setor": "Banco",
    "efeito": "misto",
-   "motivo": "A escolha de Trabuco agradou e os grandes bancos lucram bem, mas o setor segue sensível à política e à inadimplência com juro alto.",
-   "motivo_en": "The Trabuco pick pleased the market and large banks are very profitable, but the sector remains sensitive to politics and to defaults with high rates."
+   "motivo": "Os grandes bancos lucram bem com juro alto, mas o efeito Trabuco esfriou e o PIB em queda aumenta o risco de inadimplência.",
+   "motivo_en": "Large banks are very profitable with high rates, but the Trabuco effect cooled and falling GDP raises default risk."
   },
   {
    "setor": "Alimentos e agro",
    "efeito": "misto",
-   "motivo": "Exporta em dólar, que ficou mais barato na semana, e custos e preços agrícolas variam muito.",
-   "motivo_en": "Exports in dollars, which got cheaper this week, and farm costs and prices swing a lot."
+   "motivo": "A agropecuária cresceu no PIB e o dólar mais caro ajuda quem exporta, mas custos e preços agrícolas variam muito.",
+   "motivo_en": "Farming grew in GDP and a stronger dollar helps exporters, but farm costs and prices swing a lot."
   },
   {
    "setor": "Telecom e tecnologia",
@@ -71,26 +71,26 @@
   {
    "setor": "Varejo e consumo",
    "efeito": "desfavoravel",
-   "motivo": "A Selic de 13,75% encarece o crédito e segura o consumo, mesmo com o dólar mais barato aliviando importados.",
-   "motivo_en": "A 13.75% Selic makes credit expensive and holds back spending, even as a cheaper dollar eases import costs."
+   "motivo": "A Selic de 13,75% encarece o crédito e os serviços puxaram a queda do PIB, sinal de consumo mais fraco.",
+   "motivo_en": "A 13.75% Selic makes credit expensive and services led the GDP drop, a sign of weaker spending."
   },
   {
    "setor": "Shopping",
    "efeito": "desfavoravel",
-   "motivo": "Sensível à Selic alta e ao consumo.",
-   "motivo_en": "Sensitive to a high Selic and to consumer spending."
+   "motivo": "Sensível à Selic alta e ao consumo, que perdeu força no terceiro trimestre.",
+   "motivo_en": "Sensitive to a high Selic and to consumer spending, which lost steam in the third quarter."
   },
   {
    "setor": "Construção",
    "efeito": "desfavoravel",
-   "motivo": "Financiamento imobiliário caro com Selic alta.",
-   "motivo_en": "Mortgages are expensive with a high Selic."
+   "motivo": "Financiamento imobiliário caro com Selic alta, e o investimento caiu para 16,8% do PIB.",
+   "motivo_en": "Mortgages are expensive with a high Selic, and investment fell to 16.8% of GDP."
   },
   {
    "setor": "Saúde",
    "efeito": "desfavoravel",
-   "motivo": "Empresas endividadas sofrem com juro alto.",
-   "motivo_en": "Indebted companies suffer with high rates."
+   "motivo": "Empresas endividadas sofrem com juro alto por mais tempo.",
+   "motivo_en": "Indebted companies suffer with rates staying high for longer."
   },
   {
    "setor": "Transporte e logística",
@@ -101,41 +101,41 @@
   {
    "setor": "Educação",
    "efeito": "desfavoravel",
-   "motivo": "Depende de crédito estudantil e do bolso do aluno.",
-   "motivo_en": "Depends on student loans and on students' budgets."
+   "motivo": "Depende de crédito estudantil e do bolso do aluno, num momento de economia mais fraca.",
+   "motivo_en": "Depends on student loans and on students' budgets, at a time of a weaker economy."
   }
  ],
  "fontes": [
   {
    "nome": "Suno (Ibovespa e dólar na semana)",
-   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"
+   "url": "https://www.suno.com.br/noticias/ibovespa-fechamento-semanal-dolar/"
   },
   {
-   "nome": "ND Mais (Trabuco e Copom)",
-   "url": "https://ndmais.com.br/economia/negocios/ministro-da-fazenda-luiz-carlos-trabuco/"
+   "nome": "SpaceMoney (ajuste fiscal adiado)",
+   "url": "https://www.spacemoney.com.br/politica/ajuste-fiscal-congresso-adiado/"
   },
   {
    "nome": "InfoMoney (Focus)",
-   "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-23112026/"
+   "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
   },
   {
-   "nome": "Forbes (IPCA-15)",
-   "url": "https://forbes.com.br/forbes-money/2026/11/ipca-15-da-alivio-mas-economistas-veem-selic-alta-por-mais-tempo/"
+   "nome": "IBGE (PIB do 3º trimestre)",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos"
   },
   {
-   "nome": "InfoMoney (petróleo)",
-   "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-27112026/"
+   "nome": "O Povo (petróleo)",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/04/petroleo-fecha-em-queda-com-alivio-nas-preocupacoes-com-a-oferta-e-oriente-medio-no-radar.html"
   },
   {
-   "nome": "CNBC (Treasuries e Fed)",
-   "url": "https://www.cnbc.com/2026/11/23/treasury-yields-bonds-fed.html"
+   "nome": "Bloomberg (Treasuries e Fed)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
   }
  ],
  "resumo_en": [
-  "Finance Ministry: Luiz Carlos Trabuco, chairman of Bradesco's board, accepted Lula's invitation on Nov 26 and takes over the Finance Ministry in January 2027. The Ibovespa rose about 6% in the week and closed Friday near 176.6k points. The dollar fell about 7% in the week, its biggest weekly drop since 2008, and closed near R$ 5.51, though one source recorded R$ 5.55.",
-  "Public finances: the pick pleased the market, and future rates fell, with the 2032 fixed-rate Treasury yield going from 14.82% to 14.12%. The 2027 fiscal target is still being negotiated and mandatory spending grows faster than revenue. For XP's chief economist, Trabuco's biggest challenge will be negotiating a reform of that spending in Congress.",
-  "Interest rates: the Selic is at 13.75% and the market expects it to be held at the Dec 8 and 9 Copom meeting. In the Nov 23 Focus survey, the expected Selic for end-2027 rose from 12.75% to 13%. Economists say rates should stay high for longer, and HSBC only sees cuts after March 2027.",
-  "Inflation: November's IPCA-15 rose 0.22%, below the expected 0.35%, a relief. Even so, the Focus survey raised expected inflation to 5.15% in 2026 and 5.12% in 2027, above the 4.5% ceiling. The Focus editions cited by sources do not match each other, so exact figures should be checked with the Central Bank.",
-  "Abroad: Iran keeps attacking ships in the Strait of Hormuz, where traffic is about half of normal. Brent closed Friday near US$ 95, up about 3% in the week. In the US, the market sees a more than 90% chance of a Fed hike on Dec 9, and 10-year yields are near 4.9%."
+  "Finance Ministry: on Dec 1, Luiz Carlos Trabuco gave his first speech as incoming minister and promised to meet the fiscal target and contain spending growth from 2027. Even so, last week's optimism cooled. The Ibovespa fell 3.56% in the week and closed Friday near 170.3k points, and the dollar rose about 3.5%, to near R$ 5.71.",
+  "Public finances: the government postponed to next week, around Dec 7 or 8, sending Congress the second stage of the fiscal adjustment, with a constitutional amendment and a bill. Sources disagree on its size: estimates range from R$ 50 billion to R$ 80 billion. According to reports, the market disliked the delay, and debt is set to rise from about 83% to 87% of GDP in 2027 according to Prisma Fiscal projections.",
+  "Interest rates: the Selic is at 13.75% and the market expects it to be held at the Dec 8 and 9 Copom meeting. In the Nov 30 Focus survey, the expected Selic for end-2026 stayed at 13.75%. The economy lost steam: GDP fell 0.4% in the third quarter, the first drop since 2021, worse than the 0.2% to 0.3% decline analysts expected.",
+  "Inflation: the Nov 30 Focus survey raised expected inflation to 5.17% in 2026 and 5.19% in 2027, above the 4.5% ceiling. The forecast for the dollar at end-2026 rose from R$ 5.55 to R$ 5.60. Data collection for this Focus ended on Nov 27, right after Trabuco's announcement.",
+  "Abroad: Brent closed Friday near US$ 91.6, below the roughly US$ 95 of the previous week, with high US inventories, but a contract roll early in the week muddies the comparison. Reports on Hormuz diverge: Iran reported mine attacks on tankers, while analysts cite ship traffic recovering. In the US, jobs fell in November, the 10-year yield eased to near 5%, and the market still sees a more than 90% chance of a Fed hike on Dec 9."
  ]
 }
