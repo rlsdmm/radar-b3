@@ -1,6 +1,76 @@
 {
- "atualizadoEm": 1796385742511,
+ "atualizadoEm": 1796400156812,
  "itens": [
+  {
+   "tk": "BRAV3",
+   "data": "2026-12-04T08:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Brava produz 61,3 mil barris por dia em novembro, 24% menos que em outubro, por causa da parada do campo de Atlanta para manutenção; a ação cai cerca de 6%",
+   "titulo_en": "Brava produced 61,300 barrels per day in November, 24% less than in October, due to a maintenance shutdown at the Atlanta field; the stock falls about 6%",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/brava-brav3-despenca-6-apos-produzir-menos-em-novembro-bradesco-bbi-pede-calma-rnda/",
+   "precoRef": 12.27
+  },
+  {
+   "tk": "PRIO3",
+   "data": "2026-12-04T08:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "PRIO produz 193 mil barris por dia em novembro, queda de 1,7% em relação a outubro",
+   "titulo_en": "PRIO produced 193,000 barrels per day in November, down 1.7% from October",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8676465",
+   "precoRef": 61.53
+  },
+  {
+   "tk": "ITUB4",
+   "data": "2026-12-04T08:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Itaú capta R$ 1,9 bilhão com letras financeiras perpétuas, que reforçam o capital do banco em cerca de 0,11 ponto",
+   "titulo_en": "Itaú raises R$ 1.9 billion with perpetual financial bills, adding about 0.11 point to the bank's capital ratio",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/equatorial-itau-prio-suzano-santander-toky-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 40.65
+  },
+  {
+   "tk": "SUZB3",
+   "data": "2026-12-03T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Suzano aprova R$ 1,1 bilhão em JCP, cerca de R$ 0,89 por ação, para quem tiver a ação em 11 de dezembro, pagos em 12 de janeiro",
+   "titulo_en": "Suzano approves R$ 1.1 billion in interest on equity, about R$ 0.89 per share, for holders on December 11, paid on January 12",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/16895/suzano-suzb3-aprova-jcp-de-r-08941-por-acao-data-com-em-11-12",
+   "precoRef": 52.07
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-03T18:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Área técnica do Cade recomenda condenar Banco do Brasil, Bradesco, Santander e Caixa por dificultar o débito automático da fatura do Nubank entre 2015 e 2017; o tribunal do Cade ainda vai julgar",
+   "titulo_en": "Cade's technical staff recommends convicting Banco do Brasil, Bradesco, Santander and Caixa for hindering automatic debit of Nubank card bills in 2015-2017; Cade's tribunal has yet to rule",
+   "fonte": "Tribuna do Sertão",
+   "url": "https://www.tribunadosertao.com.br/financas/2026/12/03/1036555-cade-recomenda-condenacao-de-quatro-bancos-por-prejudicar-o-nubank",
+   "precoRef": 15.63
+  },
+  {
+   "tk": "BBDC4",
+   "data": "2026-12-03T18:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Área técnica do Cade recomenda condenar Banco do Brasil, Bradesco, Santander e Caixa por dificultar o débito automático da fatura do Nubank entre 2015 e 2017; o tribunal do Cade ainda vai julgar",
+   "titulo_en": "Cade's technical staff recommends convicting Banco do Brasil, Bradesco, Santander and Caixa for hindering automatic debit of Nubank card bills in 2015-2017; Cade's tribunal has yet to rule",
+   "fonte": "Tribuna do Sertão",
+   "url": "https://www.tribunadosertao.com.br/financas/2026/12/03/1036555-cade-recomenda-condenacao-de-quatro-bancos-por-prejudicar-o-nubank",
+   "precoRef": 14.55
+  },
+  {
+   "tk": "SANB11",
+   "data": "2026-12-03T18:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Área técnica do Cade recomenda condenar Banco do Brasil, Bradesco, Santander e Caixa por dificultar o débito automático da fatura do Nubank entre 2015 e 2017; o tribunal do Cade ainda vai julgar",
+   "titulo_en": "Cade's technical staff recommends convicting Banco do Brasil, Bradesco, Santander and Caixa for hindering automatic debit of Nubank card bills in 2015-2017; Cade's tribunal has yet to rule",
+   "fonte": "Tribuna do Sertão",
+   "url": "https://www.tribunadosertao.com.br/financas/2026/12/03/1036555-cade-recomenda-condenacao-de-quatro-bancos-por-prejudicar-o-nubank",
+   "precoRef": 27.65
+  },
   {
    "tk": "AZZA3",
    "data": "2026-12-03T17:00:00-03:00",
@@ -370,16 +440,6 @@
    "fonte": "Agência iNFRA",
    "url": "https://agenciainfra.com/blog/axia-vende-r-21-bi-em-acoes-da-isa-energia-e-reduz-participacao-a-6/",
    "precoRef": 50.67
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-11-27T12:30:00-03:00",
-   "tom": "negativa",
-   "titulo": "Petrobras cai mais de 3% após reportagem dizer que ela ficaria com 100% de um bloco na Bacia de Campos, hoje dividido com ExxonMobil e QatarEnergy",
-   "titulo_en": "Petrobras falls more than 3% after a report says it would take 100% of a Campos Basin block now shared with ExxonMobil and QatarEnergy",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/por-que-petrobras-petr4-recua-em-dia-de-euforia-no-ibovespa/",
-   "precoRef": 43.19
   }
  ]
 }
