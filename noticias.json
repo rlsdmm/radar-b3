@@ -1,6 +1,46 @@
 {
- "atualizadoEm": 1796646815857,
+ "atualizadoEm": 1796659400488,
  "itens": [
+  {
+   "tk": "VALE3",
+   "data": "2026-12-07T08:30:00-03:00",
+   "tom": "neutra",
+   "titulo": "Franklin Lee Feder renuncia ao conselho de administração da Vale, com efeito imediato; a empresa não disse o motivo nem quem fica com a vaga",
+   "titulo_en": "Franklin Lee Feder resigns from Vale's board of directors, effective immediately; the company did not give a reason or name a replacement",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/vale-informa-renuncia-de-franklin-lee-feder-ao-conselho-de-administracao-rens/",
+   "precoRef": 58.4
+  },
+  {
+   "tk": "RADL3",
+   "data": "2026-12-07T08:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "RD Saúde prevê abrir de 340 a 360 farmácias em 2027 e mantém a meta de 330 a 350 aberturas em 2026",
+   "titulo_en": "RD Saúde plans to open 340 to 360 pharmacies in 2027 and keeps its target of 330 to 350 openings in 2026",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/vale-vale3-kepler-weber-kepl3-e-gpa-pcar3-veja-os-destaques-corporativos-desta-segunda-feira-7-igdl/",
+   "precoRef": 16.53
+  },
+  {
+   "tk": "AXIA3",
+   "data": "2026-12-07T08:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Axia vende a Campinas Infraestrutura Digital para a Ascenty por R$ 50 milhões na conclusão, podendo chegar a R$ 504 milhões com pagamentos por etapas",
+   "titulo_en": "Axia sells Campinas Infraestrutura Digital to Ascenty for R$ 50 million at closing, which may reach R$ 504 million with milestone payments",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/vale-vale3-kepler-weber-kepl3-e-gpa-pcar3-veja-os-destaques-corporativos-desta-segunda-feira-7-igdl/",
+   "precoRef": 48.13
+  },
+  {
+   "tk": "BRKM5",
+   "data": "2026-12-05T08:25:00-03:00",
+   "tom": "neutra",
+   "titulo": "Presidente da Petrobras diz que o acordo de recuperação extrajudicial da Braskem pode sair nos próximos dias; o plano prevê capitalização de US$ 4,9 bilhões, com conversão de dívida em ações",
+   "titulo_en": "Petrobras CEO says Braskem's out-of-court restructuring deal may come in the next few days; the plan calls for a US$ 4.9 billion capitalization, including debt-to-equity conversion",
+   "fonte": "TNH1",
+   "url": "https://tnh1.com.br/noticia/nid/presidente-da-petrobras-ressalta-relevancia-da-braskem",
+   "precoRef": 2.02
+  },
   {
    "tk": "VALE3",
    "data": "2026-12-04T20:00:00-03:00",
