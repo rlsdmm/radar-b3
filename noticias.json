@@ -1,6 +1,66 @@
 {
- "atualizadoEm": 1796400156812,
+ "atualizadoEm": 1796646815857,
  "itens": [
+  {
+   "tk": "VALE3",
+   "data": "2026-12-04T20:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "ANM mantém cobrança de cerca de R$ 18 bilhões em royalties (CFEM) da Vale; a empresa diz que os valores não procedem",
+   "titulo_en": "Mining agency ANM upholds a claim of about R$18 billion in royalties (CFEM) against Vale; the company says the amounts are unfounded",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/16918/vale-vale3-diz-que-cobranca-de-cfem-da-anm-nao-procede",
+   "precoRef": 58.4
+  },
+  {
+   "tk": "RADL3",
+   "data": "2026-12-04T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "RD Saúde aprova R$ 165,8 milhões em JCP, cerca de R$ 0,095 por ação",
+   "titulo_en": "RD Saúde approves R$165.8 million in interest on equity, about R$0.095 per share",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/casas-bahia-vale-camil-alupar-vibra-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 16.53
+  },
+  {
+   "tk": "VBBR3",
+   "data": "2026-12-04T18:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Comerc, empresa da Vibra, está entre as vencedoras do leilão de baterias da Aneel",
+   "titulo_en": "Comerc, a Vibra company, is among the winners of Aneel's battery storage auction",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/casas-bahia-vale-camil-alupar-vibra-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 31.67
+  },
+  {
+   "tk": "AZZA3",
+   "data": "2026-12-04T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Azzas sobe 4,2% e lidera as altas do Ibovespa, fechando a R$ 14,45, sem fato novo da empresa",
+   "titulo_en": "Azzas rises 4.2% and leads Ibovespa gainers, closing at R$14.45, with no new company news",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-4-12-26-lils-davs/",
+   "precoRef": 13.87
+  },
+  {
+   "tk": "POMO4",
+   "data": "2026-12-04T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Marcopolo cai 7,3% e lidera as quedas do Ibovespa, a R$ 3,16, menor preço desde novembro de 2023, com dúvidas sobre a demanda no 4º trimestre",
+   "titulo_en": "Marcopolo falls 7.3% and leads Ibovespa losers at R$3.16, its lowest since November 2023, amid doubts about fourth-quarter demand",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-corte-de-vagas-nos-eua-mas-temor-fiscal-no-brasil-limita-avanco/",
+   "precoRef": 3.41
+  },
+  {
+   "tk": "VALE3",
+   "data": "2026-12-04T10:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "BB Investimentos eleva a recomendação da Vale para compra e reduz o preço-alvo de R$ 89 para R$ 79",
+   "titulo_en": "BB Investimentos upgrades Vale to buy and cuts its price target from R$89 to R$79",
+   "fonte": "Acionista",
+   "url": "https://acionista.com.br/recomendacao-bb-bi-vale/",
+   "precoRef": 57.75
+  },
   {
    "tk": "BRAV3",
    "data": "2026-12-04T08:00:00-03:00",
@@ -390,56 +450,6 @@
    "fonte": "Exame",
    "url": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026",
    "precoRef": 10.59
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-11-30T09:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "JPMorgan rebaixa Petrobras de compra para neutra e corta o preço-alvo de PETR4 de R$ 56,50 para R$ 50",
-   "titulo_en": "JPMorgan downgrades Petrobras from overweight to neutral and cuts the PETR4 price target from R$ 56.50 to R$ 50",
-   "fonte": "BPMoney",
-   "url": "https://bpmoney.com.br/mercado/acoes/petrobras-petr4-cai-apos-rebaixamento-jp-morgan/",
-   "precoRef": 42.14
-  },
-  {
-   "tk": "GGBR4",
-   "data": "2026-11-30T08:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Gerdau reduz o plano de investimentos de 2026 de R$ 4,7 bi para R$ 4,4 bi e prevê R$ 4,2 bi para 2027",
-   "titulo_en": "Gerdau cuts its 2026 investment plan from R$4.7 bn to R$4.4 bn and plans R$4.2 bn for 2027",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/gerdau-ggbr4-corta-capex-de-2026-para-r-44-bilhoes-2027-tera-r-42-bilhoes-em-investimentos-ccgg/",
-   "precoRef": 25.89
-  },
-  {
-   "tk": "FLRY3",
-   "data": "2026-11-30T08:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Fleury aprova R$ 174,2 milhões em JCP, cerca de R$ 0,32 por ação, para quem tiver a ação em 3 de dezembro",
-   "titulo_en": "Fleury approves R$174.2 million in interest on equity, about R$0.32 per share, for holders on December 3",
-   "fonte": "Investidor10",
-   "url": "https://investidor10.com.br/noticias/fleury-flry3-distribui-r-174-milhoes-em-jcp-veja-quem-recebe-124185/",
-   "precoRef": 24.3
-  },
-  {
-   "tk": "RDOR3",
-   "data": "2026-11-27T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Rede D'Or antecipa de 30 para 9 de dezembro o pagamento de R$ 2,1 bilhões em dividendos já aprovados",
-   "titulo_en": "Rede D'Or moves up the payment of R$ 2.1 billion in already approved dividends from December 30 to December 9",
-   "fonte": "Gazeta Mercantil",
-   "url": "https://gazetamercantil.com/rede-dor-rdor3-antecipa-pagamento-dividendos-dezembro-2026",
-   "precoRef": 39.57
-  },
-  {
-   "tk": "AXIA3",
-   "data": "2026-11-27T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Axia vende 77 milhões de ações preferenciais da ISA Energia por R$ 2,1 bilhões e fica com cerca de 6% da empresa",
-   "titulo_en": "Axia sells 77 million ISA Energia preferred shares for R$2.1 billion and keeps about 6% of the company",
-   "fonte": "Agência iNFRA",
-   "url": "https://agenciainfra.com/blog/axia-vende-r-21-bi-em-acoes-da-isa-energia-e-reduz-participacao-a-6/",
-   "precoRef": 50.67
   }
  ]
 }
