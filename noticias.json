@@ -1,6 +1,26 @@
 {
- "atualizadoEm": 1796731404621,
+ "atualizadoEm": 1796745711934,
  "itens": [
+  {
+   "tk": "CYRE3",
+   "data": "2026-12-08T12:47:00-03:00",
+   "tom": "negativa",
+   "titulo": "Cyrela cai 4,9%, a R$ 19,33, e lidera as quedas do Ibovespa, com juros futuros em alta depois do novo pacote fiscal",
+   "titulo_en": "Cyrela falls 4.9% to R$19.33, leading Ibovespa losers, as interest rate futures rise after the new fiscal package",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-8-12-26-lils-davs/",
+   "precoRef": 20.32
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-08T10:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Ações da Petrobras passam a ser negociadas sem direito ao dividendo extra de R$ 1,21 por ação, que será pago em 23 de dezembro",
+   "titulo_en": "Petrobras shares start trading ex the extra dividend of R$1.21 per share, which will be paid on December 23",
+   "fonte": "Revista Empreende",
+   "url": "https://revistaempreende.com.br/petrobras-data-ex-dividendos-8-dezembro-2026/",
+   "precoRef": 42.18
+  },
   {
    "tk": "ISAE4",
    "data": "2026-12-07T19:00:00-03:00",
@@ -90,6 +110,16 @@
    "fonte": "SpaceMoney",
    "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-07-12-2026",
    "precoRef": 16.67
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-07T10:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "BofA reduz o preço-alvo da Petrobras de R$ 72 para R$ 65 e mantém a recomendação de compra; a XP também corta o alvo, para R$ 55",
+   "titulo_en": "BofA cuts its Petrobras price target from R$72 to R$65 and keeps a buy rating; XP also cuts its target, to R$55",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/empresas/o-dividendo-da-petrobras-continua-gordo-bofa-corta-preco-alvo-de-petr4-para-r-65-ccgg/",
+   "precoRef": 41.78
   },
   {
    "tk": "VALE3",
@@ -490,46 +520,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/parte-da-producao-de-minerio-de-ferro-sera-interrompida-por-baixos-precos-diz-vale/",
    "precoRef": 57.6
-  },
-  {
-   "tk": "RENT3",
-   "data": "2026-12-01T13:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Localiza cai cerca de 9% após Goldman Sachs dizer que a queda dos preços dos carros na Tabela Fipe pode elevar a depreciação da frota",
-   "titulo_en": "Localiza falls about 9% after Goldman Sachs says lower car prices in the Fipe table may raise fleet depreciation",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/localiza-e-movida-desabam-na-b3-queda-nos-precos-dos-carros-usados-ameaca-lucros-das-locadoras",
-   "precoRef": 34.87
-  },
-  {
-   "tk": "SUZB3",
-   "data": "2026-12-01T12:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Suzano aumenta preços da celulose em dezembro: US$ 20 por tonelada na China e US$ 50 nas Américas e na Europa",
-   "titulo_en": "Suzano raises pulp prices for December: US$20 per tonne in China and US$50 in the Americas and Europe",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/suzano-aumenta-precos-de-celulose-em-dezembro/",
-   "precoRef": 53.06
-  },
-  {
-   "tk": "BBAS3",
-   "data": "2026-12-01T12:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Banco do Brasil lidera as altas do Ibovespa após reportagens de que o governo avalia trocar o presidente do banco",
-   "titulo_en": "Banco do Brasil leads Ibovespa gains after reports that the government is considering replacing the bank's CEO",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/bbas3-acoes-do-banco-do-brasil-saltam-4-com-especulacoes-sobre-nomes-para-ceo/",
-   "precoRef": 16.68
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-01T10:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Petrobras amplia as opções de contratos de venda de gás natural, com prazos de 1 a 4 anos e preços ligados ao Brent ou ao Henry Hub",
-   "titulo_en": "Petrobras expands its natural gas sales contract options, with 1- to 4-year terms and prices linked to Brent or Henry Hub",
-   "fonte": "Reuters",
-   "url": "https://br.investing.com/news/commodities-news/petrobras-anuncia-ampliacao-de-opcoes-de-contratos-de-gas-natural-para-clientes-2141659",
-   "precoRef": 41.83
   }
  ]
 }
