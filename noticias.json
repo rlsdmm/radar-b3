@@ -1,6 +1,96 @@
 {
- "atualizadoEm": 1796659400488,
+ "atualizadoEm": 1796731404621,
  "itens": [
+  {
+   "tk": "ISAE4",
+   "data": "2026-12-07T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "ISA Energia aprova R$ 425,6 milhões em JCP, cerca de R$ 0,61 por ação",
+   "titulo_en": "ISA Energia approves R$425.6 million in interest on equity, about R$0.61 per share",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 26.32
+  },
+  {
+   "tk": "DIRR3",
+   "data": "2026-12-07T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Direcional assina memorando não vinculante com a Pacaembu Construtora para uma possível parceria",
+   "titulo_en": "Direcional signs a non-binding memorandum with Pacaembu Construtora for a possible partnership",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 8.75
+  },
+  {
+   "tk": "WEGE3",
+   "data": "2026-12-07T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "WEG diz que vai fornecer equipamentos para cerca de 3,4 GWh em projetos vencedores do leilão de baterias",
+   "titulo_en": "WEG says it will supply equipment for about 3.4 GWh of projects that won the battery auction",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 49.1
+  },
+  {
+   "tk": "VBBR3",
+   "data": "2026-12-07T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Fitch dá à Vibra a nota BBB-, grau de investimento, e AAA(bra) na escala nacional, com perspectiva estável",
+   "titulo_en": "Fitch assigns Vibra a BBB- investment-grade rating and AAA(bra) on the national scale, with a stable outlook",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 31.8
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-07T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Magazine Luiza cai 12,8% e lidera as quedas do Ibovespa, a R$ 8,65, sem fato novo da empresa; perde cerca de 29% em dezembro",
+   "titulo_en": "Magazine Luiza falls 12.8% and leads Ibovespa losers at R$8.65, with no company news; down about 29% in December",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-7-dezembro-pacote-fiscal-magalu/",
+   "precoRef": 9.92
+  },
+  {
+   "tk": "BPAC11",
+   "data": "2026-12-07T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "BTG Pactual cai 3,1% depois que o governo propôs elevar a CSLL dos bancos de 20% para 25% no novo pacote fiscal",
+   "titulo_en": "BTG Pactual falls 3.1% after the government proposed raising banks' CSLL tax from 20% to 25% in its new fiscal package",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-cai-pacote-fiscal-bancos-csll",
+   "precoRef": 56.95
+  },
+  {
+   "tk": "ITUB4",
+   "data": "2026-12-07T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Itaú cai 2,5% depois que o governo propôs elevar a CSLL dos bancos de 20% para 25% no novo pacote fiscal",
+   "titulo_en": "Itaú falls 2.5% after the government proposed raising banks' CSLL tax from 20% to 25% in its new fiscal package",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-cai-pacote-fiscal-bancos-csll",
+   "precoRef": 40.81
+  },
+  {
+   "tk": "BBDC4",
+   "data": "2026-12-07T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Bradesco cai 2,0% depois que o governo propôs elevar a CSLL dos bancos de 20% para 25% no novo pacote fiscal",
+   "titulo_en": "Bradesco falls 2.0% after the government proposed raising banks' CSLL tax from 20% to 25% in its new fiscal package",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-cai-pacote-fiscal-bancos-csll",
+   "precoRef": 14.34
+  },
+  {
+   "tk": "RAIL3",
+   "data": "2026-12-07T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Rumo cai 4,1% e fecha a R$ 15,98, entre as maiores quedas do Ibovespa, sem fato novo da empresa",
+   "titulo_en": "Rumo falls 4.1% to close at R$15.98, among the biggest Ibovespa losers, with no company news",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-07-12-2026",
+   "precoRef": 16.67
+  },
   {
    "tk": "VALE3",
    "data": "2026-12-07T08:30:00-03:00",
@@ -440,56 +530,6 @@
    "fonte": "Reuters",
    "url": "https://br.investing.com/news/commodities-news/petrobras-anuncia-ampliacao-de-opcoes-de-contratos-de-gas-natural-para-clientes-2141659",
    "precoRef": 41.83
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-01T09:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Primeira prévia do Ibovespa para 2027 reduz o peso da Vale no índice de 11,2% para 9,6%",
-   "titulo_en": "First preview of the 2027 Ibovespa portfolio cuts Vale's weight in the index from 11.2% to 9.6%",
-   "fonte": "Seu Dinheiro",
-   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-de-cara-nova-em-2027-veja-as-duas-acoes-que-podem-entrar-no-principal-indice-da-bolsa-brasileira/",
-   "precoRef": 57.6
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-01T08:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Vale prevê produzir de 325 a 340 milhões de toneladas de minério de ferro em 2027, perto dos 335 milhões de 2026",
-   "titulo_en": "Vale expects to produce 325 to 340 million tonnes of iron ore in 2027, close to the 335 million of 2026",
-   "fonte": "InvestNews",
-   "url": "https://investnews.com.br/negocios/vale-mantem-producao-de-minerio-de-ferro-estavel-apesar-de-cenario-mais-dificil-em-2027/",
-   "precoRef": 57.6
-  },
-  {
-   "tk": "CMIG4",
-   "data": "2026-11-30T20:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Cemig elege Otto Levy Reis, diretor da CSN Mineração, como novo presidente a partir de 6 de janeiro de 2027",
-   "titulo_en": "Cemig elects Otto Levy Reis, an executive at CSN Mineração, as its new CEO starting January 6, 2027",
-   "fonte": "CNN Brasil",
-   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/cemig-elege-otto-reis-como-novo-presidente-da-companhia/",
-   "precoRef": 11.47
-  },
-  {
-   "tk": "EQTL3",
-   "data": "2026-11-30T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Equatorial aprova R$ 288,9 milhões em JCP, R$ 0,23 por ação, para quem tiver a ação em 3 de dezembro",
-   "titulo_en": "Equatorial approves R$ 288.9 million in interest on equity, R$ 0.23 per share, for shareholders on December 3",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/16817/equatorial-eqtl3-aprova-jcp-de-r-023-por-acao-data-com-em-3-12",
-   "precoRef": 38.85
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-11-30T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Magazine Luiza sobe 14,8% e lidera as altas do Ibovespa, com a queda dos juros futuros após a indicação de Trabuco para a Fazenda",
-   "titulo_en": "Magazine Luiza rises 14.8% and leads Ibovespa gainers as futures rates fall after Trabuco's nomination as finance minister",
-   "fonte": "Exame",
-   "url": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026",
-   "precoRef": 10.59
   }
  ]
 }
