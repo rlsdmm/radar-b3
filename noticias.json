@@ -1,6 +1,86 @@
 {
- "atualizadoEm": 1796745711934,
+ "atualizadoEm": 1796817732821,
  "itens": [
+  {
+   "tk": "RAIL3",
+   "data": "2026-12-09T07:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Cosan vende 10% da Rumo à chinesa COFCO por cerca de R$ 3,4 bilhões; a primeira parte, de 4,99%, sai a R$ 18 por ação, acima do fechamento de R$ 15,74",
+   "titulo_en": "Cosan sells 10% of Rumo to China's COFCO for about R$ 3.4 billion; the first 4.99% tranche is priced at R$ 18 per share, above the R$ 15.74 close",
+   "fonte": "Brazil Journal",
+   "url": "https://braziljournal.com/breaking-cosan-vende-10-da-rumo-a-cofco-por-r-3-4-bilhoes",
+   "precoRef": 15.74
+  },
+  {
+   "tk": "CSAN3",
+   "data": "2026-12-09T07:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Cosan vende 10% da Rumo à COFCO por cerca de R$ 3,4 bilhões e diz que o dinheiro vai reduzir a dívida líquida para menos de R$ 9 bilhões; segue como controladora da Rumo",
+   "titulo_en": "Cosan sells 10% of Rumo to COFCO for about R$ 3.4 billion and says the proceeds will cut net debt to below R$ 9 billion; it remains Rumo's controlling shareholder",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/16991/cosan-csan3-vende-10-da-rumo-rail3-a-cofco-por-r-34-bi",
+   "precoRef": 3.65
+  },
+  {
+   "tk": "WEGE3",
+   "data": "2026-12-08T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "WEG compra 51% da V.J. Pamensky, sua distribuidora no Canadá, por cerca de R$ 481 milhões",
+   "titulo_en": "WEG buys 51% of V.J. Pamensky, its distributor in Canada, for about R$ 481 million",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/weg-wege3-compra-51-de-distribuidora-canadense-por-r-481-milhoes-bdap/",
+   "precoRef": 49.23
+  },
+  {
+   "tk": "AXIA3",
+   "data": "2026-12-08T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Axia vai pagar R$ 2,54 bilhões em 15 de dezembro pelo resgate de 55,1 milhões de ações preferenciais classe C",
+   "titulo_en": "Axia will pay R$ 2.54 billion on December 15 to redeem 55.1 million class C preferred shares",
+   "fonte": "Trade Map",
+   "url": "https://trademap.com.br/noticias/news-8691844",
+   "precoRef": 47.34
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-08T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Cade aprova sem restrições a venda da CSN Cimentos para a chinesa Huaxin",
+   "titulo_en": "Cade approves without restrictions the sale of CSN Cimentos to China's Huaxin",
+   "fonte": "Trade Map",
+   "url": "https://trademap.com.br/noticias/news-8691844",
+   "precoRef": 3.3
+  },
+  {
+   "tk": "BRAV3",
+   "data": "2026-12-08T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Brava convoca assembleia em 8 de janeiro para trocar todo o conselho; a chapa indicada pela controladora Ecopetrol tem 8 nomes, 3 independentes",
+   "titulo_en": "Brava calls a January 8 shareholder meeting to replace its entire board; the slate put forward by controlling shareholder Ecopetrol has 8 names, 3 of them independent",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/16985/brava-energia-brav3-convoca-age-para-trocar-todo-o-conselho-apos-ecopetrol",
+   "precoRef": 12.07
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-08T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Banco do Brasil sobe 7,4% e lidera as altas do Ibovespa, depois de notícia de que Lula escolheu Rossano Maranhão para a presidência do banco; a atual presidente fala em especulação",
+   "titulo_en": "Banco do Brasil rises 7.4% and leads Ibovespa gainers after a report that Lula picked Rossano Maranhão to run the bank; the current CEO calls it speculation",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-combo-que-fez-acao-virar-foguete-e-liderar-ganhos-do-ibovespa/",
+   "precoRef": 15.04
+  },
+  {
+   "tk": "MRVE3",
+   "data": "2026-12-08T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "MRV cai 5,4% e fecha a R$ 5,10, entre as maiores quedas do Ibovespa, com juros futuros em alta",
+   "titulo_en": "MRV falls 5.4% to R$ 5.10, among the Ibovespa's biggest losers, as interest-rate futures rise",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-hoje-terca-8",
+   "precoRef": 5.39
+  },
   {
    "tk": "CYRE3",
    "data": "2026-12-08T12:47:00-03:00",
@@ -480,46 +560,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/morgan-mantem-recomendacao-de-compra-para-axia-e-copel-e-eleva-engie-para-neutra/",
    "precoRef": 15.87
-  },
-  {
-   "tk": "AZZA3",
-   "data": "2026-12-01T21:58:00-03:00",
-   "tom": "neutra",
-   "titulo": "Azzas aprova reorganização com cisão que separa Arezzo&Co e Soma em duas empresas na bolsa",
-   "titulo_en": "Azzas approves a reorganization with a spin-off that splits Arezzo&Co and Soma into two listed companies",
-   "fonte": "Fato relevante (CVM)",
-   "url": "https://visnoinvest.com.br/news/16851/azzas-azza3-aprova-reorganizacao-e-cisao-para-criar-arezzo-co-e-soma",
-   "precoRef": 15.8
-  },
-  {
-   "tk": "SBSP3",
-   "data": "2026-12-01T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Arsesp aprova reajuste médio de 6,2% nas tarifas da Sabesp a partir de janeiro; o resto do ajuste de 21,6% será coberto pelo fundo estadual Fausp",
-   "titulo_en": "Arsesp approves an average 6.2% increase in Sabesp's tariffs from January; the rest of the 21.6% adjustment will be covered by the state Fausp fund",
-   "fonte": "Agência iNFRA",
-   "url": "https://agenciainfra.com/blog/sabesp-tera-reajuste-medio-de-62-nas-tarifas-a-partir-de-janeiro/",
-   "precoRef": 29.63
-  },
-  {
-   "tk": "VBBR3",
-   "data": "2026-12-01T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Vibra aprova R$ 557 milhões em JCP, cerca de R$ 0,47 por ação, para quem tiver a ação em 30 de dezembro",
-   "titulo_en": "Vibra approves R$ 557 million in interest on capital, about R$ 0.47 per share, for holders on December 30",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/16847/vibra-vbbr3-aprova-jcp-de-r-04655-por-acao-data-com-em-30-12",
-   "precoRef": 32.84
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-01T14:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Vale diz que pode cortar cerca de 5 milhões de toneladas da produção prevista se o minério de ferro continuar barato",
-   "titulo_en": "Vale says it could cut about 5 million tonnes from planned output if iron ore prices stay low",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/parte-da-producao-de-minerio-de-ferro-sera-interrompida-por-baixos-precos-diz-vale/",
-   "precoRef": 57.6
   }
  ]
 }
