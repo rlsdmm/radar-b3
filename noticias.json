@@ -1,6 +1,16 @@
 {
- "atualizadoEm": 1796817732821,
+ "atualizadoEm": 1796832143779,
  "itens": [
+  {
+   "tk": "GGBR4",
+   "data": "2026-12-09T08:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Gerdau aumenta de US$ 40 a US$ 70 por tonelada o preço da barra de aço nos Estados Unidos, o 10º aumento no país em 2026, segundo o UBS BB",
+   "titulo_en": "Gerdau raises the price of steel bar in the United States by US$40 to US$70 per ton, its 10th increase in the country in 2026, according to UBS BB",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/gerdau-ggbr4-faz-10o-aumento-de-precos-de-aco-nos-eua-no-ano-dizem-analistas-do-ubs-bb-fets/",
+   "precoRef": 25.5
+  },
   {
    "tk": "RAIL3",
    "data": "2026-12-09T07:00:00-03:00",
@@ -62,6 +72,26 @@
    "precoRef": 12.07
   },
   {
+   "tk": "PCAR3",
+   "data": "2026-12-08T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "GPA sobe 15,1% e fecha a R$ 4,05, em meio à recuperação extrajudicial de R$ 4,6 bilhões em dívidas e à vitória na Justiça contra o Casino",
+   "titulo_en": "GPA rises 15.1% to close at R$4.05, amid its out-of-court restructuring of R$4.6 billion in debt and its court win against Casino",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-hoje-terca-8",
+   "precoRef": 3.52
+  },
+  {
+   "tk": "ASAI3",
+   "data": "2026-12-08T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Assaí cai 4,9% e fecha a R$ 10,00, entre as maiores quedas do Ibovespa, com varejo pressionado por juros e dúvidas sobre o pacote fiscal",
+   "titulo_en": "Assaí falls 4.9% to close at R$10.00, among the Ibovespa's biggest losers, with retail weighed down by interest rates and doubts about the fiscal package",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-8-12-26-lils-davs/",
+   "precoRef": 10.51
+  },
+  {
    "tk": "BBAS3",
    "data": "2026-12-08T17:00:00-03:00",
    "tom": "positiva",
@@ -90,6 +120,16 @@
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-8-12-26-lils-davs/",
    "precoRef": 20.32
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-08T10:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Bradesco BBI corta o preço-alvo do Banco do Brasil de R$ 20 para R$ 16, prevê lucro 65% menor em 2027 e nenhum dividendo naquele ano; mantém recomendação neutra",
+   "titulo_en": "Bradesco BBI cuts its Banco do Brasil price target from R$20 to R$16, forecasts 65% lower profit in 2027 and no dividends that year; keeps a neutral rating",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/bradesco-bbi-corta-projecoes-para-bancoes-e-mantem-itau-como-favorito-para-2027/",
+   "precoRef": 15.04
   },
   {
    "tk": "PETR4",
@@ -520,46 +560,6 @@
    "fonte": "Suno",
    "url": "https://www.suno.com.br/noticias/csn-csna3-acoes-desabam-divida-analistas/",
    "precoRef": 3.81
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-02T13:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Acionistas do Magazine Luiza aprovam tirar do estatuto a \"pílula de veneno\", que obrigava quem chegasse a 20% da empresa a comprar todas as ações; a ação cai 11,1% no dia",
-   "titulo_en": "Magazine Luiza shareholders approve removing the \"poison pill\" that forced anyone reaching 20% of the company to bid for all shares; the stock falls 11.1% on the day",
-   "fonte": "InvestNews",
-   "url": "https://investnews.com.br/negocios/magazine-luiza-opa-poison-pill-estatuto/",
-   "precoRef": 12.04
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-02T12:33:00-03:00",
-   "tom": "neutra",
-   "titulo": "Presidente da Petrobras diz que a queda das ações após a eleição é temporária e que a empresa pode voltar a pagar dividendos extras se as finanças permitirem",
-   "titulo_en": "Petrobras CEO says the post-election drop in its shares is temporary and that the company may resume extra dividends if its finances allow",
-   "fonte": "Reuters",
-   "url": "https://br.investing.com/news/commodities-news/petrobras-considera-queda-no-mercado-como-algo-temporario-e-espera-retorno-dos-investidores-2143174",
-   "precoRef": 41.79
-  },
-  {
-   "tk": "EGIE3",
-   "data": "2026-12-02T10:23:00-03:00",
-   "tom": "positiva",
-   "titulo": "Morgan Stanley eleva a recomendação da Engie Brasil para neutra e reduz o preço-alvo de R$ 35 para R$ 33",
-   "titulo_en": "Morgan Stanley upgrades Engie Brasil to neutral and cuts its price target from R$35 to R$33",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/morgan-mantem-recomendacao-de-compra-para-axia-e-copel-e-eleva-engie-para-neutra/",
-   "precoRef": 26.34
-  },
-  {
-   "tk": "CPLE3",
-   "data": "2026-12-02T10:23:00-03:00",
-   "tom": "positiva",
-   "titulo": "Morgan Stanley mantém recomendação de compra para a Copel e eleva o preço-alvo de R$ 18,50 para R$ 19,50",
-   "titulo_en": "Morgan Stanley keeps a buy rating on Copel and raises its price target from R$18.50 to R$19.50",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/morgan-mantem-recomendacao-de-compra-para-axia-e-copel-e-eleva-engie-para-neutra/",
-   "precoRef": 15.87
   }
  ]
 }
