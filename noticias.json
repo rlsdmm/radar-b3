@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796904150842,
+ "atualizadoEm": 1796918573314,
  "itens": [
   {
    "tk": "VALE3",
@@ -10,6 +10,16 @@
    "fonte": "Investing.com",
    "url": "https://br.investing.com/news/analyst-ratings/rbc-capital-eleva-recomendacao-da-vale-com-base-no-real-e-no-minerio-de-ferro-93CH-2150414",
    "precoRef": 58.23
+  },
+  {
+   "tk": "RECV3",
+   "data": "2026-12-09T20:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "PetroReconcavo produz em média 21,5 mil barris de óleo equivalente por dia em novembro, abaixo dos 22,5 mil de outubro",
+   "titulo_en": "PetroReconcavo produces an average of 21,500 barrels of oil equivalent per day in November, down from 22,500 in October",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/momento-b3-petroreconcavo-klabin-hypera-unipar-e-os-principais-destaques-desta-quinta-feira-10",
+   "precoRef": 9.94
   },
   {
    "tk": "HYPE3",
@@ -50,6 +60,16 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/mercado-pressiona-csn-por-clareza-sobre-venda-de-ativos-de-infraestrutura/",
    "precoRef": 3.3
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-09T12:53:00-03:00",
+   "tom": "neutra",
+   "titulo": "Banco do Brasil diz no Investor Day que espera estabilizar os resultados em 2027 e planeja cortar de 2 mil a 2,5 mil vagas por saída natural",
+   "titulo_en": "Banco do Brasil says at its Investor Day it expects results to stabilize in 2027 and plans to cut 2,000 to 2,500 jobs through attrition",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/bb-bbas3-ve-estabilizacao-dos-resultados-em-2027-diz-cfo/",
+   "precoRef": 16.16
   },
   {
    "tk": "POMO4",
@@ -520,16 +540,6 @@
    "fonte": "ADVFN",
    "url": "https://br.advfn.com/jornal/2026/12/mercados-brasil-fechamento-b3-ibovespa-hoje-qui",
    "precoRef": 51.15
-  },
-  {
-   "tk": "TOTS3",
-   "data": "2026-12-03T10:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Citi rebaixa a Totvs de compra para neutra, com preço-alvo de R$ 40, e também corta VTEX e LWSA",
-   "titulo_en": "Citi downgrades Totvs from buy to neutral with a R$ 40 price target, and also cuts VTEX and LWSA",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/totvs-tots3-citi-ve-pouco-espaco-para-novas-altas-e-corta-recomendacao-para-neutra/",
-   "precoRef": 35.03
   }
  ]
 }
