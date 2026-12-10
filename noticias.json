@@ -1,6 +1,76 @@
 {
- "atualizadoEm": 1796832143779,
+ "atualizadoEm": 1796904150842,
  "itens": [
+  {
+   "tk": "VALE3",
+   "data": "2026-12-10T08:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "RBC eleva a recomendação da Vale para desempenho acima da média e reduz o preço-alvo do ADR de US$ 16 para US$ 13,50",
+   "titulo_en": "RBC upgrades Vale to outperform and cuts its ADR price target from US$16 to US$13.50",
+   "fonte": "Investing.com",
+   "url": "https://br.investing.com/news/analyst-ratings/rbc-capital-eleva-recomendacao-da-vale-com-base-no-real-e-no-minerio-de-ferro-93CH-2150414",
+   "precoRef": 58.23
+  },
+  {
+   "tk": "HYPE3",
+   "data": "2026-12-09T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Hypera aprova R$ 185,2 milhões em JCP, cerca de R$ 0,263 por ação, para quem tiver a ação em 28 de dezembro",
+   "titulo_en": "Hypera approves R$185.2 million in interest on equity, about R$0.263 per share, for holders on December 28",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/hypera-hype3-jcp-data-com-2026-12-28",
+   "precoRef": 23.4
+  },
+  {
+   "tk": "VBBR3",
+   "data": "2026-12-09T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Vibra sobe 6,2% e lidera as altas do Ibovespa, a R$ 33,63, depois do Investor Day em que mostrou margens maiores e R$ 3,1 bilhões em proventos para 2027",
+   "titulo_en": "Vibra rises 6.2% to R$33.63, leading Ibovespa gains, after an Investor Day showing higher margins and R$3.1 billion in shareholder payouts for 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/vibra-margens-maiores-dividendos-e-expansao-animam-apos-investor-day-vbbr3-sobe/",
+   "precoRef": 31.67
+  },
+  {
+   "tk": "CSAN3",
+   "data": "2026-12-09T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Cosan cai 6,0% e lidera as quedas do Ibovespa, a R$ 3,43, no dia em que anunciou a venda de 10% da Rumo à COFCO",
+   "titulo_en": "Cosan falls 6.0% to R$3.43, leading Ibovespa losses, on the day it announced the sale of 10% of Rumo to COFCO",
+   "fonte": "Gazeta Brasil",
+   "url": "https://gazetabrasil.com.br/economia/2026/12/09/dolar-cai-e-ibovespa-interrompe-sequencia-de-seis-quedas-veja-as-acoes-que-mais-subiram-e-cairam/",
+   "precoRef": 3.65
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-09T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "CSN cai 4,2% e fecha a R$ 3,16, com dúvidas sobre a venda de ativos de infraestrutura; a Reuters diz que a empresa revê a estratégia",
+   "titulo_en": "CSN falls 4.2% to R$3.16 amid doubts over the sale of infrastructure assets; Reuters says the company is reviewing its strategy",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/mercado-pressiona-csn-por-clareza-sobre-venda-de-ativos-de-infraestrutura/",
+   "precoRef": 3.3
+  },
+  {
+   "tk": "POMO4",
+   "data": "2026-12-09T10:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Itaú BBA corta o preço-alvo da Marcopolo para R$ 5,00 no fim de 2027 e reduz em 23% a projeção de lucro de 2027; a ação cai 5,0% no dia",
+   "titulo_en": "Itaú BBA cuts Marcopolo's price target to R$5.00 for end-2027 and lowers its 2027 profit forecast by 23%; the stock falls 5.0% on the day",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/itau-bba-marcopolo-preco-alvo-2027",
+   "precoRef": 3.21
+  },
+  {
+   "tk": "KLBN11",
+   "data": "2026-12-09T08:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Klabin reduz o investimento previsto para 2026 de R$ 3,3 bilhões para R$ 3,1 bilhões e eleva a estimativa de custo caixa para até R$ 3,5 mil por tonelada",
+   "titulo_en": "Klabin cuts its 2026 capex forecast from R$3.3 billion to R$3.1 billion and raises its cash cost estimate to up to R$3,500 per tonne",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/klabin-klbn11-reduz-capex-em-2026-e-eleva-projecao-de-custo-caixa/",
+   "precoRef": 15.36
+  },
   {
    "tk": "GGBR4",
    "data": "2026-12-09T08:00:00-03:00",
@@ -460,106 +530,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/totvs-tots3-citi-ve-pouco-espaco-para-novas-altas-e-corta-recomendacao-para-neutra/",
    "precoRef": 35.03
-  },
-  {
-   "tk": "PCAR3",
-   "data": "2026-12-03T08:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Justiça nega reconhecer no Brasil a reestruturação francesa do Casino e mantém as obrigações de indenizar o GPA; ainda cabe recurso",
-   "titulo_en": "Court refuses to recognize Casino's French restructuring in Brazil and keeps its indemnity obligations to GPA; the ruling can be appealed",
-   "fonte": "Reuters",
-   "url": "https://br.investing.com/news/stock-market-news/justica-da-vitoria-ao-gpa-em-disputa-com-o-grupo-casino-2144183",
-   "precoRef": 3.72
-  },
-  {
-   "tk": "ISAE4",
-   "data": "2026-12-02T20:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Fundos da SPX passam a ter cerca de 7,86% das ações preferenciais da ISA Energia e dizem não buscar o controle",
-   "titulo_en": "SPX funds now hold about 7.86% of ISA Energia's preferred shares and say they do not seek control",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/momento-b3-sanepar-suzano-cpfl-energia-isa-energia-e-os-principais-destaques-desta-quinta-feira-03",
-   "precoRef": 26.61
-  },
-  {
-   "tk": "VBBR3",
-   "data": "2026-12-02T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Vibra aprova R$ 1,05 bilhão em dividendos, cerca de R$ 0,88 por ação, pagos em março e junho de 2027",
-   "titulo_en": "Vibra approves R$ 1.05 billion in dividends, about R$ 0.88 per share, paid in March and June 2027",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/vibra-energia-vbbr3-aprova-r-105-bilhao-em-dividendos/",
-   "precoRef": 32.2
-  },
-  {
-   "tk": "EGIE3",
-   "data": "2026-12-02T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Engie vence o primeiro leilão de baterias do país com dois projetos de 300 MW na Bahia e receita fixa de R$ 263,7 milhões por ano",
-   "titulo_en": "Engie wins Brazil's first battery auction with two 300 MW projects in Bahia and fixed revenue of R$ 263.7 million a year",
-   "fonte": "Engie",
-   "url": "https://www.engie.com.br/imprensa/press-releases/engie-brasil-vence-leilao-inedito-de-baterias/",
-   "precoRef": 25.79
-  },
-  {
-   "tk": "CPFE3",
-   "data": "2026-12-02T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "CPFL vence o leilão de baterias com três projetos de 30 MW em Itá (SC), com receita estimada de R$ 74 milhões por ano",
-   "titulo_en": "CPFL wins the battery auction with three 30 MW projects in Itá (SC), with estimated revenue of R$ 74 million a year",
-   "fonte": "Canal Solar",
-   "url": "https://canalsolar.com.br/primeiro-leilao-de-baterias-vencedores-brasil/",
-   "precoRef": 43.94
-  },
-  {
-   "tk": "SUZB3",
-   "data": "2026-12-02T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Suzano conclui a compra de 10% da Imetame Logística Porto, que constrói um porto em Aracruz (ES), após aprovação do Cade",
-   "titulo_en": "Suzano completes the purchase of 10% of Imetame Logística Porto, which is building a port in Aracruz (ES), after antitrust approval",
-   "fonte": "Comunicado ao mercado",
-   "url": "",
-   "precoRef": 51.15
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-02T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Magazine Luiza cai 11,1% e lidera as quedas do Ibovespa, depois que o PIB do 3º trimestre recuou 0,4%",
-   "titulo_en": "Magazine Luiza falls 11.1% and leads the Ibovespa's losses after third-quarter GDP shrank 0.4%",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-brasil-hoje-quarta-2",
-   "precoRef": 12.04
-  },
-  {
-   "tk": "EMBJ3",
-   "data": "2026-12-02T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Embraer sobe 3,5% e lidera as altas do Ibovespa, com investidores buscando empresas menos dependentes da economia brasileira",
-   "titulo_en": "Embraer rises 3.5% and leads the Ibovespa's gains as investors seek companies less dependent on Brazil's economy",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-brasil-hoje-quarta-2",
-   "precoRef": 106.69
-  },
-  {
-   "tk": "BBAS3",
-   "data": "2026-12-02T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Banco do Brasil cai 4,8% e puxa a queda dos bancos no Ibovespa após o PIB mais fraco que o esperado",
-   "titulo_en": "Banco do Brasil falls 4.8% and leads banks lower on the Ibovespa after weaker-than-expected GDP",
-   "fonte": "InfoMoney",
-   "url": "https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026",
-   "precoRef": 17.15
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-02T15:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "CSN cai cerca de 8% sem fato novo, com analistas preocupados com a dívida de R$ 44,9 bilhões e o consumo de caixa",
-   "titulo_en": "CSN falls about 8% with no new announcement, as analysts worry about its R$ 44.9 billion debt and cash burn",
-   "fonte": "Suno",
-   "url": "https://www.suno.com.br/noticias/csn-csna3-acoes-desabam-divida-analistas/",
-   "precoRef": 3.81
   }
  ]
 }
