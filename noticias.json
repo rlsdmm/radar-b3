@@ -1,6 +1,106 @@
 {
- "atualizadoEm": 1796918573314,
+ "atualizadoEm": 1796990574289,
  "itens": [
+  {
+   "tk": "ABEV3",
+   "data": "2026-12-10T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Ambev aprova R$ 6,4 bilhões em JCP e dividendos, cerca de R$ 0,41 por ação, para quem tiver a ação em 17 de dezembro, pagos em 30 de dezembro",
+   "titulo_en": "Ambev approves R$ 6.4 billion in interest on equity and dividends, about R$ 0.41 per share, for holders on December 17, paid on December 30",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/17046/ambev-abev3-aprova-r-02270-por-acao-em-jcp-e-r-01881-em-dividendos",
+   "precoRef": 15.59
+  },
+  {
+   "tk": "B3SA3",
+   "data": "2026-12-10T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "B3 aprova recompra de até 195 milhões de ações em 366 dias, a partir de 1º de março de 2027",
+   "titulo_en": "B3 approves buyback of up to 195 million shares over 366 days, starting March 1, 2027",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/b3-b3sa3-prepara-recompra-de-ate-195-milhoes-de-acoes-e-preve-distribuir-ate-110-do-lucro-em-2027-bdap/",
+   "precoRef": 14.95
+  },
+  {
+   "tk": "B3SA3",
+   "data": "2026-12-10T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "B3 projeta despesas ajustadas de R$ 2,55 bilhões a R$ 2,76 bilhões em 2027, acima da faixa de R$ 2,4 bilhões a R$ 2,6 bilhões prevista para 2026",
+   "titulo_en": "B3 projects adjusted expenses of R$ 2.55 billion to R$ 2.76 billion in 2027, above the R$ 2.4 billion to R$ 2.6 billion range forecast for 2026",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/17051/b3-b3sa3-projeta-desembolsos-de-r-35-bi-a-r-4-bi-em-2027",
+   "precoRef": 14.95
+  },
+  {
+   "tk": "EMBJ3",
+   "data": "2026-12-10T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Embraer aprova R$ 106 milhões em JCP, cerca de R$ 0,149 por ação, para quem tiver a ação em 21 de dezembro, pagos em 24 de maio de 2027",
+   "titulo_en": "Embraer approves R$ 106 million in interest on equity, about R$ 0.149 per share, for holders on December 21, paid on May 24, 2027",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/17029/embraer-embj3-aprova-jcp-de-r-01489-por-acao-data-com-em-21-12",
+   "precoRef": 111.2
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-10T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "CSN cai 8,5% e lidera as quedas do Ibovespa, a R$ 2,89, sem fato novo da empresa; no dia anterior o mercado já cobrava clareza sobre a venda de ativos",
+   "titulo_en": "CSN falls 8.5% and leads Ibovespa losses at R$ 2.89, with no new company news; the day before, the market was already asking for clarity on asset sales",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-quinta-10-12-2026",
+   "precoRef": 3.16
+  },
+  {
+   "tk": "CSAN3",
+   "data": "2026-12-10T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Cosan cai mais 8,2% e fecha a R$ 3,15, com receio de aumento de impostos e repercussão da venda de parte da Rumo",
+   "titulo_en": "Cosan falls another 8.2% and closes at R$ 3.15, amid fears of higher taxes and reaction to the sale of part of its Rumo stake",
+   "fonte": "Gazeta Brasil",
+   "url": "https://gazetabrasil.com.br/economia/2026/12/10/dolar-sobe-ibovespa-cai-e-cosan-lidera-perdas-confira-as-acoes-que-mais-subiram-e-cairam/",
+   "precoRef": 3.43
+  },
+  {
+   "tk": "BRAV3",
+   "data": "2026-12-10T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Brava Energia cai 7,4% e fecha a R$ 11,18, entre as maiores quedas do Ibovespa, sem fato novo da empresa",
+   "titulo_en": "Brava Energia falls 7.4% and closes at R$ 11.18, among the biggest Ibovespa losers, with no new company news",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-quinta-10-12-2026",
+   "precoRef": 12.07
+  },
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-10T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Hapvida cai cerca de 7% e fecha a R$ 6,64, entre as maiores quedas do Ibovespa, sem fato novo da empresa",
+   "titulo_en": "Hapvida falls about 7% and closes at R$ 6.64, among the biggest Ibovespa losers, with no new company news",
+   "fonte": "SpaceMoney",
+   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-10-12-2026",
+   "precoRef": 7.16
+  },
+  {
+   "tk": "MBRF3",
+   "data": "2026-12-10T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "MBRF sobe mais de 4% e lidera as altas do Ibovespa, num dia em que 69 das 76 ações do índice caíram",
+   "titulo_en": "MBRF rises more than 4% and leads Ibovespa gains, on a day when 69 of the index's 76 stocks fell",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-quinta-10-12-2026",
+   "precoRef": 17.04
+  },
+  {
+   "tk": "MBRF3",
+   "data": "2026-12-10T08:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Departamento de Agricultura dos EUA abre investigação sobre a JBS e a National Beef, controlada pela MBRF, com base na lei de abatedouros e mercados de gado; a MBRF diz que cumpre as leis antitruste",
+   "titulo_en": "US Department of Agriculture opens an investigation into JBS and National Beef, controlled by MBRF, under the meatpacking and livestock markets law; MBRF says it complies with antitrust laws",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/usda-inicia-nova-investigacao-sobre-jbs-e-national-beef-da-mbrf-diz-wsj/",
+   "precoRef": 17.04
+  },
   {
    "tk": "VALE3",
    "data": "2026-12-10T08:00:00-03:00",
@@ -430,116 +530,6 @@
    "fonte": "Acionista",
    "url": "https://acionista.com.br/recomendacao-bb-bi-vale/",
    "precoRef": 57.75
-  },
-  {
-   "tk": "BRAV3",
-   "data": "2026-12-04T08:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Brava produz 61,3 mil barris por dia em novembro, 24% menos que em outubro, por causa da parada do campo de Atlanta para manutenção; a ação cai cerca de 6%",
-   "titulo_en": "Brava produced 61,300 barrels per day in November, 24% less than in October, due to a maintenance shutdown at the Atlanta field; the stock falls about 6%",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/brava-brav3-despenca-6-apos-produzir-menos-em-novembro-bradesco-bbi-pede-calma-rnda/",
-   "precoRef": 12.27
-  },
-  {
-   "tk": "PRIO3",
-   "data": "2026-12-04T08:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "PRIO produz 193 mil barris por dia em novembro, queda de 1,7% em relação a outubro",
-   "titulo_en": "PRIO produced 193,000 barrels per day in November, down 1.7% from October",
-   "fonte": "TradeMap",
-   "url": "https://trademap.com.br/noticias/news-8676465",
-   "precoRef": 61.53
-  },
-  {
-   "tk": "ITUB4",
-   "data": "2026-12-04T08:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Itaú capta R$ 1,9 bilhão com letras financeiras perpétuas, que reforçam o capital do banco em cerca de 0,11 ponto",
-   "titulo_en": "Itaú raises R$ 1.9 billion with perpetual financial bills, adding about 0.11 point to the bank's capital ratio",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/equatorial-itau-prio-suzano-santander-toky-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 40.65
-  },
-  {
-   "tk": "SUZB3",
-   "data": "2026-12-03T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Suzano aprova R$ 1,1 bilhão em JCP, cerca de R$ 0,89 por ação, para quem tiver a ação em 11 de dezembro, pagos em 12 de janeiro",
-   "titulo_en": "Suzano approves R$ 1.1 billion in interest on equity, about R$ 0.89 per share, for holders on December 11, paid on January 12",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/16895/suzano-suzb3-aprova-jcp-de-r-08941-por-acao-data-com-em-11-12",
-   "precoRef": 52.07
-  },
-  {
-   "tk": "BBAS3",
-   "data": "2026-12-03T18:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Área técnica do Cade recomenda condenar Banco do Brasil, Bradesco, Santander e Caixa por dificultar o débito automático da fatura do Nubank entre 2015 e 2017; o tribunal do Cade ainda vai julgar",
-   "titulo_en": "Cade's technical staff recommends convicting Banco do Brasil, Bradesco, Santander and Caixa for hindering automatic debit of Nubank card bills in 2015-2017; Cade's tribunal has yet to rule",
-   "fonte": "Tribuna do Sertão",
-   "url": "https://www.tribunadosertao.com.br/financas/2026/12/03/1036555-cade-recomenda-condenacao-de-quatro-bancos-por-prejudicar-o-nubank",
-   "precoRef": 15.63
-  },
-  {
-   "tk": "BBDC4",
-   "data": "2026-12-03T18:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Área técnica do Cade recomenda condenar Banco do Brasil, Bradesco, Santander e Caixa por dificultar o débito automático da fatura do Nubank entre 2015 e 2017; o tribunal do Cade ainda vai julgar",
-   "titulo_en": "Cade's technical staff recommends convicting Banco do Brasil, Bradesco, Santander and Caixa for hindering automatic debit of Nubank card bills in 2015-2017; Cade's tribunal has yet to rule",
-   "fonte": "Tribuna do Sertão",
-   "url": "https://www.tribunadosertao.com.br/financas/2026/12/03/1036555-cade-recomenda-condenacao-de-quatro-bancos-por-prejudicar-o-nubank",
-   "precoRef": 14.55
-  },
-  {
-   "tk": "SANB11",
-   "data": "2026-12-03T18:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Área técnica do Cade recomenda condenar Banco do Brasil, Bradesco, Santander e Caixa por dificultar o débito automático da fatura do Nubank entre 2015 e 2017; o tribunal do Cade ainda vai julgar",
-   "titulo_en": "Cade's technical staff recommends convicting Banco do Brasil, Bradesco, Santander and Caixa for hindering automatic debit of Nubank card bills in 2015-2017; Cade's tribunal has yet to rule",
-   "fonte": "Tribuna do Sertão",
-   "url": "https://www.tribunadosertao.com.br/financas/2026/12/03/1036555-cade-recomenda-condenacao-de-quatro-bancos-por-prejudicar-o-nubank",
-   "precoRef": 27.65
-  },
-  {
-   "tk": "AZZA3",
-   "data": "2026-12-03T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Azzas cai 7,5% e lidera as quedas do Ibovespa, com varejo pressionado pela alta dos juros",
-   "titulo_en": "Azzas falls 7.5% and leads Ibovespa losers, with retailers hit by higher interest rates",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-111-pressionado-por-incertezas-fiscais-davs/",
-   "precoRef": 15.0
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-03T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Magazine Luiza cai mais 7,3% e soma perda de cerca de 18% em dois pregões, com a alta dos juros",
-   "titulo_en": "Magazine Luiza falls another 7.3%, down about 18% over two sessions, as interest rates rise",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-111-pressionado-por-incertezas-fiscais-davs/",
-   "precoRef": 10.7
-  },
-  {
-   "tk": "BRAV3",
-   "data": "2026-12-03T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Brava Energia cai 6% e fecha a R$ 12,27, sem fato novo da empresa",
-   "titulo_en": "Brava Energia falls 6% to close at R$ 12.27, with no new company news",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
-   "precoRef": 13.06
-  },
-  {
-   "tk": "SUZB3",
-   "data": "2026-12-03T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Suzano sobe 1,8% e lidera as altas do Ibovespa, com a alta do dólar",
-   "titulo_en": "Suzano rises 1.8% and leads Ibovespa gainers as the dollar strengthens",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/mercados-brasil-fechamento-b3-ibovespa-hoje-qui",
-   "precoRef": 51.15
   }
  ]
 }
