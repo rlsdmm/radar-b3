@@ -1,6 +1,46 @@
 {
- "atualizadoEm": 1796990574289,
+ "atualizadoEm": 1797005018783,
  "itens": [
+  {
+   "tk": "AXIA3",
+   "data": "2026-12-11T08:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Axia aprova o resgate de 86,1 milhões de ações preferenciais classe C, cerca de R$ 4 bilhões, a R$ 46,47 por ação, com pagamento em 4 de janeiro de 2027",
+   "titulo_en": "Axia approves the redemption of 86.1 million class C preferred shares, about R$ 4 billion, at R$ 46.47 per share, to be paid on January 4, 2027",
+   "fonte": "Finance News",
+   "url": "https://financenews.com.br/2026/12/mercados-nesta-sexta-minerio-petroleo-provento-da-cemig-embraer-comgas-ambev-e-outras-noticias/",
+   "precoRef": 46.47
+  },
+  {
+   "tk": "B3SA3",
+   "data": "2026-12-11T07:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "B3 negocia em média R$ 43,5 bilhões por dia em ações em novembro, alta de 48,5% sobre novembro de 2025 e queda de 28,8% sobre outubro",
+   "titulo_en": "B3 trades an average of R$ 43.5 billion a day in stocks in November, up 48.5% from November 2025 and down 28.8% from October",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 14.95
+  },
+  {
+   "tk": "CSAN3",
+   "data": "2026-12-11T07:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Raízen, que tem a Cosan como sócia, inicia a venda do negócio de distribuição de combustíveis, avaliado por fontes entre R$ 40 bilhões e R$ 51 bilhões, segundo a Reuters",
+   "titulo_en": "Raízen, partly owned by Cosan, starts selling its fuel distribution business, valued by sources at R$ 40 billion to R$ 51 billion, according to Reuters",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 3.15
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-10T20:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "CSN nega que negocie com credores a reestruturação de suas dívidas e diz que conta com a venda de ativos para reduzir o endividamento",
+   "titulo_en": "CSN denies negotiating a debt restructuring with creditors and says it relies on asset sales to cut its debt",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/17044/csn-csna3-nega-negociacao-com-credores-para-reestruturar-dividas",
+   "precoRef": 2.89
+  },
   {
    "tk": "ABEV3",
    "data": "2026-12-10T20:00:00-03:00",
@@ -10,6 +50,36 @@
    "fonte": "Visno Invest",
    "url": "https://visnoinvest.com.br/news/17046/ambev-abev3-aprova-r-02270-por-acao-em-jcp-e-r-01881-em-dividendos",
    "precoRef": 15.59
+  },
+  {
+   "tk": "CMIG4",
+   "data": "2026-12-10T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Cemig aprova R$ 649,9 milhões em JCP, cerca de R$ 0,227 por ação, para quem tiver a ação em 22 de dezembro; pagamento em duas parcelas em 2027",
+   "titulo_en": "Cemig approves R$ 649.9 million in interest on equity, about R$ 0.227 per share, for holders on December 22; paid in two installments in 2027",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/17038/cemig-cmig3-cmig4-declara-jcp-de-r-02272-por-acao-data-com-em-22-12",
+   "precoRef": 10.89
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-10T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Petrobras detalha R$ 15,3 bilhões em JCP e dividendos, cerca de R$ 1,19 por ação, para quem tiver a ação em 21 de dezembro; pagamento em fevereiro e março de 2027",
+   "titulo_en": "Petrobras details R$ 15.3 billion in interest on equity and dividends, about R$ 1.19 per share, for holders on December 21; paid in February and March 2027",
+   "fonte": "TMC",
+   "url": "https://tmc.com.br/economia/petrobras-pagamento-15-bi-acionistas-dividendos-jcp/",
+   "precoRef": 41.42
+  },
+  {
+   "tk": "ENEV3",
+   "data": "2026-12-10T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Eneva vai resgatar antecipadamente toda a 13ª emissão de debêntures em 16 de dezembro, cerca de R$ 846 milhões com juros e prêmio",
+   "titulo_en": "Eneva will redeem its entire 13th debenture issue early on December 16, about R$ 846 million including interest and premium",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 27.4
   },
   {
    "tk": "B3SA3",
@@ -520,16 +590,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-corte-de-vagas-nos-eua-mas-temor-fiscal-no-brasil-limita-avanco/",
    "precoRef": 3.41
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-04T10:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "BB Investimentos eleva a recomendação da Vale para compra e reduz o preço-alvo de R$ 89 para R$ 79",
-   "titulo_en": "BB Investimentos upgrades Vale to buy and cuts its price target from R$89 to R$79",
-   "fonte": "Acionista",
-   "url": "https://acionista.com.br/recomendacao-bb-bi-vale/",
-   "precoRef": 57.75
   }
  ]
 }
