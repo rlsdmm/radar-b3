@@ -1,6 +1,76 @@
 {
- "atualizadoEm": 1797005018783,
+ "atualizadoEm": 1797249769185,
  "itens": [
+  {
+   "tk": "IGTI11",
+   "data": "2026-12-14T08:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Radar Gestora passa a deter 15,01% das ações preferenciais da Iguatemi, informa a empresa em fato relevante",
+   "titulo_en": "Radar Gestora now holds 15.01% of Iguatemi's preferred shares, the company says in a material fact",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/radar-iguatemi-15-01-preferenciais",
+   "precoRef": 22.8
+  },
+  {
+   "tk": "PSSA3",
+   "data": "2026-12-11T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Porto aprova R$ 339,9 milhões em JCP, cerca de R$ 0,53 por ação, para quem tiver a ação em 16 de dezembro",
+   "titulo_en": "Porto approves R$ 339.9 million in interest on equity, about R$ 0.53 per share, for holders on December 16",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
+   "precoRef": 41.15
+  },
+  {
+   "tk": "TOTS3",
+   "data": "2026-12-11T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "TOTVS aprova R$ 89,6 milhões em JCP, cerca de R$ 0,16 por ação, para quem tiver a ação em 16 de dezembro, com pagamento em 30 de dezembro",
+   "titulo_en": "TOTVS approves R$ 89.6 million in interest on equity, about R$ 0.16 per share, for holders on December 16, payable on December 30",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
+   "precoRef": 31.03
+  },
+  {
+   "tk": "EGIE3",
+   "data": "2026-12-11T19:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Engie Brasil aprova R$ 102,5 milhões em JCP e marca para 5 de fevereiro de 2027 o pagamento de R$ 770,8 milhões em dividendos intercalares",
+   "titulo_en": "Engie Brasil approves R$ 102.5 million in interest on equity and sets February 5, 2027 to pay R$ 770.8 million in interim dividends",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
+   "precoRef": 25.25
+  },
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-11T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Hapvida cai 10,4% e lidera as quedas do Ibovespa, a R$ 5,95, depois que o Bradesco BBI apontou alta das despesas com processos judiciais",
+   "titulo_en": "Hapvida falls 10.4% and leads Ibovespa losers at R$ 5.95 after Bradesco BBI pointed to higher legal expenses",
+   "fonte": "Mixvale",
+   "url": "https://www.mixvale.com.br/2026/12/11/acoes-da-hapvida-caem-apos-bbi-apontar-alta-das-despesas-judiciais/",
+   "precoRef": 6.64
+  },
+  {
+   "tk": "PRIO3",
+   "data": "2026-12-11T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "PRIO cai 6,5% e fecha a R$ 55,07, com o petróleo Brent recuando mais de 6% e ficando abaixo de US$ 85",
+   "titulo_en": "PRIO falls 6.5% to close at R$ 55.07 as Brent crude drops more than 6% to below US$ 85",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/mercado/petrobras-prio-caem-bolsa-queda-petroleo/",
+   "precoRef": 58.9
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-11T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Petrobras PN cai 3,9% e fecha a R$ 39,79, acompanhando a queda de mais de 6% do petróleo",
+   "titulo_en": "Petrobras preferred shares fall 3.9% to close at R$ 39.79, tracking an oil price drop of more than 6%",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras/",
+   "precoRef": 41.42
+  },
   {
    "tk": "AXIA3",
    "data": "2026-12-11T08:00:00-03:00",
@@ -30,6 +100,16 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
    "precoRef": 3.15
+  },
+  {
+   "tk": "YDUQ3",
+   "data": "2026-12-10T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Yduqs aprova R$ 190 milhões em dividendos, cerca de R$ 0,75 por ação, para quem tiver a ação em 17 de dezembro; a ação sobe 5,6% no dia seguinte",
+   "titulo_en": "Yduqs approves R$ 190 million in dividends, about R$ 0.75 per share, for holders on December 17; the stock rises 5.6% the next day",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/yduqs-yduq3-anuncia-r-190-milhoes-em-dividendos-veja-quando-o-dinheiro-cai-na-conta-bdap/",
+   "precoRef": 9.9
   },
   {
    "tk": "CSNA3",
@@ -500,96 +580,6 @@
    "fonte": "Seu Dinheiro",
    "url": "https://www.seudinheiro.com/2026/empresas/o-dividendo-da-petrobras-continua-gordo-bofa-corta-preco-alvo-de-petr4-para-r-65-ccgg/",
    "precoRef": 41.78
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-07T08:30:00-03:00",
-   "tom": "neutra",
-   "titulo": "Franklin Lee Feder renuncia ao conselho de administração da Vale, com efeito imediato; a empresa não disse o motivo nem quem fica com a vaga",
-   "titulo_en": "Franklin Lee Feder resigns from Vale's board of directors, effective immediately; the company did not give a reason or name a replacement",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/vale-informa-renuncia-de-franklin-lee-feder-ao-conselho-de-administracao-rens/",
-   "precoRef": 58.4
-  },
-  {
-   "tk": "RADL3",
-   "data": "2026-12-07T08:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "RD Saúde prevê abrir de 340 a 360 farmácias em 2027 e mantém a meta de 330 a 350 aberturas em 2026",
-   "titulo_en": "RD Saúde plans to open 340 to 360 pharmacies in 2027 and keeps its target of 330 to 350 openings in 2026",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/vale-vale3-kepler-weber-kepl3-e-gpa-pcar3-veja-os-destaques-corporativos-desta-segunda-feira-7-igdl/",
-   "precoRef": 16.53
-  },
-  {
-   "tk": "AXIA3",
-   "data": "2026-12-07T08:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Axia vende a Campinas Infraestrutura Digital para a Ascenty por R$ 50 milhões na conclusão, podendo chegar a R$ 504 milhões com pagamentos por etapas",
-   "titulo_en": "Axia sells Campinas Infraestrutura Digital to Ascenty for R$ 50 million at closing, which may reach R$ 504 million with milestone payments",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/vale-vale3-kepler-weber-kepl3-e-gpa-pcar3-veja-os-destaques-corporativos-desta-segunda-feira-7-igdl/",
-   "precoRef": 48.13
-  },
-  {
-   "tk": "BRKM5",
-   "data": "2026-12-05T08:25:00-03:00",
-   "tom": "neutra",
-   "titulo": "Presidente da Petrobras diz que o acordo de recuperação extrajudicial da Braskem pode sair nos próximos dias; o plano prevê capitalização de US$ 4,9 bilhões, com conversão de dívida em ações",
-   "titulo_en": "Petrobras CEO says Braskem's out-of-court restructuring deal may come in the next few days; the plan calls for a US$ 4.9 billion capitalization, including debt-to-equity conversion",
-   "fonte": "TNH1",
-   "url": "https://tnh1.com.br/noticia/nid/presidente-da-petrobras-ressalta-relevancia-da-braskem",
-   "precoRef": 2.02
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-04T20:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "ANM mantém cobrança de cerca de R$ 18 bilhões em royalties (CFEM) da Vale; a empresa diz que os valores não procedem",
-   "titulo_en": "Mining agency ANM upholds a claim of about R$18 billion in royalties (CFEM) against Vale; the company says the amounts are unfounded",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/16918/vale-vale3-diz-que-cobranca-de-cfem-da-anm-nao-procede",
-   "precoRef": 58.4
-  },
-  {
-   "tk": "RADL3",
-   "data": "2026-12-04T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "RD Saúde aprova R$ 165,8 milhões em JCP, cerca de R$ 0,095 por ação",
-   "titulo_en": "RD Saúde approves R$165.8 million in interest on equity, about R$0.095 per share",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/casas-bahia-vale-camil-alupar-vibra-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 16.53
-  },
-  {
-   "tk": "VBBR3",
-   "data": "2026-12-04T18:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Comerc, empresa da Vibra, está entre as vencedoras do leilão de baterias da Aneel",
-   "titulo_en": "Comerc, a Vibra company, is among the winners of Aneel's battery storage auction",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/casas-bahia-vale-camil-alupar-vibra-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 31.67
-  },
-  {
-   "tk": "AZZA3",
-   "data": "2026-12-04T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Azzas sobe 4,2% e lidera as altas do Ibovespa, fechando a R$ 14,45, sem fato novo da empresa",
-   "titulo_en": "Azzas rises 4.2% and leads Ibovespa gainers, closing at R$14.45, with no new company news",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-4-12-26-lils-davs/",
-   "precoRef": 13.87
-  },
-  {
-   "tk": "POMO4",
-   "data": "2026-12-04T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Marcopolo cai 7,3% e lidera as quedas do Ibovespa, a R$ 3,16, menor preço desde novembro de 2023, com dúvidas sobre a demanda no 4º trimestre",
-   "titulo_en": "Marcopolo falls 7.3% and leads Ibovespa losers at R$3.16, its lowest since November 2023, amid doubts about fourth-quarter demand",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-corte-de-vagas-nos-eua-mas-temor-fiscal-no-brasil-limita-avanco/",
-   "precoRef": 3.41
   }
  ]
 }
