@@ -1,6 +1,26 @@
 {
- "atualizadoEm": 1797249769185,
+ "atualizadoEm": 1797264170532,
  "itens": [
+  {
+   "tk": "VALE3",
+   "data": "2026-12-14T10:45:00-03:00",
+   "tom": "negativa",
+   "titulo": "Vale cai cerca de 1,7%, a R$ 56,99, com o minério de ferro na terceira queda seguida e no menor nível desde 2022",
+   "titulo_en": "Vale falls about 1.7% to R$ 56.99 as iron ore drops for a third straight session to its lowest level since 2022",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/",
+   "precoRef": 57.99
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-14T10:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Petrobras retoma a produção no campo de Albacora, na Bacia de Campos, e prevê somar ao menos 30 mil barris por dia",
+   "titulo_en": "Petrobras resumes production at the Albacora field in the Campos Basin and expects to add at least 30,000 barrels per day",
+   "fonte": "Reuters",
+   "url": "https://br.investing.com/news/commodities-news/petrobras-retoma-producao-no-campo-de-albacora-e-preve-adicionar-ao-menos-30-mil-bpd-2153360",
+   "precoRef": 39.79
+  },
   {
    "tk": "IGTI11",
    "data": "2026-12-14T08:00:00-03:00",
@@ -10,6 +30,16 @@
    "fonte": "SpaceMoney",
    "url": "https://www.spacemoney.com.br/investimentos/acoes/radar-iguatemi-15-01-preferenciais",
    "precoRef": 22.8
+  },
+  {
+   "tk": "VALE3",
+   "data": "2026-12-14T08:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Vale revisa mais de 5 mil fornecedores em busca de ligação com facções criminosas, depois que os EUA classificaram PCC e CV como terroristas, segundo fontes",
+   "titulo_en": "Vale reviews more than 5,000 suppliers for links to criminal gangs after the US designated PCC and CV as terrorist groups, sources say",
+   "fonte": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com.br/negocios/vale-aperta-controle-a-fornecedores-apos-cerco-dos-eua-a-faccoes-segundo-fontes/",
+   "precoRef": 57.99
   },
   {
    "tk": "PSSA3",
@@ -70,6 +100,16 @@
    "fonte": "Suno",
    "url": "https://www.suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras/",
    "precoRef": 41.42
+  },
+  {
+   "tk": "BEEF3",
+   "data": "2026-12-11T12:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Minerva tem a fábrica de Mirassol D'Oeste (MT) habilitada para exportar carne bovina à China e chega a 20 unidades aprovadas para esse mercado",
+   "titulo_en": "Minerva's Mirassol D'Oeste (MT) plant is cleared to export beef to China, bringing it to 20 plants approved for that market",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/minerva-beef3-obtem-habilitacao-de-unidade-em-mt-para-exportar-carne-a-china/",
+   "precoRef": 3.73
   },
   {
    "tk": "AXIA3",
@@ -570,16 +610,6 @@
    "fonte": "SpaceMoney",
    "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-07-12-2026",
    "precoRef": 16.67
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-07T10:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "BofA reduz o preço-alvo da Petrobras de R$ 72 para R$ 65 e mantém a recomendação de compra; a XP também corta o alvo, para R$ 55",
-   "titulo_en": "BofA cuts its Petrobras price target from R$72 to R$65 and keeps a buy rating; XP also cuts its target, to R$55",
-   "fonte": "Seu Dinheiro",
-   "url": "https://www.seudinheiro.com/2026/empresas/o-dividendo-da-petrobras-continua-gordo-bofa-corta-preco-alvo-de-petr4-para-r-65-ccgg/",
-   "precoRef": 41.78
   }
  ]
 }
