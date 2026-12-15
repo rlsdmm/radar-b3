@@ -1,15 +1,105 @@
 {
- "atualizadoEm": 1797264170532,
+ "atualizadoEm": 1797336309525,
  "itens": [
   {
+   "tk": "PETR4",
+   "data": "2026-12-15T08:40:00-03:00",
+   "tom": "positiva",
+   "titulo": "Petrobras recebe R$ 9,7 bilhões do governo pelos programas de subvenção ao diesel e à gasolina",
+   "titulo_en": "Petrobras receives R$ 9.7 billion from the government under the diesel and gasoline subsidy programs",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/",
+   "precoRef": 39.55
+  },
+  {
+   "tk": "VIVT3",
+   "data": "2026-12-14T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Vivo aprova R$ 700 milhões em JCP, cerca de R$ 0,219 por ação, para quem tiver a ação em 28 de dezembro; pagamento até 30 de abril de 2027",
+   "titulo_en": "Vivo approves R$ 700 million in interest on equity, about R$ 0.219 per share, for holders on December 28; payment by April 30, 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/tim-vivo-cemig-bradsaude-rede-dor-e-mais-empresas-anunciam-proventos/",
+   "precoRef": 35.12
+  },
+  {
+   "tk": "TIMS3",
+   "data": "2026-12-14T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "TIM aprova R$ 435 milhões em JCP, cerca de R$ 0,183 por ação, para quem tiver a ação em 21 de dezembro; pagamento até 22 de janeiro de 2027",
+   "titulo_en": "TIM approves R$ 435 million in interest on equity, about R$ 0.183 per share, for holders on December 21; payment by January 22, 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/tim-vivo-cemig-bradsaude-rede-dor-e-mais-empresas-anunciam-proventos/",
+   "precoRef": 21.72
+  },
+  {
+   "tk": "RDOR3",
+   "data": "2026-12-14T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Rede D'Or aprova R$ 400 milhões em JCP, cerca de R$ 0,185 por ação, para quem tiver a ação em 17 de dezembro, com pagamento previsto para 30 de dezembro",
+   "titulo_en": "Rede D'Or approves R$ 400 million in interest on equity, about R$ 0.185 per share, for holders on December 17, with payment expected on December 30",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/tim-vivo-cemig-bradsaude-rede-dor-e-mais-empresas-anunciam-proventos/",
+   "precoRef": 35.67
+  },
+  {
+   "tk": "ASAI3",
+   "data": "2026-12-14T20:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Assaí aprova R$ 470 milhões em JCP, cerca de R$ 0,353 por ação, para quem tiver a ação em 17 de dezembro, e um aumento de capital de até R$ 470 milhões",
+   "titulo_en": "Assaí approves R$ 470 million in interest on equity, about R$ 0.353 per share, for holders on December 17, and a capital increase of up to R$ 470 million",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/empresas/chuva-de-proventos-vivo-vivt3-tim-tims3-e-mais-tres-empresas-pagam-r-22-bilhoes-em-jcp-veja-detalhes/",
+   "precoRef": 9.92
+  },
+  {
    "tk": "VALE3",
-   "data": "2026-12-14T10:45:00-03:00",
+   "data": "2026-12-14T17:00:00-03:00",
    "tom": "negativa",
-   "titulo": "Vale cai cerca de 1,7%, a R$ 56,99, com o minério de ferro na terceira queda seguida e no menor nível desde 2022",
-   "titulo_en": "Vale falls about 1.7% to R$ 56.99 as iron ore drops for a third straight session to its lowest level since 2022",
+   "titulo": "Vale cai 4,3% e fecha a R$ 55,48, com o minério de ferro na terceira queda seguida",
+   "titulo_en": "Vale falls 4.3% to close at R$ 55.48 as iron ore drops for a third straight session",
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/",
    "precoRef": 57.99
+  },
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-14T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Hapvida cai 8,9% e lidera as quedas do Ibovespa, a R$ 5,42, na terceira baixa seguida",
+   "titulo_en": "Hapvida falls 8.9% to R$ 5.42, the biggest drop on the Ibovespa, in its third straight decline",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
+   "precoRef": 5.95
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-14T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "CSN cai 4,6% e fecha a R$ 2,70, entre as maiores quedas do Ibovespa, em dia de baixa do minério de ferro",
+   "titulo_en": "CSN falls 4.6% to close at R$ 2.70, among the biggest drops on the Ibovespa, on a day of lower iron ore prices",
+   "fonte": "Jovem Pan",
+   "url": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/",
+   "precoRef": 2.83
+  },
+  {
+   "tk": "MBRF3",
+   "data": "2026-12-14T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "MBRF sobe 3,6% e fecha a R$ 18,53; o Santander elevou o preço-alvo da ação de R$ 25 para R$ 26",
+   "titulo_en": "MBRF rises 3.6% to close at R$ 18.53; Santander raised its price target for the stock from R$ 25 to R$ 26",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
+   "precoRef": 17.88
+  },
+  {
+   "tk": "COGN3",
+   "data": "2026-12-14T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Cogna sobe 4,7% e lidera as altas do Ibovespa, a R$ 1,78",
+   "titulo_en": "Cogna rises 4.7% to R$ 1.78, the biggest gain on the Ibovespa",
+   "fonte": "Jovem Pan",
+   "url": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/",
+   "precoRef": 1.7
   },
   {
    "tk": "PETR4",
@@ -70,6 +160,16 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
    "precoRef": 25.25
+  },
+  {
+   "tk": "SBSP3",
+   "data": "2026-12-11T18:01:00-03:00",
+   "tom": "positiva",
+   "titulo": "Sabesp aprova recompra de até 17,8 milhões de ações em 18 meses, para atender aos planos de remuneração em ações",
+   "titulo_en": "Sabesp approves a buyback of up to 17.8 million shares over 18 months to supply its stock compensation plans",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-aprova-programa-de-recompra-de-ate-178-milhoes-de-acoes/",
+   "precoRef": 27.74
   },
   {
    "tk": "HAPV3",
@@ -520,96 +620,6 @@
    "fonte": "Revista Empreende",
    "url": "https://revistaempreende.com.br/petrobras-data-ex-dividendos-8-dezembro-2026/",
    "precoRef": 42.18
-  },
-  {
-   "tk": "ISAE4",
-   "data": "2026-12-07T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "ISA Energia aprova R$ 425,6 milhões em JCP, cerca de R$ 0,61 por ação",
-   "titulo_en": "ISA Energia approves R$425.6 million in interest on equity, about R$0.61 per share",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 26.32
-  },
-  {
-   "tk": "DIRR3",
-   "data": "2026-12-07T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Direcional assina memorando não vinculante com a Pacaembu Construtora para uma possível parceria",
-   "titulo_en": "Direcional signs a non-binding memorandum with Pacaembu Construtora for a possible partnership",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 8.75
-  },
-  {
-   "tk": "WEGE3",
-   "data": "2026-12-07T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "WEG diz que vai fornecer equipamentos para cerca de 3,4 GWh em projetos vencedores do leilão de baterias",
-   "titulo_en": "WEG says it will supply equipment for about 3.4 GWh of projects that won the battery auction",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 49.1
-  },
-  {
-   "tk": "VBBR3",
-   "data": "2026-12-07T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Fitch dá à Vibra a nota BBB-, grau de investimento, e AAA(bra) na escala nacional, com perspectiva estável",
-   "titulo_en": "Fitch assigns Vibra a BBB- investment-grade rating and AAA(bra) on the national scale, with a stable outlook",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 31.8
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-07T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Magazine Luiza cai 12,8% e lidera as quedas do Ibovespa, a R$ 8,65, sem fato novo da empresa; perde cerca de 29% em dezembro",
-   "titulo_en": "Magazine Luiza falls 12.8% and leads Ibovespa losers at R$8.65, with no company news; down about 29% in December",
-   "fonte": "Suno",
-   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-7-dezembro-pacote-fiscal-magalu/",
-   "precoRef": 9.92
-  },
-  {
-   "tk": "BPAC11",
-   "data": "2026-12-07T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "BTG Pactual cai 3,1% depois que o governo propôs elevar a CSLL dos bancos de 20% para 25% no novo pacote fiscal",
-   "titulo_en": "BTG Pactual falls 3.1% after the government proposed raising banks' CSLL tax from 20% to 25% in its new fiscal package",
-   "fonte": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-cai-pacote-fiscal-bancos-csll",
-   "precoRef": 56.95
-  },
-  {
-   "tk": "ITUB4",
-   "data": "2026-12-07T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Itaú cai 2,5% depois que o governo propôs elevar a CSLL dos bancos de 20% para 25% no novo pacote fiscal",
-   "titulo_en": "Itaú falls 2.5% after the government proposed raising banks' CSLL tax from 20% to 25% in its new fiscal package",
-   "fonte": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-cai-pacote-fiscal-bancos-csll",
-   "precoRef": 40.81
-  },
-  {
-   "tk": "BBDC4",
-   "data": "2026-12-07T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Bradesco cai 2,0% depois que o governo propôs elevar a CSLL dos bancos de 20% para 25% no novo pacote fiscal",
-   "titulo_en": "Bradesco falls 2.0% after the government proposed raising banks' CSLL tax from 20% to 25% in its new fiscal package",
-   "fonte": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-cai-pacote-fiscal-bancos-csll",
-   "precoRef": 14.34
-  },
-  {
-   "tk": "RAIL3",
-   "data": "2026-12-07T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Rumo cai 4,1% e fecha a R$ 15,98, entre as maiores quedas do Ibovespa, sem fato novo da empresa",
-   "titulo_en": "Rumo falls 4.1% to close at R$15.98, among the biggest Ibovespa losers, with no company news",
-   "fonte": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-07-12-2026",
-   "precoRef": 16.67
   }
  ]
 }
