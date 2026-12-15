@@ -1,6 +1,56 @@
 {
- "atualizadoEm": 1797336309525,
+ "atualizadoEm": 1797350590997,
  "itens": [
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-15T12:34:00-03:00",
+   "tom": "positiva",
+   "titulo": "Magazine Luiza sobe 5,7%, a R$ 8,96, e lidera as altas do Ibovespa no começo da tarde, com a queda dos juros futuros de prazo longo",
+   "titulo_en": "Magazine Luiza rises 5.7% to R$ 8.96 and leads Ibovespa gains in the early afternoon, as long-term interest rate futures fall",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-15-12-26-lils-davs/",
+   "precoRef": 8.48
+  },
+  {
+   "tk": "POMO4",
+   "data": "2026-12-15T12:06:00-03:00",
+   "tom": "negativa",
+   "titulo": "Bradesco BBI rebaixa a Marcopolo de compra para neutra e corta o preço-alvo de R$ 7 para R$ 4, com previsão de receita estável em 2027",
+   "titulo_en": "Bradesco BBI downgrades Marcopolo from buy to neutral and cuts its price target from R$ 7 to R$ 4, forecasting flat revenue in 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/bbi-rebaixa-marcopolo-e-intelbras-para-neutra-e-eleva-tupy-e-iochpe-maxion-a-compra/",
+   "precoRef": 3.06
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-15T11:34:00-03:00",
+   "tom": "neutra",
+   "titulo": "Projeto aprovado na Câmara pode reforçar o capital do Banco do Brasil, o mais beneficiado segundo a XP, mas eleva a CSLL dos bancos de 20% para 25%; falta a sanção",
+   "titulo_en": "Bill passed by the Lower House could boost the capital of Banco do Brasil, the biggest beneficiary according to XP, but raises the CSLL tax on banks from 20% to 25%; it still needs to be signed into law",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/projeto-de-lei-pode-dar-novo-folego-ao-capital-do-banco-do-brasil-e-do-bradesco-veja-quem-mais-pode-ganhar-miql/",
+   "precoRef": 15.07
+  },
+  {
+   "tk": "BBDC4",
+   "data": "2026-12-15T11:34:00-03:00",
+   "tom": "neutra",
+   "titulo": "Projeto aprovado na Câmara pode reforçar o capital do Bradesco, um dos mais beneficiados segundo a XP, mas eleva a CSLL dos bancos de 20% para 25%; falta a sanção",
+   "titulo_en": "Bill passed by the Lower House could boost the capital of Bradesco, one of the biggest beneficiaries according to XP, but raises the CSLL tax on banks from 20% to 25%; it still needs to be signed into law",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/projeto-de-lei-pode-dar-novo-folego-ao-capital-do-banco-do-brasil-e-do-bradesco-veja-quem-mais-pode-ganhar-miql/",
+   "precoRef": 13.61
+  },
+  {
+   "tk": "FLRY3",
+   "data": "2026-12-15T10:56:00-03:00",
+   "tom": "negativa",
+   "titulo": "Itaú BBA rebaixa o Fleury de compra para neutra, com preço-alvo de R$ 24 para o fim de 2027, e prevê margens menores com custos maiores de pessoal",
+   "titulo_en": "Itaú BBA downgrades Fleury from buy to neutral, with a price target of R$ 24 for the end of 2027, and forecasts lower margins due to higher staff costs",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/fleury-itau-bba-ve-pouco-espaco-para-alta-e-corta-flry3-para-neutra-acao-cai/",
+   "precoRef": 21.63
+  },
   {
    "tk": "PETR4",
    "data": "2026-12-15T08:40:00-03:00",
@@ -590,36 +640,6 @@
    "fonte": "ADVFN",
    "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-hoje-terca-8",
    "precoRef": 5.39
-  },
-  {
-   "tk": "CYRE3",
-   "data": "2026-12-08T12:47:00-03:00",
-   "tom": "negativa",
-   "titulo": "Cyrela cai 4,9%, a R$ 19,33, e lidera as quedas do Ibovespa, com juros futuros em alta depois do novo pacote fiscal",
-   "titulo_en": "Cyrela falls 4.9% to R$19.33, leading Ibovespa losers, as interest rate futures rise after the new fiscal package",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-8-12-26-lils-davs/",
-   "precoRef": 20.32
-  },
-  {
-   "tk": "BBAS3",
-   "data": "2026-12-08T10:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Bradesco BBI corta o preço-alvo do Banco do Brasil de R$ 20 para R$ 16, prevê lucro 65% menor em 2027 e nenhum dividendo naquele ano; mantém recomendação neutra",
-   "titulo_en": "Bradesco BBI cuts its Banco do Brasil price target from R$20 to R$16, forecasts 65% lower profit in 2027 and no dividends that year; keeps a neutral rating",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/bradesco-bbi-corta-projecoes-para-bancoes-e-mantem-itau-como-favorito-para-2027/",
-   "precoRef": 15.04
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-08T10:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Ações da Petrobras passam a ser negociadas sem direito ao dividendo extra de R$ 1,21 por ação, que será pago em 23 de dezembro",
-   "titulo_en": "Petrobras shares start trading ex the extra dividend of R$1.21 per share, which will be paid on December 23",
-   "fonte": "Revista Empreende",
-   "url": "https://revistaempreende.com.br/petrobras-data-ex-dividendos-8-dezembro-2026/",
-   "precoRef": 42.18
   }
  ]
 }
