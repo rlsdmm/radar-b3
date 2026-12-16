@@ -1,6 +1,106 @@
 {
- "atualizadoEm": 1797350590997,
+ "atualizadoEm": 1797422571997,
  "itens": [
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-16T08:38:00-03:00",
+   "tom": "neutra",
+   "titulo": "Mak Capital reduz sua participação na Hapvida para 24,09 milhões de ações, 4,79% do capital",
+   "titulo_en": "Mak Capital cuts its stake in Hapvida to 24.09 million shares, 4.79% of the capital",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/americanas-weg-allos-pague-menos-brisanet-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 5.33
+  },
+  {
+   "tk": "SANB11",
+   "data": "2026-12-16T08:17:00-03:00",
+   "tom": "neutra",
+   "titulo": "CVM concede ao Santander Espanha o registro de emissor estrangeiro, etapa da oferta para trocar as ações do Santander Brasil por BDRs do banco espanhol; a oferta ainda precisa de registro na CVM, na B3 e na SEC",
+   "titulo_en": "Brazil's CVM grants Santander Spain foreign issuer registration, a step in the offer to swap Santander Brasil shares for BDRs of the Spanish bank; the offer still needs registration with the CVM, B3 and the SEC",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/santander-avanca-em-opa-para-trocar-acoes-do-banco-brasileiro-por-papeis-na-espanha/",
+   "precoRef": 26.2
+  },
+  {
+   "tk": "WEGE3",
+   "data": "2026-12-16T06:38:00-03:00",
+   "tom": "neutra",
+   "titulo": "WEG redefine o grupo de controle: familiares dos fundadores, donos de 14,1% do capital, deixam o grupo, que fica com 50,1% das ações",
+   "titulo_en": "WEG redefines its controlling group: founders' relatives, who own 14.1% of the capital, leave the group, which holds 50.1% of the shares",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/weg-wege3-redefine-grupo-de-controle-com-saida-de-familiares-de-fundadores-fets/",
+   "precoRef": 46.54
+  },
+  {
+   "tk": "WEGE3",
+   "data": "2026-12-15T18:53:00-03:00",
+   "tom": "positiva",
+   "titulo": "WEG aprova R$ 367,5 milhões em JCP, cerca de R$ 0,088 por ação, para quem tiver a ação em 18 de dezembro; pagamento em 10 de março de 2027",
+   "titulo_en": "WEG approves R$ 367.5 million in interest on equity, about R$ 0.088 per share, for holders on December 18; payment on March 10, 2027",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/weg-wege3-anuncia-pagamento-de-r-3675-milhoes-em-jcp-veja-quem-tem-direito/",
+   "precoRef": 46.54
+  },
+  {
+   "tk": "ALOS3",
+   "data": "2026-12-15T18:32:00-03:00",
+   "tom": "positiva",
+   "titulo": "Allos aprova R$ 438 milhões em dividendos, em três parcelas de cerca de R$ 0,292 por ação, pagas em janeiro, fevereiro e março; a primeira é para quem tiver a ação em 18 de dezembro",
+   "titulo_en": "Allos approves R$ 438 million in dividends, in three installments of about R$ 0.292 per share, paid in January, February and March; the first is for holders on December 18",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/conhecida-como-a-renda-fixa-da-bolsa-allos-alos3-vai-depositar-mais-r-438-milhoes-em-dividendos-veja-quem-tem-direito/",
+   "precoRef": 26.8
+  },
+  {
+   "tk": "YDUQ3",
+   "data": "2026-12-15T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Yduqs sobe 5,8% e lidera as altas do Ibovespa, a R$ 10,90",
+   "titulo_en": "Yduqs rises 5.8% and leads Ibovespa gains, at R$ 10.90",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
+   "precoRef": 10.3
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-15T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "CSN cai 5,9% e lidera as quedas do Ibovespa, a R$ 2,54, com preocupação sobre a dívida e incerteza na venda de ativos",
+   "titulo_en": "CSN falls 5.9% and leads Ibovespa losses, at R$ 2.54, on concern about its debt and uncertainty over asset sales",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
+   "precoRef": 2.7
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-15T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "BB-BI eleva o preço-alvo do Magazine Luiza de R$ 9,60 para R$ 11,50 e mantém a recomendação neutra; a ação fecha em alta de 3,9%, a R$ 8,81",
+   "titulo_en": "BB-BI raises its Magazine Luiza price target from R$ 9.60 to R$ 11.50 and keeps its neutral rating; the stock closes up 3.9% at R$ 8.81",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
+   "precoRef": 8.48
+  },
+  {
+   "tk": "SMTO3",
+   "data": "2026-12-15T14:34:00-03:00",
+   "tom": "positiva",
+   "titulo": "Morgan Stanley reitera a recomendação equivalente a compra para a São Martinho, com preço-alvo de R$ 28, depois que a Índia liberou importações de açúcar bruto sem tarifa até julho de 2027",
+   "titulo_en": "Morgan Stanley reiterates its buy-equivalent rating on São Martinho, with a R$ 28 price target, after India allowed tariff-free raw sugar imports until July 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/sao-martinho-smto3-pode-subir-84-morgan-stanley-ve-oportunidade-apos-decisao-da-india/",
+   "precoRef": 15.17
+  },
+  {
+   "tk": "MOTV3",
+   "data": "2026-12-15T13:40:00-03:00",
+   "tom": "negativa",
+   "titulo": "Governo de SP decreta intervenção de até 180 dias nas linhas 8 e 9 de trem, da ViaMobilidade, controlada pela Motiva; a concessão é cerca de 5% da receita da empresa, segundo o JPMorgan",
+   "titulo_en": "São Paulo state government decrees an intervention of up to 180 days in train lines 8 and 9, run by Motiva-controlled ViaMobilidade; the concession is about 5% of the company's revenue, according to JPMorgan",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/motiva-motv3-governo-de-sp-intervem-na-concessao-das-linhas-8-e-9-da-viamobilidade-acoes-entram-em-leilao-lmrs/",
+   "precoRef": 15.9
+  },
   {
    "tk": "MGLU3",
    "data": "2026-12-15T12:34:00-03:00",
@@ -520,126 +620,6 @@
    "fonte": "SpaceMoney",
    "url": "https://www.spacemoney.com.br/investimentos/acoes/itau-bba-marcopolo-preco-alvo-2027",
    "precoRef": 3.21
-  },
-  {
-   "tk": "KLBN11",
-   "data": "2026-12-09T08:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Klabin reduz o investimento previsto para 2026 de R$ 3,3 bilhões para R$ 3,1 bilhões e eleva a estimativa de custo caixa para até R$ 3,5 mil por tonelada",
-   "titulo_en": "Klabin cuts its 2026 capex forecast from R$3.3 billion to R$3.1 billion and raises its cash cost estimate to up to R$3,500 per tonne",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/klabin-klbn11-reduz-capex-em-2026-e-eleva-projecao-de-custo-caixa/",
-   "precoRef": 15.36
-  },
-  {
-   "tk": "GGBR4",
-   "data": "2026-12-09T08:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Gerdau aumenta de US$ 40 a US$ 70 por tonelada o preço da barra de aço nos Estados Unidos, o 10º aumento no país em 2026, segundo o UBS BB",
-   "titulo_en": "Gerdau raises the price of steel bar in the United States by US$40 to US$70 per ton, its 10th increase in the country in 2026, according to UBS BB",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/gerdau-ggbr4-faz-10o-aumento-de-precos-de-aco-nos-eua-no-ano-dizem-analistas-do-ubs-bb-fets/",
-   "precoRef": 25.5
-  },
-  {
-   "tk": "RAIL3",
-   "data": "2026-12-09T07:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Cosan vende 10% da Rumo à chinesa COFCO por cerca de R$ 3,4 bilhões; a primeira parte, de 4,99%, sai a R$ 18 por ação, acima do fechamento de R$ 15,74",
-   "titulo_en": "Cosan sells 10% of Rumo to China's COFCO for about R$ 3.4 billion; the first 4.99% tranche is priced at R$ 18 per share, above the R$ 15.74 close",
-   "fonte": "Brazil Journal",
-   "url": "https://braziljournal.com/breaking-cosan-vende-10-da-rumo-a-cofco-por-r-3-4-bilhoes",
-   "precoRef": 15.74
-  },
-  {
-   "tk": "CSAN3",
-   "data": "2026-12-09T07:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Cosan vende 10% da Rumo à COFCO por cerca de R$ 3,4 bilhões e diz que o dinheiro vai reduzir a dívida líquida para menos de R$ 9 bilhões; segue como controladora da Rumo",
-   "titulo_en": "Cosan sells 10% of Rumo to COFCO for about R$ 3.4 billion and says the proceeds will cut net debt to below R$ 9 billion; it remains Rumo's controlling shareholder",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/16991/cosan-csan3-vende-10-da-rumo-rail3-a-cofco-por-r-34-bi",
-   "precoRef": 3.65
-  },
-  {
-   "tk": "WEGE3",
-   "data": "2026-12-08T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "WEG compra 51% da V.J. Pamensky, sua distribuidora no Canadá, por cerca de R$ 481 milhões",
-   "titulo_en": "WEG buys 51% of V.J. Pamensky, its distributor in Canada, for about R$ 481 million",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/weg-wege3-compra-51-de-distribuidora-canadense-por-r-481-milhoes-bdap/",
-   "precoRef": 49.23
-  },
-  {
-   "tk": "AXIA3",
-   "data": "2026-12-08T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Axia vai pagar R$ 2,54 bilhões em 15 de dezembro pelo resgate de 55,1 milhões de ações preferenciais classe C",
-   "titulo_en": "Axia will pay R$ 2.54 billion on December 15 to redeem 55.1 million class C preferred shares",
-   "fonte": "Trade Map",
-   "url": "https://trademap.com.br/noticias/news-8691844",
-   "precoRef": 47.34
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-08T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Cade aprova sem restrições a venda da CSN Cimentos para a chinesa Huaxin",
-   "titulo_en": "Cade approves without restrictions the sale of CSN Cimentos to China's Huaxin",
-   "fonte": "Trade Map",
-   "url": "https://trademap.com.br/noticias/news-8691844",
-   "precoRef": 3.3
-  },
-  {
-   "tk": "BRAV3",
-   "data": "2026-12-08T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Brava convoca assembleia em 8 de janeiro para trocar todo o conselho; a chapa indicada pela controladora Ecopetrol tem 8 nomes, 3 independentes",
-   "titulo_en": "Brava calls a January 8 shareholder meeting to replace its entire board; the slate put forward by controlling shareholder Ecopetrol has 8 names, 3 of them independent",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/16985/brava-energia-brav3-convoca-age-para-trocar-todo-o-conselho-apos-ecopetrol",
-   "precoRef": 12.07
-  },
-  {
-   "tk": "PCAR3",
-   "data": "2026-12-08T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "GPA sobe 15,1% e fecha a R$ 4,05, em meio à recuperação extrajudicial de R$ 4,6 bilhões em dívidas e à vitória na Justiça contra o Casino",
-   "titulo_en": "GPA rises 15.1% to close at R$4.05, amid its out-of-court restructuring of R$4.6 billion in debt and its court win against Casino",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-hoje-terca-8",
-   "precoRef": 3.52
-  },
-  {
-   "tk": "ASAI3",
-   "data": "2026-12-08T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Assaí cai 4,9% e fecha a R$ 10,00, entre as maiores quedas do Ibovespa, com varejo pressionado por juros e dúvidas sobre o pacote fiscal",
-   "titulo_en": "Assaí falls 4.9% to close at R$10.00, among the Ibovespa's biggest losers, with retail weighed down by interest rates and doubts about the fiscal package",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-8-12-26-lils-davs/",
-   "precoRef": 10.51
-  },
-  {
-   "tk": "BBAS3",
-   "data": "2026-12-08T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Banco do Brasil sobe 7,4% e lidera as altas do Ibovespa, depois de notícia de que Lula escolheu Rossano Maranhão para a presidência do banco; a atual presidente fala em especulação",
-   "titulo_en": "Banco do Brasil rises 7.4% and leads Ibovespa gainers after a report that Lula picked Rossano Maranhão to run the bank; the current CEO calls it speculation",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-combo-que-fez-acao-virar-foguete-e-liderar-ganhos-do-ibovespa/",
-   "precoRef": 15.04
-  },
-  {
-   "tk": "MRVE3",
-   "data": "2026-12-08T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "MRV cai 5,4% e fecha a R$ 5,10, entre as maiores quedas do Ibovespa, com juros futuros em alta",
-   "titulo_en": "MRV falls 5.4% to R$ 5.10, among the Ibovespa's biggest losers, as interest-rate futures rise",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-hoje-terca-8",
-   "precoRef": 5.39
   }
  ]
 }
