@@ -1,6 +1,76 @@
 {
- "atualizadoEm": 1797509033099,
+ "atualizadoEm": 1797523381060,
  "itens": [
+  {
+   "tk": "PETR4",
+   "data": "2026-12-17T12:53:00-03:00",
+   "tom": "positiva",
+   "titulo": "Petrobras PN sobe 2,5% no começo da tarde, em dia de alta do petróleo com novos ataques no Oriente Médio",
+   "titulo_en": "Petrobras preferred shares rise 2.5% in the early afternoon, on a day of higher oil prices after new attacks in the Middle East",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
+   "precoRef": 38.91
+  },
+  {
+   "tk": "CSAN3",
+   "data": "2026-12-17T12:38:00-03:00",
+   "tom": "negativa",
+   "titulo": "Fitch diz que a venda de 10% da Rumo ajuda a reduzir a dívida da Cosan, mas não afasta as preocupações com o caixa; a nota segue com perspectiva negativa",
+   "titulo_en": "Fitch says the sale of 10% of Rumo helps cut Cosan's debt but does not remove concerns about its cash flow; the rating outlook remains negative",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/cosan-csan3-venda-de-fatia-da-rumo-por-r-34-bilhoes-nao-resolve-pressao-sobre-caixa-alerta-fitch/",
+   "precoRef": 3.23
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-17T12:34:00-03:00",
+   "tom": "positiva",
+   "titulo": "XP eleva em 21% a estimativa de lucro do Magazine Luiza para 2027, para R$ 561 milhões, com preço-alvo de R$ 10,50, e mantém a recomendação neutra",
+   "titulo_en": "XP raises its 2027 profit estimate for Magazine Luiza by 21% to R$ 561 million, with a R$ 10.50 target price, and keeps its neutral rating",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/",
+   "precoRef": 8.55
+  },
+  {
+   "tk": "MBRF3",
+   "data": "2026-12-17T12:22:00-03:00",
+   "tom": "positiva",
+   "titulo": "MBRF aumenta em 16% a produção de empanados no Oriente Médio entre janeiro e outubro, na comparação com o mesmo período de 2025",
+   "titulo_en": "MBRF increases breaded product output in the Middle East by 16% from January to October, compared with the same period of 2025",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/mbrf-mbrf3-eleva-producao-de-empanados-em-16-no-oriente-medio/",
+   "precoRef": 19.09
+  },
+  {
+   "tk": "ITSA4",
+   "data": "2026-12-17T11:57:00-03:00",
+   "tom": "neutra",
+   "titulo": "UBS BB reduz o preço-alvo da Itaúsa de R$ 16,30 para R$ 16,10, após cortar o do Itaú de R$ 54 para R$ 47, e mantém a recomendação de compra",
+   "titulo_en": "UBS BB lowers its target price for Itaúsa from R$ 16.30 to R$ 16.10, after cutting Itaú's from R$ 54 to R$ 47, and keeps its buy rating",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/",
+   "precoRef": 12.62
+  },
+  {
+   "tk": "KLBN11",
+   "data": "2026-12-17T10:49:00-03:00",
+   "tom": "positiva",
+   "titulo": "Itaú BBA eleva a recomendação da Klabin de neutra para compra, mas reduz o preço-alvo de R$ 21 para R$ 17 para o fim de 2027",
+   "titulo_en": "Itaú BBA upgrades Klabin from neutral to buy, but lowers its target price from R$ 21 to R$ 17 for the end of 2027",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/klabin-klbn11-itau-bba-ve-motivos-para-comprar-mesmo-sem-melhora-dos-resultados-no-curto-prazo-lmrs/",
+   "precoRef": 13.87
+  },
+  {
+   "tk": "DIRR3",
+   "data": "2026-12-17T10:43:00-03:00",
+   "tom": "positiva",
+   "titulo": "Direcional sobe 5,7% e lidera as altas do Ibovespa na primeira hora do pregão, a R$ 9,51",
+   "titulo_en": "Direcional rises 5.7% and leads Ibovespa gains in the first hour of trading, at R$ 9.51",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/",
+   "precoRef": 9.0
+  },
   {
    "tk": "DIRR3",
    "data": "2026-12-17T08:40:00-03:00",
