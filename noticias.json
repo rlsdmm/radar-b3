@@ -1,6 +1,106 @@
 {
- "atualizadoEm": 1797436981512,
+ "atualizadoEm": 1797509033099,
  "itens": [
+  {
+   "tk": "DIRR3",
+   "data": "2026-12-17T08:40:00-03:00",
+   "tom": "neutra",
+   "titulo": "SPX eleva sua participação na Direcional para 54,1 milhões de ações, cerca de 10,39% do capital",
+   "titulo_en": "SPX raises its stake in Direcional to 54.1 million shares, about 10.39% of the capital",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/raizen-porto-axia-irb-hapvida-irb-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 9.0
+  },
+  {
+   "tk": "MOTV3",
+   "data": "2026-12-16T20:23:00-03:00",
+   "tom": "positiva",
+   "titulo": "Motiva aprova R$ 279 milhões em JCP, cerca de R$ 0,139 por ação, para quem tiver a ação em 21 de dezembro; pagamento em 26 de janeiro de 2027",
+   "titulo_en": "Motiva approves R$ 279 million in interest on equity, about R$ 0.139 per share, for holders on December 21; payment on January 26, 2027",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/empresas/motiva-motv3-libera-r-279-milhoes-aos-acionistas-em-meio-a-crise-com-o-governo-de-sp/",
+   "precoRef": 15.3
+  },
+  {
+   "tk": "PSSA3",
+   "data": "2026-12-16T20:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Porto conclui a entrada do IFC, braço do Banco Mundial, na Porto Saúde, com investimento de US$ 80 milhões, cerca de R$ 462,9 milhões",
+   "titulo_en": "Porto completes the investment by the IFC, the World Bank arm, in Porto Saúde: US$ 80 million, about R$ 462.9 million",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/raizen-porto-axia-irb-hapvida-irb-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 40.74
+  },
+  {
+   "tk": "IRBR3",
+   "data": "2026-12-16T19:44:00-03:00",
+   "tom": "positiva",
+   "titulo": "IRB recebe licença de resseguro na Suíça para sua subsidiária, que vai renovar a carteira internacional e buscar negócios fora do Brasil",
+   "titulo_en": "IRB receives a reinsurance license in Switzerland for its subsidiary, which will renew the international portfolio and seek business outside Brazil",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/irb-irbr3-atravessa-o-atlantico-e-vai-parar-na-suica-qual-a-estrategia/",
+   "precoRef": 63.0
+  },
+  {
+   "tk": "BBDC4",
+   "data": "2026-12-16T18:57:00-03:00",
+   "tom": "positiva",
+   "titulo": "Bradesco aprova R$ 3,9 bilhões em JCP, cerca de R$ 0,366 por ação preferencial, para quem tiver a ação em 28 de dezembro; pagamento até 30 de julho de 2027",
+   "titulo_en": "Bradesco approves R$ 3.9 billion in interest on equity, about R$ 0.366 per preferred share, for holders on December 28; payment by July 30, 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/bradesco-bbdc4-aprova-pagamento-de-r-39-bi-em-jcp-a-acionistas-confira-condicoes/",
+   "precoRef": 13.81
+  },
+  {
+   "tk": "SMTO3",
+   "data": "2026-12-16T18:56:00-03:00",
+   "tom": "negativa",
+   "titulo": "São Martinho encerra a safra 2026/27 com 22,2 milhões de toneladas de cana processadas, 2,7% abaixo da projeção, por causa das chuvas",
+   "titulo_en": "São Martinho ends the 2026/27 harvest with 22.2 million tonnes of sugarcane crushed, 2.7% below its guidance, because of rain",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/sao-martinho-smto3-encerra-safra-2026-27-com-moagem-abaixo-do-esperado/",
+   "precoRef": 15.7
+  },
+  {
+   "tk": "B3SA3",
+   "data": "2026-12-16T17:13:00-03:00",
+   "tom": "positiva",
+   "titulo": "Cade aprova acordo que encerra, sem multa, a investigação sobre a B3 no registro de ativos; a empresa terá de adotar nova tabela de preços no balcão",
+   "titulo_en": "Antitrust agency Cade approves a settlement that ends, with no fine, the probe into B3 over asset registration; the company must adopt a new price list for the over-the-counter market",
+   "fonte": "Suno Notícias",
+   "url": "https://www.suno.com.br/noticias/b3sa3-cade-aprova-termo-compromisso-cessacao/",
+   "precoRef": 14.66
+  },
+  {
+   "tk": "USIM5",
+   "data": "2026-12-16T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Usiminas sobe 6,6% e fecha a R$ 4,69, entre as maiores altas do Ibovespa, no dia da abertura da investigação antidumping sobre o aço sul-coreano",
+   "titulo_en": "Usiminas rises 6.6% to close at R$ 4.69, among the biggest gains in the Ibovespa, on the day the anti-dumping probe into South Korean steel was opened",
+   "fonte": "Monitor do Mercado",
+   "url": "https://monitordomercado.com.br/noticias/441826-ibovespa-bolsa-volta-a-subir-e-encerra-sequencia-de-quedas",
+   "precoRef": 4.4
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-16T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Magazine Luiza cai 2,95% e lidera as quedas do Ibovespa, a R$ 8,55, depois da alta de 3,9% na véspera",
+   "titulo_en": "Magazine Luiza falls 2.95% and leads the Ibovespa losses, at R$ 8.55, after a 3.9% gain the day before",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
+   "precoRef": 8.81
+  },
+  {
+   "tk": "KLBN11",
+   "data": "2026-12-16T15:21:00-03:00",
+   "tom": "positiva",
+   "titulo": "Genial eleva a recomendação da Klabin de neutra para compra, mas reduz o preço-alvo de R$ 20 para R$ 18,75",
+   "titulo_en": "Genial upgrades Klabin from neutral to buy, but cuts its price target from R$ 20 to R$ 18.75",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/klabin-klbn11-apos-queda-de-24-no-ano-genial-eleva-recomendacao-mas-dolar-pode-mudar-tudo/",
+   "precoRef": 13.6
+  },
   {
    "tk": "RENT3",
    "data": "2026-12-16T12:00:00-03:00",
@@ -620,76 +720,6 @@
    "fonte": "ADVFN",
    "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-quinta-10-12-2026",
    "precoRef": 17.04
-  },
-  {
-   "tk": "MBRF3",
-   "data": "2026-12-10T08:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Departamento de Agricultura dos EUA abre investigação sobre a JBS e a National Beef, controlada pela MBRF, com base na lei de abatedouros e mercados de gado; a MBRF diz que cumpre as leis antitruste",
-   "titulo_en": "US Department of Agriculture opens an investigation into JBS and National Beef, controlled by MBRF, under the meatpacking and livestock markets law; MBRF says it complies with antitrust laws",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/usda-inicia-nova-investigacao-sobre-jbs-e-national-beef-da-mbrf-diz-wsj/",
-   "precoRef": 17.04
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-10T08:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "RBC eleva a recomendação da Vale para desempenho acima da média e reduz o preço-alvo do ADR de US$ 16 para US$ 13,50",
-   "titulo_en": "RBC upgrades Vale to outperform and cuts its ADR price target from US$16 to US$13.50",
-   "fonte": "Investing.com",
-   "url": "https://br.investing.com/news/analyst-ratings/rbc-capital-eleva-recomendacao-da-vale-com-base-no-real-e-no-minerio-de-ferro-93CH-2150414",
-   "precoRef": 58.23
-  },
-  {
-   "tk": "RECV3",
-   "data": "2026-12-09T20:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "PetroReconcavo produz em média 21,5 mil barris de óleo equivalente por dia em novembro, abaixo dos 22,5 mil de outubro",
-   "titulo_en": "PetroReconcavo produces an average of 21,500 barrels of oil equivalent per day in November, down from 22,500 in October",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/momento-b3-petroreconcavo-klabin-hypera-unipar-e-os-principais-destaques-desta-quinta-feira-10",
-   "precoRef": 9.94
-  },
-  {
-   "tk": "HYPE3",
-   "data": "2026-12-09T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Hypera aprova R$ 185,2 milhões em JCP, cerca de R$ 0,263 por ação, para quem tiver a ação em 28 de dezembro",
-   "titulo_en": "Hypera approves R$185.2 million in interest on equity, about R$0.263 per share, for holders on December 28",
-   "fonte": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/hypera-hype3-jcp-data-com-2026-12-28",
-   "precoRef": 23.4
-  },
-  {
-   "tk": "VBBR3",
-   "data": "2026-12-09T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Vibra sobe 6,2% e lidera as altas do Ibovespa, a R$ 33,63, depois do Investor Day em que mostrou margens maiores e R$ 3,1 bilhões em proventos para 2027",
-   "titulo_en": "Vibra rises 6.2% to R$33.63, leading Ibovespa gains, after an Investor Day showing higher margins and R$3.1 billion in shareholder payouts for 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/vibra-margens-maiores-dividendos-e-expansao-animam-apos-investor-day-vbbr3-sobe/",
-   "precoRef": 31.67
-  },
-  {
-   "tk": "CSAN3",
-   "data": "2026-12-09T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Cosan cai 6,0% e lidera as quedas do Ibovespa, a R$ 3,43, no dia em que anunciou a venda de 10% da Rumo à COFCO",
-   "titulo_en": "Cosan falls 6.0% to R$3.43, leading Ibovespa losses, on the day it announced the sale of 10% of Rumo to COFCO",
-   "fonte": "Gazeta Brasil",
-   "url": "https://gazetabrasil.com.br/economia/2026/12/09/dolar-cai-e-ibovespa-interrompe-sequencia-de-seis-quedas-veja-as-acoes-que-mais-subiram-e-cairam/",
-   "precoRef": 3.65
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-09T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "CSN cai 4,2% e fecha a R$ 3,16, com dúvidas sobre a venda de ativos de infraestrutura; a Reuters diz que a empresa revê a estratégia",
-   "titulo_en": "CSN falls 4.2% to R$3.16 amid doubts over the sale of infrastructure assets; Reuters says the company is reviewing its strategy",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/mercado-pressiona-csn-por-clareza-sobre-venda-de-ativos-de-infraestrutura/",
-   "precoRef": 3.3
   }
  ]
 }
