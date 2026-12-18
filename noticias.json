@@ -1,6 +1,106 @@
 {
- "atualizadoEm": 1797523381060,
+ "atualizadoEm": 1797595438384,
  "itens": [
+  {
+   "tk": "CPFE3",
+   "data": "2026-12-18T08:11:00-03:00",
+   "tom": "positiva",
+   "titulo": "CPFL aprova assinar termo com o governo para buscar compensação por cortes de geração de energia entre setembro de 2023 e novembro de 2025; o valor não foi informado",
+   "titulo_en": "CPFL approves signing an agreement with the government to seek compensation for power generation cuts between September 2023 and November 2025; the amount was not disclosed",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/cpfl-aprova-assinatura-de-termo-para-compensacao-por-cortes-de-geracao/",
+   "precoRef": 42.54
+  },
+  {
+   "tk": "ITUB4",
+   "data": "2026-12-18T07:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Diretor financeiro do Itaú diz que o banco deve manter a política de dividendos em 2027 e prevê nova distribuição em fevereiro ou março",
+   "titulo_en": "Itaú's CFO says the bank should keep its dividend policy in 2027 and expects a new payout in February or March",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/cfo-do-itau-itub4-diz-estar-pronto-para-matar-o-leao-de-2027-sem-mexer-no-dividendo-extra/",
+   "precoRef": 38.31
+  },
+  {
+   "tk": "LREN3",
+   "data": "2026-12-17T20:19:00-03:00",
+   "tom": "positiva",
+   "titulo": "Lojas Renner aprova R$ 233,9 milhões em JCP, cerca de R$ 0,249 por ação, para quem tiver a ação em 22 de dezembro; pagamento a partir de 12 de janeiro de 2027",
+   "titulo_en": "Lojas Renner approves R$ 233.9 million in interest on equity, about R$ 0.249 per share, for holders on December 22; payment from January 12, 2027",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/empresas/r-875-milhoes-na-mesa-sanepar-sapr11-e-mais-3-empresas-anunciam-proventos-veja-como-garantir-sua-fatia/",
+   "precoRef": 8.75
+  },
+  {
+   "tk": "DIRR3",
+   "data": "2026-12-17T20:06:00-03:00",
+   "tom": "positiva",
+   "titulo": "Direcional aprova R$ 259,4 milhões em dividendos, R$ 0,50 por ação, para quem tiver a ação em 28 de dezembro; pagamento em 12 de janeiro de 2027",
+   "titulo_en": "Direcional approves R$ 259.4 million in dividends, R$ 0.50 per share, for holders on December 28; payment on January 12, 2027",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/",
+   "precoRef": 9.58
+  },
+  {
+   "tk": "SUZB3",
+   "data": "2026-12-17T19:02:00-03:00",
+   "tom": "neutra",
+   "titulo": "Suzano prevê investir R$ 10 bilhões em 2027, 11,5% menos que os R$ 11,3 bilhões estimados para 2026",
+   "titulo_en": "Suzano plans to invest R$ 10 billion in 2027, 11.5% less than the R$ 11.3 billion estimated for 2026",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/suzano-suzb3-preve-investimentos-de-r-10-bilhoes-em-2027-queda-de-115-em-relacao-a-2026/",
+   "precoRef": 46.67
+  },
+  {
+   "tk": "POMO4",
+   "data": "2026-12-17T18:20:00-03:00",
+   "tom": "positiva",
+   "titulo": "Marcopolo aprova dividendos de R$ 0,08 por ação, para quem tiver a ação em 22 de dezembro; pagamento a partir de 6 de janeiro de 2027",
+   "titulo_en": "Marcopolo approves dividends of R$ 0.08 per share, for holders on December 22; payment from January 6, 2027",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/marcopolo-pomo4-aprova-dividendos-veja-quem-recebe/",
+   "precoRef": 3.04
+  },
+  {
+   "tk": "SUZB3",
+   "data": "2026-12-17T17:46:00-03:00",
+   "tom": "positiva",
+   "titulo": "Moody's eleva a nota de crédito da Suzano de Baa3 para Baa2, com perspectiva estável",
+   "titulo_en": "Moody's upgrades Suzano's credit rating from Baa3 to Baa2, with a stable outlook",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
+   "precoRef": 47.92
+  },
+  {
+   "tk": "DIRR3",
+   "data": "2026-12-17T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Direcional sobe 6,4% e lidera as altas do Ibovespa, a R$ 9,58, depois que o Conselho do FGTS elevou os limites de valor dos imóveis e cortou juros do Minha Casa, Minha Vida",
+   "titulo_en": "Direcional rises 6.4% and leads the Ibovespa gains, at R$ 9.58, after the FGTS council raised property value limits and cut interest rates in the Minha Casa, Minha Vida housing program",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/dirr3-tend3-e-mais-construtoras-saltam-com-decisoes-do-conselho-do-fgts-sobre-mcmv/",
+   "precoRef": 9.0
+  },
+  {
+   "tk": "PRIO3",
+   "data": "2026-12-17T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "PRIO sobe 3% e fecha a R$ 56,15, entre as maiores altas do Ibovespa, com o petróleo Brent em alta de 4%",
+   "titulo_en": "PRIO rises 3% and closes at R$ 56.15, among the Ibovespa's biggest gains, with Brent oil up 4%",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8726592",
+   "precoRef": 54.5
+  },
+  {
+   "tk": "VIVA3",
+   "data": "2026-12-17T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Vivara cai 3,6% e lidera as quedas do Ibovespa, a R$ 14,45, em dia de baixa de outras varejistas, como Azzas e Renner",
+   "titulo_en": "Vivara falls 3.6% and leads the Ibovespa losses, at R$ 14.45, on a down day for other retailers such as Azzas and Renner",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8726592",
+   "precoRef": 14.99
+  },
   {
    "tk": "PETR4",
    "data": "2026-12-17T12:53:00-03:00",
@@ -620,176 +720,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/minerva-beef3-obtem-habilitacao-de-unidade-em-mt-para-exportar-carne-a-china/",
    "precoRef": 3.73
-  },
-  {
-   "tk": "AXIA3",
-   "data": "2026-12-11T08:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Axia aprova o resgate de 86,1 milhões de ações preferenciais classe C, cerca de R$ 4 bilhões, a R$ 46,47 por ação, com pagamento em 4 de janeiro de 2027",
-   "titulo_en": "Axia approves the redemption of 86.1 million class C preferred shares, about R$ 4 billion, at R$ 46.47 per share, to be paid on January 4, 2027",
-   "fonte": "Finance News",
-   "url": "https://financenews.com.br/2026/12/mercados-nesta-sexta-minerio-petroleo-provento-da-cemig-embraer-comgas-ambev-e-outras-noticias/",
-   "precoRef": 46.47
-  },
-  {
-   "tk": "B3SA3",
-   "data": "2026-12-11T07:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "B3 negocia em média R$ 43,5 bilhões por dia em ações em novembro, alta de 48,5% sobre novembro de 2025 e queda de 28,8% sobre outubro",
-   "titulo_en": "B3 trades an average of R$ 43.5 billion a day in stocks in November, up 48.5% from November 2025 and down 28.8% from October",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 14.95
-  },
-  {
-   "tk": "CSAN3",
-   "data": "2026-12-11T07:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Raízen, que tem a Cosan como sócia, inicia a venda do negócio de distribuição de combustíveis, avaliado por fontes entre R$ 40 bilhões e R$ 51 bilhões, segundo a Reuters",
-   "titulo_en": "Raízen, partly owned by Cosan, starts selling its fuel distribution business, valued by sources at R$ 40 billion to R$ 51 billion, according to Reuters",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 3.15
-  },
-  {
-   "tk": "YDUQ3",
-   "data": "2026-12-10T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Yduqs aprova R$ 190 milhões em dividendos, cerca de R$ 0,75 por ação, para quem tiver a ação em 17 de dezembro; a ação sobe 5,6% no dia seguinte",
-   "titulo_en": "Yduqs approves R$ 190 million in dividends, about R$ 0.75 per share, for holders on December 17; the stock rises 5.6% the next day",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/yduqs-yduq3-anuncia-r-190-milhoes-em-dividendos-veja-quando-o-dinheiro-cai-na-conta-bdap/",
-   "precoRef": 9.9
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-10T20:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "CSN nega que negocie com credores a reestruturação de suas dívidas e diz que conta com a venda de ativos para reduzir o endividamento",
-   "titulo_en": "CSN denies negotiating a debt restructuring with creditors and says it relies on asset sales to cut its debt",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/17044/csn-csna3-nega-negociacao-com-credores-para-reestruturar-dividas",
-   "precoRef": 2.89
-  },
-  {
-   "tk": "ABEV3",
-   "data": "2026-12-10T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Ambev aprova R$ 6,4 bilhões em JCP e dividendos, cerca de R$ 0,41 por ação, para quem tiver a ação em 17 de dezembro, pagos em 30 de dezembro",
-   "titulo_en": "Ambev approves R$ 6.4 billion in interest on equity and dividends, about R$ 0.41 per share, for holders on December 17, paid on December 30",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/17046/ambev-abev3-aprova-r-02270-por-acao-em-jcp-e-r-01881-em-dividendos",
-   "precoRef": 15.59
-  },
-  {
-   "tk": "CMIG4",
-   "data": "2026-12-10T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Cemig aprova R$ 649,9 milhões em JCP, cerca de R$ 0,227 por ação, para quem tiver a ação em 22 de dezembro; pagamento em duas parcelas em 2027",
-   "titulo_en": "Cemig approves R$ 649.9 million in interest on equity, about R$ 0.227 per share, for holders on December 22; paid in two installments in 2027",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/17038/cemig-cmig3-cmig4-declara-jcp-de-r-02272-por-acao-data-com-em-22-12",
-   "precoRef": 10.89
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-10T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Petrobras detalha R$ 15,3 bilhões em JCP e dividendos, cerca de R$ 1,19 por ação, para quem tiver a ação em 21 de dezembro; pagamento em fevereiro e março de 2027",
-   "titulo_en": "Petrobras details R$ 15.3 billion in interest on equity and dividends, about R$ 1.19 per share, for holders on December 21; paid in February and March 2027",
-   "fonte": "TMC",
-   "url": "https://tmc.com.br/economia/petrobras-pagamento-15-bi-acionistas-dividendos-jcp/",
-   "precoRef": 41.42
-  },
-  {
-   "tk": "ENEV3",
-   "data": "2026-12-10T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Eneva vai resgatar antecipadamente toda a 13ª emissão de debêntures em 16 de dezembro, cerca de R$ 846 milhões com juros e prêmio",
-   "titulo_en": "Eneva will redeem its entire 13th debenture issue early on December 16, about R$ 846 million including interest and premium",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 27.4
-  },
-  {
-   "tk": "B3SA3",
-   "data": "2026-12-10T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "B3 aprova recompra de até 195 milhões de ações em 366 dias, a partir de 1º de março de 2027",
-   "titulo_en": "B3 approves buyback of up to 195 million shares over 366 days, starting March 1, 2027",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/b3-b3sa3-prepara-recompra-de-ate-195-milhoes-de-acoes-e-preve-distribuir-ate-110-do-lucro-em-2027-bdap/",
-   "precoRef": 14.95
-  },
-  {
-   "tk": "B3SA3",
-   "data": "2026-12-10T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "B3 projeta despesas ajustadas de R$ 2,55 bilhões a R$ 2,76 bilhões em 2027, acima da faixa de R$ 2,4 bilhões a R$ 2,6 bilhões prevista para 2026",
-   "titulo_en": "B3 projects adjusted expenses of R$ 2.55 billion to R$ 2.76 billion in 2027, above the R$ 2.4 billion to R$ 2.6 billion range forecast for 2026",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/17051/b3-b3sa3-projeta-desembolsos-de-r-35-bi-a-r-4-bi-em-2027",
-   "precoRef": 14.95
-  },
-  {
-   "tk": "EMBJ3",
-   "data": "2026-12-10T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Embraer aprova R$ 106 milhões em JCP, cerca de R$ 0,149 por ação, para quem tiver a ação em 21 de dezembro, pagos em 24 de maio de 2027",
-   "titulo_en": "Embraer approves R$ 106 million in interest on equity, about R$ 0.149 per share, for holders on December 21, paid on May 24, 2027",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/17029/embraer-embj3-aprova-jcp-de-r-01489-por-acao-data-com-em-21-12",
-   "precoRef": 111.2
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-10T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "CSN cai 8,5% e lidera as quedas do Ibovespa, a R$ 2,89, sem fato novo da empresa; no dia anterior o mercado já cobrava clareza sobre a venda de ativos",
-   "titulo_en": "CSN falls 8.5% and leads Ibovespa losses at R$ 2.89, with no new company news; the day before, the market was already asking for clarity on asset sales",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-quinta-10-12-2026",
-   "precoRef": 3.16
-  },
-  {
-   "tk": "CSAN3",
-   "data": "2026-12-10T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Cosan cai mais 8,2% e fecha a R$ 3,15, com receio de aumento de impostos e repercussão da venda de parte da Rumo",
-   "titulo_en": "Cosan falls another 8.2% and closes at R$ 3.15, amid fears of higher taxes and reaction to the sale of part of its Rumo stake",
-   "fonte": "Gazeta Brasil",
-   "url": "https://gazetabrasil.com.br/economia/2026/12/10/dolar-sobe-ibovespa-cai-e-cosan-lidera-perdas-confira-as-acoes-que-mais-subiram-e-cairam/",
-   "precoRef": 3.43
-  },
-  {
-   "tk": "BRAV3",
-   "data": "2026-12-10T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Brava Energia cai 7,4% e fecha a R$ 11,18, entre as maiores quedas do Ibovespa, sem fato novo da empresa",
-   "titulo_en": "Brava Energia falls 7.4% and closes at R$ 11.18, among the biggest Ibovespa losers, with no new company news",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-quinta-10-12-2026",
-   "precoRef": 12.07
-  },
-  {
-   "tk": "HAPV3",
-   "data": "2026-12-10T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Hapvida cai cerca de 7% e fecha a R$ 6,64, entre as maiores quedas do Ibovespa, sem fato novo da empresa",
-   "titulo_en": "Hapvida falls about 7% and closes at R$ 6.64, among the biggest Ibovespa losers, with no new company news",
-   "fonte": "SpaceMoney",
-   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-10-12-2026",
-   "precoRef": 7.16
-  },
-  {
-   "tk": "MBRF3",
-   "data": "2026-12-10T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "MBRF sobe mais de 4% e lidera as altas do Ibovespa, num dia em que 69 das 76 ações do índice caíram",
-   "titulo_en": "MBRF rises more than 4% and leads Ibovespa gains, on a day when 69 of the index's 76 stocks fell",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/ibovespa-hoje-fechamento-mercados-brasil-quinta-10-12-2026",
-   "precoRef": 17.04
   }
  ]
 }
