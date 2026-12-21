@@ -1,6 +1,96 @@
 {
- "atualizadoEm": 1797609859961,
+ "atualizadoEm": 1797895163319,
  "itens": [
+  {
+   "tk": "VAMO3",
+   "data": "2026-12-21T19:55:00-03:00",
+   "tom": "positiva",
+   "titulo": "Vamos aprova R$ 240 milhões em JCP, cerca de R$ 0,196 por ação, para quem tiver a ação em 28 de dezembro; pagamento em 1º de abril de 2027",
+   "titulo_en": "Vamos approves R$ 240 million in interest on equity, about R$ 0.196 per share, for holders on December 28; payment on April 1, 2027",
+   "fonte": "Agora São Paulo",
+   "url": "https://agorasp.com/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito",
+   "precoRef": 2.74
+  },
+  {
+   "tk": "MULT3",
+   "data": "2026-12-21T18:39:00-03:00",
+   "tom": "positiva",
+   "titulo": "Multiplan aprova R$ 261 milhões em JCP, cerca de R$ 0,533 por ação, para quem tiver a ação em 28 de dezembro; total de R$ 680 milhões em JCP no ano",
+   "titulo_en": "Multiplan approves R$ 261 million in interest on equity, about R$ 0.533 per share, for holders on December 28; R$ 680 million in total for the year",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/multiplan-mult3-anuncia-r-261-milhoes-em-jcp-veja-quem-tem-direito/",
+   "precoRef": 27.97
+  },
+  {
+   "tk": "RENT3",
+   "data": "2026-12-21T18:12:00-03:00",
+   "tom": "positiva",
+   "titulo": "Localiza aprova R$ 632,7 milhões em JCP, cerca de R$ 0,581 por ação, para quem tiver a ação em 28 de dezembro; pagamento em 17 de fevereiro de 2027",
+   "titulo_en": "Localiza approves R$ 632.7 million in interest on equity, about R$ 0.581 per share, for holders on December 28; payment on February 17, 2027",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/localiza-rent3-aprova-pagamento-de-r-6327-milhoes-em-jcp-veja-quem-tem-direito/",
+   "precoRef": 29.07
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-21T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "CSN sobe 10,5% e lidera as altas do Ibovespa, a R$ 3,06, com o mercado atento às negociações sobre a dívida da empresa",
+   "titulo_en": "CSN rises 10.5% and leads Ibovespa gains at R$ 3.06, with the market watching talks over the company's debt",
+   "fonte": "Jovem Pan",
+   "url": "https://jovempan.com.br/economia/ibovespa-fecha-21-12-2026/",
+   "precoRef": 2.77
+  },
+  {
+   "tk": "BRAV3",
+   "data": "2026-12-21T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Brava Energia sobe 4,6% e fecha a R$ 10,98, entre as maiores altas do Ibovespa, em dia de alta do petróleo",
+   "titulo_en": "Brava Energia rises 4.6% to close at R$ 10.98, among the top Ibovespa gainers, on a day of higher oil prices",
+   "fonte": "Jovem Pan",
+   "url": "https://jovempan.com.br/economia/ibovespa-fecha-21-12-2026/",
+   "precoRef": 10.5
+  },
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-21T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Hapvida sobe 4,4% e fecha a R$ 5,88, entre as maiores altas do Ibovespa",
+   "titulo_en": "Hapvida rises 4.4% to close at R$ 5.88, among the top Ibovespa gainers",
+   "fonte": "Jovem Pan",
+   "url": "https://jovempan.com.br/economia/ibovespa-fecha-21-12-2026/",
+   "precoRef": 5.63
+  },
+  {
+   "tk": "ASAI3",
+   "data": "2026-12-21T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Assaí cai 5,7% e lidera as quedas do Ibovespa, a R$ 10,36, devolvendo parte da alta de mais de 15% da semana passada",
+   "titulo_en": "Assaí falls 5.7% and leads Ibovespa losses at R$ 10.36, giving back part of last week's gain of more than 15%",
+   "fonte": "AVNews",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/ibovespa-sobe-141-e-dolar-cai-a-r-56565",
+   "precoRef": 10.99
+  },
+  {
+   "tk": "MRVE3",
+   "data": "2026-12-18T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "MRV fecha em queda de 6,8%, a R$ 4,77, depois de vender terreno e equipamentos da Resia nos EUA por US$ 16,3 milhões; JPMorgan diz que os equipamentos saíram 60% abaixo do valor contábil",
+   "titulo_en": "MRV closes down 6.8% at R$ 4.77 after selling land and equipment of Resia in the US for US$ 16.3 million; JPMorgan says the equipment went for 60% below book value",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/mrv-vende-terreno-e-equipamentos-da-resia-nos-eua-por-us-16-3-milhoes",
+   "precoRef": 5.12
+  },
+  {
+   "tk": "ASAI3",
+   "data": "2026-12-18T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Assaí sobe 6,1% e lidera as altas do Ibovespa, a R$ 10,99, no primeiro pregão sem direito ao JCP de R$ 470 milhões; na semana, a alta foi de 15,6%",
+   "titulo_en": "Assaí rises 6.1% and leads Ibovespa gains at R$ 10.99, on its first session without the right to the R$ 470 million interest on equity; it gained 15.6% on the week",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-destaque-da-semana-51-lils/",
+   "precoRef": 10.79
+  },
   {
    "tk": "PETR4",
    "data": "2026-12-18T12:42:00-03:00",
@@ -570,196 +660,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/",
    "precoRef": 39.55
-  },
-  {
-   "tk": "VIVT3",
-   "data": "2026-12-14T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Vivo aprova R$ 700 milhões em JCP, cerca de R$ 0,219 por ação, para quem tiver a ação em 28 de dezembro; pagamento até 30 de abril de 2027",
-   "titulo_en": "Vivo approves R$ 700 million in interest on equity, about R$ 0.219 per share, for holders on December 28; payment by April 30, 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/tim-vivo-cemig-bradsaude-rede-dor-e-mais-empresas-anunciam-proventos/",
-   "precoRef": 35.12
-  },
-  {
-   "tk": "TIMS3",
-   "data": "2026-12-14T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "TIM aprova R$ 435 milhões em JCP, cerca de R$ 0,183 por ação, para quem tiver a ação em 21 de dezembro; pagamento até 22 de janeiro de 2027",
-   "titulo_en": "TIM approves R$ 435 million in interest on equity, about R$ 0.183 per share, for holders on December 21; payment by January 22, 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/tim-vivo-cemig-bradsaude-rede-dor-e-mais-empresas-anunciam-proventos/",
-   "precoRef": 21.72
-  },
-  {
-   "tk": "RDOR3",
-   "data": "2026-12-14T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Rede D'Or aprova R$ 400 milhões em JCP, cerca de R$ 0,185 por ação, para quem tiver a ação em 17 de dezembro, com pagamento previsto para 30 de dezembro",
-   "titulo_en": "Rede D'Or approves R$ 400 million in interest on equity, about R$ 0.185 per share, for holders on December 17, with payment expected on December 30",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/tim-vivo-cemig-bradsaude-rede-dor-e-mais-empresas-anunciam-proventos/",
-   "precoRef": 35.67
-  },
-  {
-   "tk": "ASAI3",
-   "data": "2026-12-14T20:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Assaí aprova R$ 470 milhões em JCP, cerca de R$ 0,353 por ação, para quem tiver a ação em 17 de dezembro, e um aumento de capital de até R$ 470 milhões",
-   "titulo_en": "Assaí approves R$ 470 million in interest on equity, about R$ 0.353 per share, for holders on December 17, and a capital increase of up to R$ 470 million",
-   "fonte": "Seu Dinheiro",
-   "url": "https://www.seudinheiro.com/2026/empresas/chuva-de-proventos-vivo-vivt3-tim-tims3-e-mais-tres-empresas-pagam-r-22-bilhoes-em-jcp-veja-detalhes/",
-   "precoRef": 9.92
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-14T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Vale cai 4,3% e fecha a R$ 55,48, com o minério de ferro na terceira queda seguida",
-   "titulo_en": "Vale falls 4.3% to close at R$ 55.48 as iron ore drops for a third straight session",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/",
-   "precoRef": 57.99
-  },
-  {
-   "tk": "HAPV3",
-   "data": "2026-12-14T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Hapvida cai 8,9% e lidera as quedas do Ibovespa, a R$ 5,42, na terceira baixa seguida",
-   "titulo_en": "Hapvida falls 8.9% to R$ 5.42, the biggest drop on the Ibovespa, in its third straight decline",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
-   "precoRef": 5.95
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-14T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "CSN cai 4,6% e fecha a R$ 2,70, entre as maiores quedas do Ibovespa, em dia de baixa do minério de ferro",
-   "titulo_en": "CSN falls 4.6% to close at R$ 2.70, among the biggest drops on the Ibovespa, on a day of lower iron ore prices",
-   "fonte": "Jovem Pan",
-   "url": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/",
-   "precoRef": 2.83
-  },
-  {
-   "tk": "MBRF3",
-   "data": "2026-12-14T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "MBRF sobe 3,6% e fecha a R$ 18,53; o Santander elevou o preço-alvo da ação de R$ 25 para R$ 26",
-   "titulo_en": "MBRF rises 3.6% to close at R$ 18.53; Santander raised its price target for the stock from R$ 25 to R$ 26",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
-   "precoRef": 17.88
-  },
-  {
-   "tk": "COGN3",
-   "data": "2026-12-14T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Cogna sobe 4,7% e lidera as altas do Ibovespa, a R$ 1,78",
-   "titulo_en": "Cogna rises 4.7% to R$ 1.78, the biggest gain on the Ibovespa",
-   "fonte": "Jovem Pan",
-   "url": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/",
-   "precoRef": 1.7
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-14T10:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Petrobras retoma a produção no campo de Albacora, na Bacia de Campos, e prevê somar ao menos 30 mil barris por dia",
-   "titulo_en": "Petrobras resumes production at the Albacora field in the Campos Basin and expects to add at least 30,000 barrels per day",
-   "fonte": "Reuters",
-   "url": "https://br.investing.com/news/commodities-news/petrobras-retoma-producao-no-campo-de-albacora-e-preve-adicionar-ao-menos-30-mil-bpd-2153360",
-   "precoRef": 39.79
-  },
-  {
-   "tk": "IGTI11",
-   "data": "2026-12-14T08:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Radar Gestora passa a deter 15,01% das ações preferenciais da Iguatemi, informa a empresa em fato relevante",
-   "titulo_en": "Radar Gestora now holds 15.01% of Iguatemi's preferred shares, the company says in a material fact",
-   "fonte": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/acoes/radar-iguatemi-15-01-preferenciais",
-   "precoRef": 22.8
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-14T08:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Vale revisa mais de 5 mil fornecedores em busca de ligação com facções criminosas, depois que os EUA classificaram PCC e CV como terroristas, segundo fontes",
-   "titulo_en": "Vale reviews more than 5,000 suppliers for links to criminal gangs after the US designated PCC and CV as terrorist groups, sources say",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/negocios/vale-aperta-controle-a-fornecedores-apos-cerco-dos-eua-a-faccoes-segundo-fontes/",
-   "precoRef": 57.99
-  },
-  {
-   "tk": "PSSA3",
-   "data": "2026-12-11T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Porto aprova R$ 339,9 milhões em JCP, cerca de R$ 0,53 por ação, para quem tiver a ação em 16 de dezembro",
-   "titulo_en": "Porto approves R$ 339.9 million in interest on equity, about R$ 0.53 per share, for holders on December 16",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
-   "precoRef": 41.15
-  },
-  {
-   "tk": "TOTS3",
-   "data": "2026-12-11T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "TOTVS aprova R$ 89,6 milhões em JCP, cerca de R$ 0,16 por ação, para quem tiver a ação em 16 de dezembro, com pagamento em 30 de dezembro",
-   "titulo_en": "TOTVS approves R$ 89.6 million in interest on equity, about R$ 0.16 per share, for holders on December 16, payable on December 30",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
-   "precoRef": 31.03
-  },
-  {
-   "tk": "EGIE3",
-   "data": "2026-12-11T19:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Engie Brasil aprova R$ 102,5 milhões em JCP e marca para 5 de fevereiro de 2027 o pagamento de R$ 770,8 milhões em dividendos intercalares",
-   "titulo_en": "Engie Brasil approves R$ 102.5 million in interest on equity and sets February 5, 2027 to pay R$ 770.8 million in interim dividends",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
-   "precoRef": 25.25
-  },
-  {
-   "tk": "SBSP3",
-   "data": "2026-12-11T18:01:00-03:00",
-   "tom": "positiva",
-   "titulo": "Sabesp aprova recompra de até 17,8 milhões de ações em 18 meses, para atender aos planos de remuneração em ações",
-   "titulo_en": "Sabesp approves a buyback of up to 17.8 million shares over 18 months to supply its stock compensation plans",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-aprova-programa-de-recompra-de-ate-178-milhoes-de-acoes/",
-   "precoRef": 27.74
-  },
-  {
-   "tk": "HAPV3",
-   "data": "2026-12-11T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Hapvida cai 10,4% e lidera as quedas do Ibovespa, a R$ 5,95, depois que o Bradesco BBI apontou alta das despesas com processos judiciais",
-   "titulo_en": "Hapvida falls 10.4% and leads Ibovespa losers at R$ 5.95 after Bradesco BBI pointed to higher legal expenses",
-   "fonte": "Mixvale",
-   "url": "https://www.mixvale.com.br/2026/12/11/acoes-da-hapvida-caem-apos-bbi-apontar-alta-das-despesas-judiciais/",
-   "precoRef": 6.64
-  },
-  {
-   "tk": "PRIO3",
-   "data": "2026-12-11T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "PRIO cai 6,5% e fecha a R$ 55,07, com o petróleo Brent recuando mais de 6% e ficando abaixo de US$ 85",
-   "titulo_en": "PRIO falls 6.5% to close at R$ 55.07 as Brent crude drops more than 6% to below US$ 85",
-   "fonte": "BPMoney",
-   "url": "https://bpmoney.com.br/mercado/petrobras-prio-caem-bolsa-queda-petroleo/",
-   "precoRef": 58.9
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-11T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Petrobras PN cai 3,9% e fecha a R$ 39,79, acompanhando a queda de mais de 6% do petróleo",
-   "titulo_en": "Petrobras preferred shares fall 3.9% to close at R$ 39.79, tracking an oil price drop of more than 6%",
-   "fonte": "Suno",
-   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras/",
-   "precoRef": 41.42
   }
  ]
 }
