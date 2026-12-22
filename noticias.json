@@ -1,6 +1,56 @@
 {
- "atualizadoEm": 1797941025836,
+ "atualizadoEm": 1797955448829,
  "itens": [
+  {
+   "tk": "CMIN3",
+   "data": "2026-12-22T12:53:00-03:00",
+   "tom": "negativa",
+   "titulo": "BTG diz que a CSN Mineração opera com rentabilidade muito baixa com o minério de ferro perto de US$ 85 por tonelada, menor nível desde 2022",
+   "titulo_en": "BTG says CSN Mineração is operating at very low profitability with iron ore near US$ 85 a tonne, the lowest level since 2022",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/",
+   "precoRef": 4.99
+  },
+  {
+   "tk": "EMBJ3",
+   "data": "2026-12-22T11:40:00-03:00",
+   "tom": "positiva",
+   "titulo": "Eve, subsidiária da Embraer, conclui o primeiro voo de transição completa do protótipo de seu veículo elétrico de decolagem vertical",
+   "titulo_en": "Eve, an Embraer subsidiary, completes the first full transition flight of its electric vertical takeoff aircraft prototype",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
+   "precoRef": 111.65
+  },
+  {
+   "tk": "IRBR3",
+   "data": "2026-12-22T11:38:00-03:00",
+   "tom": "negativa",
+   "titulo": "IRB tem lucro de R$ 12,4 milhões em outubro, queda de 81,5% em um ano, com menos prêmios emitidos e mais sinistros",
+   "titulo_en": "IRB posts October profit of R$ 12.4 million, down 81.5% in a year, with lower written premiums and higher claims",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
+   "precoRef": 60.74
+  },
+  {
+   "tk": "VALE3",
+   "data": "2026-12-22T11:02:00-03:00",
+   "tom": "negativa",
+   "titulo": "Vale cai 2,65% durante o pregão, a R$ 54,27, com a baixa do minério de ferro na China e de mineradoras no exterior",
+   "titulo_en": "Vale falls 2.65% during the session, to R$ 54.27, as iron ore in China and mining stocks abroad decline",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
+   "precoRef": 55.75
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-22T09:52:00-03:00",
+   "tom": "neutra",
+   "titulo": "Itaú BBA reduz o preço-alvo da Petrobras de R$ 64 para R$ 60 para o fim de 2027 e mantém a recomendação de compra",
+   "titulo_en": "Itaú BBA cuts its Petrobras target price from R$ 64 to R$ 60 for the end of 2027 and keeps its buy rating",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-bba-corta-preco-alvo-mas-ve-potencial-de-alta-e-mantem-compra-para-petr4/",
+   "precoRef": 41.57
+  },
   {
    "tk": "ALOS3",
    "data": "2026-12-22T08:23:00-03:00",
@@ -120,6 +170,16 @@
    "fonte": "AVNews",
    "url": "https://www.ativovirtual.com.br/avnews/artigos/ibovespa-sobe-141-e-dolar-cai-a-r-56565",
    "precoRef": 10.99
+  },
+  {
+   "tk": "ENEV3",
+   "data": "2026-12-21T11:32:00-03:00",
+   "tom": "neutra",
+   "titulo": "Eneva vende a fundos parte da receita futura da térmica Maranhão III, entre 2029 e 2036, por até R$ 1,285 bilhão, para investir em novos projetos",
+   "titulo_en": "Eneva sells to funds part of the future revenue of its Maranhão III thermal plant, from 2029 to 2036, for up to R$ 1.285 billion, to invest in new projects",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/fundos-de-investimentos/eneva-fidcs-recebiveis-maranhao-iii",
+   "precoRef": 26.86
   },
   {
    "tk": "MRVE3",
@@ -650,56 +710,6 @@
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/motiva-motv3-governo-de-sp-intervem-na-concessao-das-linhas-8-e-9-da-viamobilidade-acoes-entram-em-leilao-lmrs/",
    "precoRef": 15.9
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-15T12:34:00-03:00",
-   "tom": "positiva",
-   "titulo": "Magazine Luiza sobe 5,7%, a R$ 8,96, e lidera as altas do Ibovespa no começo da tarde, com a queda dos juros futuros de prazo longo",
-   "titulo_en": "Magazine Luiza rises 5.7% to R$ 8.96 and leads Ibovespa gains in the early afternoon, as long-term interest rate futures fall",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/tempo-real-15-12-26-lils-davs/",
-   "precoRef": 8.48
-  },
-  {
-   "tk": "POMO4",
-   "data": "2026-12-15T12:06:00-03:00",
-   "tom": "negativa",
-   "titulo": "Bradesco BBI rebaixa a Marcopolo de compra para neutra e corta o preço-alvo de R$ 7 para R$ 4, com previsão de receita estável em 2027",
-   "titulo_en": "Bradesco BBI downgrades Marcopolo from buy to neutral and cuts its price target from R$ 7 to R$ 4, forecasting flat revenue in 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/bbi-rebaixa-marcopolo-e-intelbras-para-neutra-e-eleva-tupy-e-iochpe-maxion-a-compra/",
-   "precoRef": 3.06
-  },
-  {
-   "tk": "BBAS3",
-   "data": "2026-12-15T11:34:00-03:00",
-   "tom": "neutra",
-   "titulo": "Projeto aprovado na Câmara pode reforçar o capital do Banco do Brasil, o mais beneficiado segundo a XP, mas eleva a CSLL dos bancos de 20% para 25%; falta a sanção",
-   "titulo_en": "Bill passed by the Lower House could boost the capital of Banco do Brasil, the biggest beneficiary according to XP, but raises the CSLL tax on banks from 20% to 25%; it still needs to be signed into law",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/projeto-de-lei-pode-dar-novo-folego-ao-capital-do-banco-do-brasil-e-do-bradesco-veja-quem-mais-pode-ganhar-miql/",
-   "precoRef": 15.07
-  },
-  {
-   "tk": "BBDC4",
-   "data": "2026-12-15T11:34:00-03:00",
-   "tom": "neutra",
-   "titulo": "Projeto aprovado na Câmara pode reforçar o capital do Bradesco, um dos mais beneficiados segundo a XP, mas eleva a CSLL dos bancos de 20% para 25%; falta a sanção",
-   "titulo_en": "Bill passed by the Lower House could boost the capital of Bradesco, one of the biggest beneficiaries according to XP, but raises the CSLL tax on banks from 20% to 25%; it still needs to be signed into law",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/projeto-de-lei-pode-dar-novo-folego-ao-capital-do-banco-do-brasil-e-do-bradesco-veja-quem-mais-pode-ganhar-miql/",
-   "precoRef": 13.61
-  },
-  {
-   "tk": "FLRY3",
-   "data": "2026-12-15T10:56:00-03:00",
-   "tom": "negativa",
-   "titulo": "Itaú BBA rebaixa o Fleury de compra para neutra, com preço-alvo de R$ 24 para o fim de 2027, e prevê margens menores com custos maiores de pessoal",
-   "titulo_en": "Itaú BBA downgrades Fleury from buy to neutral, with a price target of R$ 24 for the end of 2027, and forecasts lower margins due to higher staff costs",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/fleury-itau-bba-ve-pouco-espaco-para-alta-e-corta-flry3-para-neutra-acao-cai/",
-   "precoRef": 21.63
   }
  ]
 }
