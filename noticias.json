@@ -1,6 +1,46 @@
 {
- "atualizadoEm": 1797895163319,
+ "atualizadoEm": 1797941025836,
  "itens": [
+  {
+   "tk": "ALOS3",
+   "data": "2026-12-22T08:23:00-03:00",
+   "tom": "neutra",
+   "titulo": "BlackRock volta a ter mais de 5% da Allos, com 25,27 milhões de ações, 5,014% do capital",
+   "titulo_en": "BlackRock again holds more than 5% of Allos, with 25.27 million shares, 5.014% of the capital",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 27.21
+  },
+  {
+   "tk": "AXIA3",
+   "data": "2026-12-22T08:23:00-03:00",
+   "tom": "neutra",
+   "titulo": "Axia Energia conclui a emissão de R$ 1,1 bilhão em debêntures, com juros de 14,2462% ao ano e vencimento em junho de 2032",
+   "titulo_en": "Axia Energia completes a R$ 1.1 billion debenture issue, paying 14.2462% a year and maturing in June 2032",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 49.97
+  },
+  {
+   "tk": "CMIG4",
+   "data": "2026-12-22T06:53:00-03:00",
+   "tom": "positiva",
+   "titulo": "Governo prorroga por 30 anos as concessões das hidrelétricas Emborcação e Nova Ponte, da Cemig, que somam 1.702 MW de potência",
+   "titulo_en": "Government extends for 30 years the concessions of Cemig's Emborcação and Nova Ponte hydro plants, with 1,702 MW of combined capacity",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/cemig-tem-concessoes-de-duas-usinas-prorrogadas-por-30-anos/",
+   "precoRef": 11.32
+  },
+  {
+   "tk": "ISAE4",
+   "data": "2026-12-22T06:49:00-03:00",
+   "tom": "positiva",
+   "titulo": "ISA Energia recebe licença do Ibama para iniciar as obras do projeto Itatiaia, de 522 km de linhas de transmissão e investimento estimado em R$ 2,7 bilhões",
+   "titulo_en": "ISA Energia gets environmental license to start building the Itatiaia project, with 522 km of transmission lines and estimated investment of R$ 2.7 billion",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/isa-energia-obtem-licenca-do-ibama-para-iniciar-projeto-de-transmissao-de-r-2-7-bilhoes",
+   "precoRef": 26.27
+  },
   {
    "tk": "VAMO3",
    "data": "2026-12-21T19:55:00-03:00",
@@ -10,6 +50,16 @@
    "fonte": "Agora São Paulo",
    "url": "https://agorasp.com/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito",
    "precoRef": 2.74
+  },
+  {
+   "tk": "RECV3",
+   "data": "2026-12-21T18:57:00-03:00",
+   "tom": "neutra",
+   "titulo": "PetroReconcavo assina contrato de cinco anos para vender gás à Bahiagás a partir de 2027; o volume começa em 300 mil m³ por dia e chega a 600 mil em 2029",
+   "titulo_en": "PetroReconcavo signs a five-year contract to sell gas to Bahiagás from 2027; volume starts at 300,000 m³ a day and reaches 600,000 in 2029",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/petroreconcavo-recv3-fecha-contrato-de-cinco-anos-com-bahiagas-veja-os-detalhes/",
+   "precoRef": 10.1
   },
   {
    "tk": "MULT3",
@@ -650,16 +700,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/fleury-itau-bba-ve-pouco-espaco-para-alta-e-corta-flry3-para-neutra-acao-cai/",
    "precoRef": 21.63
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-15T08:40:00-03:00",
-   "tom": "positiva",
-   "titulo": "Petrobras recebe R$ 9,7 bilhões do governo pelos programas de subvenção ao diesel e à gasolina",
-   "titulo_en": "Petrobras receives R$ 9.7 billion from the government under the diesel and gasoline subsidy programs",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/",
-   "precoRef": 39.55
   }
  ]
 }
