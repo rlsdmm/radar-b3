@@ -1,6 +1,106 @@
 {
- "atualizadoEm": 1797955448829,
+ "atualizadoEm": 1798027414009,
  "itens": [
+  {
+   "tk": "AXIA3",
+   "data": "2026-12-22T19:33:00-03:00",
+   "tom": "neutra",
+   "titulo": "Axia Energia aprova o resgate de todas as ações preferenciais classe C restantes, por R$ 2,2 bilhões, a R$ 49,97 cada; o dono pode trocá-las por ações ordinárias entre 4 e 6 de janeiro",
+   "titulo_en": "Axia Energia approves the redemption of all remaining class C preferred shares for R$ 2.2 billion, at R$ 49.97 each; holders may convert them into common shares from January 4 to 6",
+   "fonte": "Ativo Virtual",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-axia-energia-axia3-o-resgate-que-encerra-as-acoes-pnc",
+   "precoRef": 49.1
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-22T19:16:00-03:00",
+   "tom": "neutra",
+   "titulo": "Petrobras prorroga por até seis meses, até 30 de junho de 2027, o prazo para avaliar sua política de preços de diesel e gasolina de 2026; a medida não é um reajuste",
+   "titulo_en": "Petrobras extends by up to six months, to June 30, 2027, the period for assessing its 2026 diesel and gasoline pricing policy; the measure is not a price adjustment",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/petrobras-petr4-estrategia-precos-combustiveis-novo-diretor/",
+   "precoRef": 40.8
+  },
+  {
+   "tk": "SBSP3",
+   "data": "2026-12-22T18:24:00-03:00",
+   "tom": "positiva",
+   "titulo": "Sabesp diz que cumpriu todas as metas de expansão de água e esgoto do contrato de concessão para 2024 a 2026; os dados ainda passam por auditoria da agência reguladora",
+   "titulo_en": "Sabesp says it met all water and sewage expansion targets in its concession contract for 2024 to 2026; the data are still subject to audit by the regulator",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-supera-metas-de-expansao-de-agua-e-esgoto-previstas-para-2026/",
+   "precoRef": 27.4
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-22T17:52:00-03:00",
+   "tom": "negativa",
+   "titulo": "Fitch corta a nota de crédito da CSN de CCC+ para CCC, e a S&P, de B- para CCC+, citando dívida alta e consumo de caixa",
+   "titulo_en": "Fitch cuts CSN's credit rating from CCC+ to CCC, and S&P from B- to CCC+, citing high debt and cash burn",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/csn-csna3-tem-notas-credito-rebaixadas-por-sp-e-fitch/",
+   "precoRef": 3.06
+  },
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-22T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Hapvida cai 8,8% e lidera as quedas do Ibovespa, a R$ 5,36, depois da alta de 4,4% na véspera",
+   "titulo_en": "Hapvida falls 8.8% and leads the Ibovespa losers, at R$ 5.36, after rising 4.4% the day before",
+   "fonte": "SpaceMoney",
+   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026",
+   "precoRef": 5.88
+  },
+  {
+   "tk": "MRVE3",
+   "data": "2026-12-22T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "MRV cai 5,1% e fecha a R$ 4,66, a segunda maior queda do Ibovespa",
+   "titulo_en": "MRV falls 5.1% to close at R$ 4.66, the second-largest drop in the Ibovespa",
+   "fonte": "SpaceMoney",
+   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026",
+   "precoRef": 4.91
+  },
+  {
+   "tk": "VAMO3",
+   "data": "2026-12-22T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Vamos sobe 4,7% e lidera as altas do Ibovespa, a R$ 2,87, no pregão seguinte ao anúncio de R$ 240 milhões em JCP",
+   "titulo_en": "Vamos rises 4.7% and leads the Ibovespa gainers, at R$ 2.87, in the session after announcing R$ 240 million in interest on equity",
+   "fonte": "SpaceMoney",
+   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026",
+   "precoRef": 2.74
+  },
+  {
+   "tk": "PRIO3",
+   "data": "2026-12-22T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "PRIO sobe 1,6% e fecha a R$ 56,75, entre as maiores altas do Ibovespa, com o petróleo Brent em alta de 3,6%",
+   "titulo_en": "PRIO rises 1.6% to close at R$ 56.75, among the biggest Ibovespa gainers, with Brent crude up 3.6%",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
+   "precoRef": 55.85
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-22T16:54:00-03:00",
+   "tom": "neutra",
+   "titulo": "Magazine Luiza adia o vencimento de R$ 2 bilhões em dívida com o Banco do Brasil, que será paga entre 2029 e 2030; o custo sobe de CDI + 1,75% para CDI + 1,95% ao ano",
+   "titulo_en": "Magazine Luiza postpones R$ 2 billion in debt with Banco do Brasil, now payable between 2029 and 2030; the cost rises from CDI + 1.75% to CDI + 1.95% a year",
+   "fonte": "Brazil Journal",
+   "url": "https://braziljournal.com/magalu-alonga-divida-de-r-2-bi-com-bb-e-mira-maior-share-no-varejo",
+   "precoRef": 8.83
+  },
+  {
+   "tk": "CPLE3",
+   "data": "2026-12-22T13:30:00-03:00",
+   "tom": "positiva",
+   "titulo": "Bradesco BBI eleva o preço-alvo da Copel de R$ 19 para R$ 20 para o fim de 2027 e mantém a recomendação equivalente a compra",
+   "titulo_en": "Bradesco BBI raises its Copel price target from R$ 19 to R$ 20 for the end of 2027 and keeps its buy-equivalent rating",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/copel-cple3-bbi-ve-acao-como-opcao-defensiva-para-2027-e-eleva-preco-alvo-a-r-20/",
+   "precoRef": 15.19
+  },
   {
    "tk": "CMIN3",
    "data": "2026-12-22T12:53:00-03:00",
@@ -590,126 +690,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/",
    "precoRef": 55.2
-  },
-  {
-   "tk": "USIM5",
-   "data": "2026-12-16T08:38:00-03:00",
-   "tom": "neutra",
-   "titulo": "Kopernik Global Investors eleva sua participação na Usiminas para 28,05 milhões de ações preferenciais, 5,12% dessa classe",
-   "titulo_en": "Kopernik Global Investors raises its stake in Usiminas to 28.05 million preferred shares, 5.12% of that class",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/americanas-weg-allos-pague-menos-brisanet-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 4.4
-  },
-  {
-   "tk": "HAPV3",
-   "data": "2026-12-16T08:38:00-03:00",
-   "tom": "neutra",
-   "titulo": "Mak Capital reduz sua participação na Hapvida para 24,09 milhões de ações, 4,79% do capital",
-   "titulo_en": "Mak Capital cuts its stake in Hapvida to 24.09 million shares, 4.79% of the capital",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/americanas-weg-allos-pague-menos-brisanet-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 5.33
-  },
-  {
-   "tk": "SANB11",
-   "data": "2026-12-16T08:17:00-03:00",
-   "tom": "neutra",
-   "titulo": "CVM concede ao Santander Espanha o registro de emissor estrangeiro, etapa da oferta para trocar as ações do Santander Brasil por BDRs do banco espanhol; a oferta ainda precisa de registro na CVM, na B3 e na SEC",
-   "titulo_en": "Brazil's CVM grants Santander Spain foreign issuer registration, a step in the offer to swap Santander Brasil shares for BDRs of the Spanish bank; the offer still needs registration with the CVM, B3 and the SEC",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/santander-avanca-em-opa-para-trocar-acoes-do-banco-brasileiro-por-papeis-na-espanha/",
-   "precoRef": 26.2
-  },
-  {
-   "tk": "WEGE3",
-   "data": "2026-12-16T06:38:00-03:00",
-   "tom": "neutra",
-   "titulo": "WEG redefine o grupo de controle: familiares dos fundadores, donos de 14,1% do capital, deixam o grupo, que fica com 50,1% das ações",
-   "titulo_en": "WEG redefines its controlling group: founders' relatives, who own 14.1% of the capital, leave the group, which holds 50.1% of the shares",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/weg-wege3-redefine-grupo-de-controle-com-saida-de-familiares-de-fundadores-fets/",
-   "precoRef": 46.54
-  },
-  {
-   "tk": "WEGE3",
-   "data": "2026-12-15T18:53:00-03:00",
-   "tom": "positiva",
-   "titulo": "WEG aprova R$ 367,5 milhões em JCP, cerca de R$ 0,088 por ação, para quem tiver a ação em 18 de dezembro; pagamento em 10 de março de 2027",
-   "titulo_en": "WEG approves R$ 367.5 million in interest on equity, about R$ 0.088 per share, for holders on December 18; payment on March 10, 2027",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/weg-wege3-anuncia-pagamento-de-r-3675-milhoes-em-jcp-veja-quem-tem-direito/",
-   "precoRef": 46.54
-  },
-  {
-   "tk": "ALOS3",
-   "data": "2026-12-15T18:32:00-03:00",
-   "tom": "positiva",
-   "titulo": "Allos aprova R$ 438 milhões em dividendos, em três parcelas de cerca de R$ 0,292 por ação, pagas em janeiro, fevereiro e março; a primeira é para quem tiver a ação em 18 de dezembro",
-   "titulo_en": "Allos approves R$ 438 million in dividends, in three installments of about R$ 0.292 per share, paid in January, February and March; the first is for holders on December 18",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/conhecida-como-a-renda-fixa-da-bolsa-allos-alos3-vai-depositar-mais-r-438-milhoes-em-dividendos-veja-quem-tem-direito/",
-   "precoRef": 26.8
-  },
-  {
-   "tk": "YDUQ3",
-   "data": "2026-12-15T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Yduqs sobe 5,8% e lidera as altas do Ibovespa, a R$ 10,90",
-   "titulo_en": "Yduqs rises 5.8% and leads Ibovespa gains, at R$ 10.90",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
-   "precoRef": 10.3
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-15T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "CSN cai 5,9% e lidera as quedas do Ibovespa, a R$ 2,54, com preocupação sobre a dívida e incerteza na venda de ativos",
-   "titulo_en": "CSN falls 5.9% and leads Ibovespa losses, at R$ 2.54, on concern about its debt and uncertainty over asset sales",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
-   "precoRef": 2.7
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-15T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "BB-BI eleva o preço-alvo do Magazine Luiza de R$ 9,60 para R$ 11,50 e mantém a recomendação neutra; a ação fecha em alta de 3,9%, a R$ 8,81",
-   "titulo_en": "BB-BI raises its Magazine Luiza price target from R$ 9.60 to R$ 11.50 and keeps its neutral rating; the stock closes up 3.9% at R$ 8.81",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
-   "precoRef": 8.48
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-15T16:11:00-03:00",
-   "tom": "positiva",
-   "titulo": "Campo de Búzios, da Petrobras, passa de 1,3 milhão de barris de petróleo por dia e bate recorde de produção",
-   "titulo_en": "Petrobras' Búzios field tops 1.3 million barrels of oil per day, a production record",
-   "fonte": "BPMoney",
-   "url": "https://bpmoney.com.br/negocios/empresas-na-bolsa/petrobras-petr4-campo-buzios-supera-13-milhao-barris-dia/",
-   "precoRef": 39.55
-  },
-  {
-   "tk": "SMTO3",
-   "data": "2026-12-15T14:34:00-03:00",
-   "tom": "positiva",
-   "titulo": "Morgan Stanley reitera a recomendação equivalente a compra para a São Martinho, com preço-alvo de R$ 28, depois que a Índia liberou importações de açúcar bruto sem tarifa até julho de 2027",
-   "titulo_en": "Morgan Stanley reiterates its buy-equivalent rating on São Martinho, with a R$ 28 price target, after India allowed tariff-free raw sugar imports until July 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/sao-martinho-smto3-pode-subir-84-morgan-stanley-ve-oportunidade-apos-decisao-da-india/",
-   "precoRef": 15.17
-  },
-  {
-   "tk": "MOTV3",
-   "data": "2026-12-15T13:40:00-03:00",
-   "tom": "negativa",
-   "titulo": "Governo de SP decreta intervenção de até 180 dias nas linhas 8 e 9 de trem, da ViaMobilidade, controlada pela Motiva; a concessão é cerca de 5% da receita da empresa, segundo o JPMorgan",
-   "titulo_en": "São Paulo state government decrees an intervention of up to 180 days in train lines 8 and 9, run by Motiva-controlled ViaMobilidade; the concession is about 5% of the company's revenue, according to JPMorgan",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/motiva-motv3-governo-de-sp-intervem-na-concessao-das-linhas-8-e-9-da-viamobilidade-acoes-entram-em-leilao-lmrs/",
-   "precoRef": 15.9
   }
  ]
 }
