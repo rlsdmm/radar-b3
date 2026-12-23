@@ -1,6 +1,56 @@
 {
- "atualizadoEm": 1798027414009,
+ "atualizadoEm": 1798041800449,
  "itens": [
+  {
+   "tk": "PETR4",
+   "data": "2026-12-23T13:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Petrobras conclui a compra dos 50% que faltavam nos campos de Tartaruga Verde e Espadarte (Módulo III), negócio de US$ 450 milhões; a produção é de cerca de 55 mil barris por dia",
+   "titulo_en": "Petrobras completes the purchase of the remaining 50% of the Tartaruga Verde and Espadarte (Module III) fields, a US$ 450 million deal; output is about 55,000 barrels per day",
+   "fonte": "ADVFN",
+   "url": "https://br.advfn.com/jornal/2026/12/petrobras-conclui-compra-de-tartaruga-verde-e-espadarte-e-retoma-100-dos-campos/",
+   "precoRef": 40.8
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-23T11:35:00-03:00",
+   "tom": "positiva",
+   "titulo": "Petrobras assina contrato com a Yinson para construir a plataforma P-88, de até 120 mil barris de petróleo por dia, no campo de Albacora; o início da operação está previsto para 2031",
+   "titulo_en": "Petrobras signs a contract with Yinson to build the P-88 platform, with capacity of up to 120,000 barrels of oil per day, for the Albacora field; operations are scheduled to start in 2031",
+   "fonte": "Times Brasil",
+   "url": "https://timesbrasil.com.br/empresas-e-negocios/energia/petrobras-plataforma-p88-albacora-yinson/",
+   "precoRef": 40.8
+  },
+  {
+   "tk": "ENEV3",
+   "data": "2026-12-23T10:25:00-03:00",
+   "tom": "positiva",
+   "titulo": "Eneva assina memorando com o governo da Venezuela para avaliar campos de petróleo, ainda sem compromisso de investir; Bradesco BBI e Itaú BBA veem possível nova frente de crescimento",
+   "titulo_en": "Eneva signs a memorandum with Venezuela's government to assess oil fields, with no commitment to invest yet; Bradesco BBI and Itaú BBA see a possible new avenue of growth",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/eneva-enev3-da-1o-passo-na-venezuela-e-bancos-veem-nova-avenida-de-crescimento/",
+   "precoRef": 27.09
+  },
+  {
+   "tk": "BRAV3",
+   "data": "2026-12-23T10:20:00-03:00",
+   "tom": "negativa",
+   "titulo": "Brava Energia cai 2,1% no começo do pregão, em manhã de baixa do petróleo e de outras petroleiras, como PRIO e PetroReconcavo",
+   "titulo_en": "Brava Energia falls 2.1% in early trading, on a morning of lower oil prices and declines in other oil companies such as PRIO and PetroReconcavo",
+   "fonte": "BPMoney",
+   "url": "https://bpmoney.com.br/economia/ibovespa-cai-com-petrobras-e-ipca-15-no-radar-dolar-oscila-a-r-564",
+   "precoRef": 10.94
+  },
+  {
+   "tk": "SANB11",
+   "data": "2026-12-23T09:35:00-03:00",
+   "tom": "neutra",
+   "titulo": "Grupo Santander lança a oferta voluntária para trocar ações do Santander Brasil por recibos de ações (BDRs) do banco espanhol, a 0,4246 BDR por unit; o leilão será em 28 de janeiro",
+   "titulo_en": "Santander Group launches its voluntary offer to exchange Santander Brasil shares for depositary receipts (BDRs) of the Spanish bank, at 0.4246 BDR per unit; the auction is on January 28",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/santander-sanb11-lanca-opa-de-permuta-no-brasil-e-oferta-nos-eua-apos-aval-da-cvm-e-da-b3-veja-lmrs/",
+   "precoRef": 26.98
+  },
   {
    "tk": "AXIA3",
    "data": "2026-12-22T19:33:00-03:00",
@@ -620,76 +670,6 @@
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/klabin-klbn11-apos-queda-de-24-no-ano-genial-eleva-recomendacao-mas-dolar-pode-mudar-tudo/",
    "precoRef": 13.6
-  },
-  {
-   "tk": "RENT3",
-   "data": "2026-12-16T12:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Goldman Sachs prevê efeito líquido negativo da reforma tributária para a Localiza em 2027, com perda de parte dos créditos de PIS/Cofins, e mantém a recomendação neutra",
-   "titulo_en": "Goldman Sachs expects the tax reform to have a net negative effect on Localiza in 2027, with the loss of part of its PIS/Cofins credits, and keeps its neutral rating",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/reforma-tributaria-vira-dor-de-cabeca-para-localiza-e-saneamento-mas-favorece-rumo/",
-   "precoRef": 28.29
-  },
-  {
-   "tk": "RAIL3",
-   "data": "2026-12-16T12:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Goldman Sachs avalia que a Rumo pode se beneficiar da reforma tributária, com ganho de competitividade da ferrovia frente ao caminhão, e mantém a recomendação neutra",
-   "titulo_en": "Goldman Sachs says Rumo may benefit from the tax reform, with rail gaining competitiveness against trucks, and keeps its neutral rating",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/reforma-tributaria-vira-dor-de-cabeca-para-localiza-e-saneamento-mas-favorece-rumo/",
-   "precoRef": 15.13
-  },
-  {
-   "tk": "CSAN3",
-   "data": "2026-12-16T11:50:00-03:00",
-   "tom": "positiva",
-   "titulo": "Citi eleva a recomendação da Cosan de neutra para compra, com risco alto, e o preço-alvo de R$ 4,50 para R$ 4,75, após a venda de 10% da Rumo",
-   "titulo_en": "Citi upgrades Cosan from neutral to buy, high risk, and raises its price target from R$ 4.50 to R$ 4.75, after the sale of 10% of Rumo",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/citi-eleva-cosan-csan3-para-compra-e-aposta-em-valorizacao-de-52-apos-venda-de-fatia-da-rumo-miql/",
-   "precoRef": 3.12
-  },
-  {
-   "tk": "USIM5",
-   "data": "2026-12-16T11:15:00-03:00",
-   "tom": "positiva",
-   "titulo": "Governo abre investigação antidumping sobre o aço laminado a frio da Coreia do Sul, a pedido da Usiminas; a decisão final pode levar até 18 meses",
-   "titulo_en": "Brazil's government opens an anti-dumping investigation into cold-rolled steel from South Korea, at Usiminas' request; a final decision may take up to 18 months",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/bbi-ve-nova-investigacao-antidumping-como-avanco-mas-mantem-cautela-com-setor-de-aco/",
-   "precoRef": 4.4
-  },
-  {
-   "tk": "BBAS3",
-   "data": "2026-12-16T10:35:00-03:00",
-   "tom": "negativa",
-   "titulo": "Goldman Sachs mantém a recomendação de venda para o Banco do Brasil, com preço-alvo de R$ 13, e cita a qualidade do crédito rural",
-   "titulo_en": "Goldman Sachs keeps its sell rating on Banco do Brasil, with a price target of R$ 13, citing the quality of rural credit",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-goldman-mantem-venda-e-ve-recuperacao-dificil-em-2027/",
-   "precoRef": 14.93
-  },
-  {
-   "tk": "ITUB4",
-   "data": "2026-12-16T10:14:00-03:00",
-   "tom": "negativa",
-   "titulo": "Governo sanciona sem vetos a lei que eleva a CSLL dos bancos, como o Itaú, de 20% para 25%, com cobrança a partir de 2027",
-   "titulo_en": "Government signs into law, without vetoes, the increase in the CSLL profit tax on banks such as Itaú from 20% to 25%, charged from 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/",
-   "precoRef": 37.61
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-16T09:25:00-03:00",
-   "tom": "positiva",
-   "titulo": "JPMorgan reitera a recomendação equivalente a compra para a Vale, com preço-alvo de R$ 118 para dezembro de 2027, mas prevê custos maiores e minério mais barato",
-   "titulo_en": "JPMorgan reiterates its buy-equivalent rating on Vale, with a price target of R$ 118 for December 2027, but expects higher costs and cheaper iron ore",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/",
-   "precoRef": 55.2
   }
  ]
 }
