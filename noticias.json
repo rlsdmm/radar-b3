@@ -1,6 +1,96 @@
 {
- "atualizadoEm": 1798041800449,
+ "atualizadoEm": 1798113812849,
  "itens": [
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-24T07:48:00-03:00",
+   "tom": "positiva",
+   "titulo": "CSN assina contrato para vender a siderúrgica alemã Stahlwerk Thüringen ao grupo espanhol Megasa, em negócio que avalia a empresa em 550 milhões de euros; falta uma aprovação regulatória",
+   "titulo_en": "CSN signs a contract to sell German steelmaker Stahlwerk Thüringen to Spanish group Megasa, in a deal valuing the company at 550 million euros; one regulatory approval is pending",
+   "fonte": "Times Brasil",
+   "url": "https://timesbrasil.com.br/brasil/csn-assina-venda-de-siderurgica-na-alemanha-ao-grupo-espanhol-megasa-por-r-33-bilhoes-para-reduzir-endividamento/",
+   "precoRef": 2.97
+  },
+  {
+   "tk": "ENEV3",
+   "data": "2026-12-23T19:00:00-03:00",
+   "tom": "neutra",
+   "titulo": "Eneva aprova a emissão de R$ 3 bilhões em debêntures (títulos de dívida), em duas séries",
+   "titulo_en": "Eneva approves the issue of R$ 3 billion in debentures (debt securities), in two series",
+   "fonte": "Visno Invest",
+   "url": "https://visnoinvest.com.br/news/17355/eneva-enev3-emite-r-3-bi-em-debentures-na-15a-emissao",
+   "precoRef": 27.06
+  },
+  {
+   "tk": "PRIO3",
+   "data": "2026-12-23T18:46:00-03:00",
+   "tom": "positiva",
+   "titulo": "PRIO aprova R$ 1,15 bilhão em dividendos, cerca de R$ 1,46 por ação, para quem tiver a ação em 30 de dezembro, e um programa para recomprar até 74,3 milhões de ações; pagamento em 21 de janeiro de 2027",
+   "titulo_en": "PRIO approves R$ 1.15 billion in dividends, about R$ 1.46 per share, for shareholders of record on December 30, and a program to buy back up to 74.3 million shares; payment on January 21, 2027",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi/",
+   "precoRef": 56.53
+  },
+  {
+   "tk": "AZZA3",
+   "data": "2026-12-23T17:28:00-03:00",
+   "tom": "neutra",
+   "titulo": "Acionistas da Azzas aprovam a separação da empresa em duas companhias listadas na Bolsa, Arezzo&Co e Soma, prevista para 1º de janeiro de 2027 e ainda sujeita a uma condição do acordo",
+   "titulo_en": "Azzas shareholders approve splitting the company into two listed companies, Arezzo&Co and Soma, scheduled for January 1, 2027 and still subject to a condition in the agreement",
+   "fonte": "BP Money",
+   "url": "https://bpmoney.com.br/negocios/empresas-na-bolsa/azza3-acionistas-azzas-2154-aprovam-cisao-soma/",
+   "precoRef": 13.85
+  },
+  {
+   "tk": "KLBN11",
+   "data": "2026-12-23T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Klabin sobe 3,8% e lidera as altas do Ibovespa, a R$ 14,06",
+   "titulo_en": "Klabin rises 3.8% and leads Ibovespa gains, at R$ 14.06",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+   "precoRef": 13.54
+  },
+  {
+   "tk": "POMO4",
+   "data": "2026-12-23T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Marcopolo sobe 3,7%, já descontado o dividendo de R$ 0,08, e tem a segunda maior alta do Ibovespa, a R$ 3,11",
+   "titulo_en": "Marcopolo rises 3.7%, adjusted for the R$ 0.08 dividend, the second-biggest Ibovespa gain, at R$ 3.11",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/ibovespa-alta-natal-equipe-economica-trabuco/",
+   "precoRef": 3.08
+  },
+  {
+   "tk": "EMBJ3",
+   "data": "2026-12-23T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Embraer sobe 3,4% e fecha a R$ 115,47, entre as maiores altas do Ibovespa",
+   "titulo_en": "Embraer rises 3.4% to close at R$ 115.47, among the biggest Ibovespa gainers",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+   "precoRef": 111.65
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-23T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Magazine Luiza sobe 3,2% e fecha a R$ 8,96, entre as maiores altas do Ibovespa",
+   "titulo_en": "Magazine Luiza rises 3.2% to close at R$ 8.96, among the biggest Ibovespa gainers",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/ibovespa-alta-natal-equipe-economica-trabuco/",
+   "precoRef": 8.68
+  },
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-23T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Hapvida cai 3,7% e fecha a R$ 5,16, a segunda maior queda do Ibovespa; em dezembro, a perda chega a 29,5%",
+   "titulo_en": "Hapvida falls 3.7% to close at R$ 5.16, the second-biggest Ibovespa drop; its December loss reaches 29.5%",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+   "precoRef": 5.36
+  },
   {
    "tk": "PETR4",
    "data": "2026-12-23T13:00:00-03:00",
@@ -570,106 +660,6 @@
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/",
    "precoRef": 9.0
-  },
-  {
-   "tk": "DIRR3",
-   "data": "2026-12-17T08:40:00-03:00",
-   "tom": "neutra",
-   "titulo": "SPX eleva sua participação na Direcional para 54,1 milhões de ações, cerca de 10,39% do capital",
-   "titulo_en": "SPX raises its stake in Direcional to 54.1 million shares, about 10.39% of the capital",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/raizen-porto-axia-irb-hapvida-irb-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 9.0
-  },
-  {
-   "tk": "MOTV3",
-   "data": "2026-12-16T20:23:00-03:00",
-   "tom": "positiva",
-   "titulo": "Motiva aprova R$ 279 milhões em JCP, cerca de R$ 0,139 por ação, para quem tiver a ação em 21 de dezembro; pagamento em 26 de janeiro de 2027",
-   "titulo_en": "Motiva approves R$ 279 million in interest on equity, about R$ 0.139 per share, for holders on December 21; payment on January 26, 2027",
-   "fonte": "Seu Dinheiro",
-   "url": "https://www.seudinheiro.com/2026/empresas/motiva-motv3-libera-r-279-milhoes-aos-acionistas-em-meio-a-crise-com-o-governo-de-sp/",
-   "precoRef": 15.3
-  },
-  {
-   "tk": "PSSA3",
-   "data": "2026-12-16T20:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Porto conclui a entrada do IFC, braço do Banco Mundial, na Porto Saúde, com investimento de US$ 80 milhões, cerca de R$ 462,9 milhões",
-   "titulo_en": "Porto completes the investment by the IFC, the World Bank arm, in Porto Saúde: US$ 80 million, about R$ 462.9 million",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/raizen-porto-axia-irb-hapvida-irb-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 40.74
-  },
-  {
-   "tk": "IRBR3",
-   "data": "2026-12-16T19:44:00-03:00",
-   "tom": "positiva",
-   "titulo": "IRB recebe licença de resseguro na Suíça para sua subsidiária, que vai renovar a carteira internacional e buscar negócios fora do Brasil",
-   "titulo_en": "IRB receives a reinsurance license in Switzerland for its subsidiary, which will renew the international portfolio and seek business outside Brazil",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/irb-irbr3-atravessa-o-atlantico-e-vai-parar-na-suica-qual-a-estrategia/",
-   "precoRef": 63.0
-  },
-  {
-   "tk": "BBDC4",
-   "data": "2026-12-16T18:57:00-03:00",
-   "tom": "positiva",
-   "titulo": "Bradesco aprova R$ 3,9 bilhões em JCP, cerca de R$ 0,366 por ação preferencial, para quem tiver a ação em 28 de dezembro; pagamento até 30 de julho de 2027",
-   "titulo_en": "Bradesco approves R$ 3.9 billion in interest on equity, about R$ 0.366 per preferred share, for holders on December 28; payment by July 30, 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/bradesco-bbdc4-aprova-pagamento-de-r-39-bi-em-jcp-a-acionistas-confira-condicoes/",
-   "precoRef": 13.81
-  },
-  {
-   "tk": "SMTO3",
-   "data": "2026-12-16T18:56:00-03:00",
-   "tom": "negativa",
-   "titulo": "São Martinho encerra a safra 2026/27 com 22,2 milhões de toneladas de cana processadas, 2,7% abaixo da projeção, por causa das chuvas",
-   "titulo_en": "São Martinho ends the 2026/27 harvest with 22.2 million tonnes of sugarcane crushed, 2.7% below its guidance, because of rain",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/sao-martinho-smto3-encerra-safra-2026-27-com-moagem-abaixo-do-esperado/",
-   "precoRef": 15.7
-  },
-  {
-   "tk": "B3SA3",
-   "data": "2026-12-16T17:13:00-03:00",
-   "tom": "positiva",
-   "titulo": "Cade aprova acordo que encerra, sem multa, a investigação sobre a B3 no registro de ativos; a empresa terá de adotar nova tabela de preços no balcão",
-   "titulo_en": "Antitrust agency Cade approves a settlement that ends, with no fine, the probe into B3 over asset registration; the company must adopt a new price list for the over-the-counter market",
-   "fonte": "Suno Notícias",
-   "url": "https://www.suno.com.br/noticias/b3sa3-cade-aprova-termo-compromisso-cessacao/",
-   "precoRef": 14.66
-  },
-  {
-   "tk": "USIM5",
-   "data": "2026-12-16T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Usiminas sobe 6,6% e fecha a R$ 4,69, entre as maiores altas do Ibovespa, no dia da abertura da investigação antidumping sobre o aço sul-coreano",
-   "titulo_en": "Usiminas rises 6.6% to close at R$ 4.69, among the biggest gains in the Ibovespa, on the day the anti-dumping probe into South Korean steel was opened",
-   "fonte": "Monitor do Mercado",
-   "url": "https://monitordomercado.com.br/noticias/441826-ibovespa-bolsa-volta-a-subir-e-encerra-sequencia-de-quedas",
-   "precoRef": 4.4
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-16T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Magazine Luiza cai 2,95% e lidera as quedas do Ibovespa, a R$ 8,55, depois da alta de 3,9% na véspera",
-   "titulo_en": "Magazine Luiza falls 2.95% and leads the Ibovespa losses, at R$ 8.55, after a 3.9% gain the day before",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
-   "precoRef": 8.81
-  },
-  {
-   "tk": "KLBN11",
-   "data": "2026-12-16T15:21:00-03:00",
-   "tom": "positiva",
-   "titulo": "Genial eleva a recomendação da Klabin de neutra para compra, mas reduz o preço-alvo de R$ 20 para R$ 18,75",
-   "titulo_en": "Genial upgrades Klabin from neutral to buy, but cuts its price target from R$ 20 to R$ 18.75",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/klabin-klbn11-apos-queda-de-24-no-ano-genial-eleva-recomendacao-mas-dolar-pode-mudar-tudo/",
-   "precoRef": 13.6
   }
  ]
 }
