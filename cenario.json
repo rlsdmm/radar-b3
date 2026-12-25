@@ -1,24 +1,24 @@
 {
- "atualizadoEm": "21/12/2026",
+ "atualizadoEm": "25/12/2026",
  "resumo": [
-  "Fazenda: Luiz Carlos Trabuco assume o ministério em 5 de janeiro e já participa das decisões com o atual ministro, Dario Durigan. A bolsa ficou parada na semana: o Ibovespa fechou a sexta (18) em 165.061 pontos, queda de 0,07%. O dólar caiu cerca de 1,6% e fechou perto de R$ 5,66, mas uma fonte cita R$ 5,68.",
-  "Contas públicas: o Congresso aprovou em 17/12 o Orçamento de 2027 e a lei que fixa a meta fiscal em superávit de R$ 73,2 bilhões, ou 0,5% do PIB. O Orçamento prevê superávit de R$ 108,5 bilhões, número que depende de descontos como os precatórios. Sobre a PEC do ajuste, uma reportagem diz que o Senado a aprovou em dois turnos, e outras dizem que o Congresso reduziu parte do corte de gastos.",
-  "Juros: a ata do Copom, divulgada em 15/12, confirmou a Selic em 13,75% e disse que as expectativas de inflação estão desancoradas, pedindo juro alto por mais tempo. O texto não indica quando os cortes voltam. No Focus de 21/12, as fontes divergem sobre a Selic esperada no fim de 2027: 13% ou 12,75%.",
-  "Inflação: o Focus de 21/12 manteve a inflação esperada para 2026 em 5,20%, acima do teto de 4,5%, e subiu a de 2027 de 5,32% para 5,38%. O crescimento esperado do PIB em 2027 caiu pela décima semana, para 0,60%. A previsão para o dólar em dezembro subiu de R$ 5,60 para R$ 5,68.",
-  "Exterior: o Brent subiu cerca de 6% na semana e fechou a sexta perto de US$ 90, depois de ataques a petroleiros no Oriente Médio. Os juros dos EUA ficaram na faixa de 4% a 4,25% após a alta de 9/12, e o título de 10 anos subiu para perto de 4,98%. O mercado espera o dado de inflação PCE de 23/12 para medir a chance de nova alta em janeiro."
+  "Fazenda: o futuro ministro Luiz Carlos Trabuco anunciou em 23/12 parte da equipe, com George Santoro, Felipe Salto, Samuel Pessôa e Laura Carvalho. Na semana curta de Natal, o Ibovespa subiu 1,17%, para 166.987 pontos. O dólar caiu 0,22% e fechou a quarta (23) perto de R$ 5,65.",
+  "Contas públicas: Felipe Salto foi indicado para comandar o Tesouro a partir de janeiro. O Orçamento de 2027, aprovado em 17/12, prevê superávit de R$ 108,5 bilhões, número que depende de descontos como os precatórios. O Itaú estima que o setor público teve déficit de R$ 8,2 bilhões em novembro, e o dado oficial sai em 30/12.",
+  "Juros: a Selic está em 13,75%, e a ata do Copom divulgada em 15/12 não indicou quando os cortes voltam. No Focus de 21/12, o mercado passou a esperar Selic de 12,75% no fim de 2027, contra 13% antes.",
+  "Inflação: o IPCA-15, prévia da inflação, subiu 0,67% em dezembro e fechou 2026 em 5,08%, acima do teto de 4,5%. No Focus de 21/12, a inflação esperada para 2027 subiu para 5,38% e o crescimento esperado do PIB em 2027 caiu para 0,60%.",
+  "Exterior: o Brent ficou perto de US$ 90,80 na quinta (24), alta de 0,9% na semana, com novos ataques a navios no Oriente Médio. Nos EUA, o núcleo da inflação PCE subiu para 3,4% em 12 meses, a maior em três anos. O mercado vê chance de 80% a 85% de nova alta de juros em janeiro, e o título de 10 anos está perto de 5,02%."
  ],
  "setores": [
   {
    "setor": "Petróleo e gás",
    "efeito": "favoravel",
-   "motivo": "O Brent subiu cerca de 6% na semana, para perto de US$ 90, com ataques a petroleiros, o que pesa mais que a queda do dólar.",
-   "motivo_en": "Brent rose about 6% in the week, to near US$ 90, on tanker attacks, which outweighs the weaker dollar."
+   "motivo": "O Brent segue perto de US$ 90, com alta de 0,9% na semana e novos ataques a navios no Oriente Médio.",
+   "motivo_en": "Brent remains near US$ 90, up 0.9% in the week, with new attacks on ships in the Middle East."
   },
   {
    "setor": "Papel e celulose",
    "efeito": "misto",
-   "motivo": "Exportadoras: o dólar ainda alto ajuda a receita em reais, mas caiu cerca de 1,6% na semana.",
-   "motivo_en": "Exporters: the still-strong dollar helps revenue in reais, but it fell about 1.6% in the week."
+   "motivo": "Exportadoras: o dólar perto de R$ 5,65 ajuda a receita em reais, mas recuou um pouco na semana.",
+   "motivo_en": "Exporters: the dollar near R$ 5.65 helps revenue in reais, but it slipped a little in the week."
   },
   {
    "setor": "Saneamento",
@@ -29,8 +29,8 @@
   {
    "setor": "Seguros",
    "efeito": "favoravel",
-   "motivo": "Juros altos aumentam o ganho com o dinheiro das reservas, e a ata do Copom indicou Selic de 13,75% por mais tempo.",
-   "motivo_en": "High rates increase the income earned on reserves, and the Copom minutes signaled the 13.75% Selic for longer."
+   "motivo": "Juros altos aumentam o ganho com o dinheiro das reservas, e a Selic segue em 13,75% sem sinal de corte próximo.",
+   "motivo_en": "High rates increase the income earned on reserves, and the Selic stays at 13.75% with no sign of a near-term cut."
   },
   {
    "setor": "Mineração e siderurgia",
@@ -47,8 +47,8 @@
   {
    "setor": "Energia",
    "efeito": "misto",
-   "motivo": "Defensivo por contratos longos, mas tem muita dívida, e a ata do Copom indicou juro alto por mais tempo.",
-   "motivo_en": "Defensive thanks to long contracts, but carries a lot of debt, and the Copom minutes signaled rates high for longer."
+   "motivo": "Defensivo por contratos longos, mas tem muita dívida, que continua cara com a Selic em 13,75%.",
+   "motivo_en": "Defensive thanks to long contracts, but carries a lot of debt, which stays expensive with the Selic at 13.75%."
   },
   {
    "setor": "Banco",
@@ -71,8 +71,8 @@
   {
    "setor": "Varejo e consumo",
    "efeito": "desfavoravel",
-   "motivo": "A Selic de 13,75% encarece o crédito, e a inflação esperada acima do teto aperta o bolso.",
-   "motivo_en": "The 13.75% Selic makes credit expensive, and expected inflation above the ceiling squeezes budgets."
+   "motivo": "A Selic de 13,75% encarece o crédito, e a prévia da inflação em 5,08% em 2026 aperta o bolso.",
+   "motivo_en": "The 13.75% Selic makes credit expensive, and preview inflation of 5.08% in 2026 squeezes budgets."
   },
   {
    "setor": "Shopping",
@@ -107,35 +107,35 @@
  ],
  "fontes": [
   {
-   "nome": "O Repórter (dólar e bolsa em 18/12)",
-   "url": "https://oreporter.com/economia/dolar-cai-ibovespa-sobe-fechamento-18-dezembro-2026"
+   "nome": "InfoMoney (bolsa e dólar em 23/12)",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
   },
   {
-   "nome": "Acionista (ata do Copom)",
-   "url": "https://acionista.com.br/ata-copom-dezembro-2026/"
+   "nome": "Exame (equipe de Trabuco)",
+   "url": "https://exame.com/brasil/trabuco-anuncia-equipe-da-fazenda-com-santoro-salto-laura-carvalho-e-pessoa/"
   },
   {
-   "nome": "JB (Focus de 21/12)",
-   "url": "https://www.jb.com.br/economia/2026/12/1061924-mercado-eleva-projecao-de-inflacao-e-dolar-para-2027.html"
+   "nome": "Brasil de Fato (IPCA-15 de dezembro)",
+   "url": "https://www.brasildefato.com.br/2026/12/23/ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta/"
   },
   {
-   "nome": "Canal Rural (Orçamento de 2027)",
-   "url": "https://www.canalrural.com.br/politica/congresso-aprova-orcamento-de-2027-com-despesas-de-r-75-trilhoes/"
+   "nome": "URB News (Focus de 21/12)",
+   "url": "https://urbnews.com.br/2026/12/21/mercado-reve-estimativas-de-inflacao-juros-dolar-e-pib-no-boletim-focus/"
   },
   {
-   "nome": "The Nation (Brent na semana)",
-   "url": "https://www.nationthailand.com/news/world/40074805"
+   "nome": "Global Oil Shock (Brent em 24/12)",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
   },
   {
-   "nome": "Political.org (juros dos EUA)",
-   "url": "https://political.org/2026/12/20/treasury-yields-hold-steady-near-5-as-holiday-shortened-week-begins-with-key-inflation-report-ahead/"
+   "nome": "Startup Fortune (inflação PCE dos EUA)",
+   "url": "https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/"
   }
  ],
  "resumo_en": [
-  "Finance Ministry: Luiz Carlos Trabuco takes office on Jan 5 and already takes part in decisions with the current minister, Dario Durigan. Stocks were flat in the week: the Ibovespa closed Friday (18) at 165,061 points, down 0.07%. The dollar fell about 1.6% and closed near R$ 5.66, but one source cites R$ 5.68.",
-  "Public finances: on Dec 17 Congress approved the 2027 Budget and the law that sets the fiscal target at a R$ 73.2 billion surplus, or 0.5% of GDP. The Budget projects a R$ 108.5 billion surplus, a figure that depends on exclusions such as court-ordered debts. On the fiscal adjustment PEC, one report says the Senate approved it in two rounds, and others say Congress reduced part of the spending cuts.",
-  "Interest rates: the Copom minutes, released on Dec 15, confirmed the Selic at 13.75% and said inflation expectations are unanchored, calling for high rates for longer. The text gives no sign of when cuts will resume. In the Dec 21 Focus survey, sources disagree on the expected Selic at end-2027: 13% or 12.75%.",
-  "Inflation: the Dec 21 Focus survey kept expected 2026 inflation at 5.20%, above the 4.5% ceiling, and raised 2027 from 5.32% to 5.38%. Expected 2027 GDP growth fell for the tenth week, to 0.60%. The forecast for the dollar in December rose from R$ 5.60 to R$ 5.68.",
-  "Abroad: Brent rose about 6% in the week and closed Friday near US$ 90, after attacks on tankers in the Middle East. US rates stayed in the 4% to 4.25% range after the Dec 9 hike, and the 10-year yield rose to near 4.98%. Markets await the Dec 23 PCE inflation report to gauge the chance of another hike in January."
+  "Finance Ministry: on Dec 23 incoming minister Luiz Carlos Trabuco announced part of his team, including George Santoro, Felipe Salto, Samuel Pessôa and Laura Carvalho. In the short Christmas week, the Ibovespa rose 1.17% to 166,987 points. The dollar fell 0.22% and closed Wednesday (23) near R$ 5.65.",
+  "Public finances: Felipe Salto was named to head the Treasury from January. The 2027 Budget, approved on Dec 17, projects a R$ 108.5 billion surplus, a figure that depends on exclusions such as court-ordered debts. Itaú estimates the public sector ran a R$ 8.2 billion deficit in November, and the official figure is due on Dec 30.",
+  "Interest rates: the Selic is at 13.75%, and the Copom minutes released on Dec 15 gave no sign of when cuts will resume. In the Dec 21 Focus survey, the market now expects the Selic at 12.75% at end-2027, down from 13%.",
+  "Inflation: the IPCA-15, an inflation preview, rose 0.67% in December and ended 2026 at 5.08%, above the 4.5% ceiling. In the Dec 21 Focus survey, expected 2027 inflation rose to 5.38% and expected 2027 GDP growth fell to 0.60%.",
+  "Abroad: Brent was near US$ 90.80 on Thursday (24), up 0.9% in the week, amid new attacks on ships in the Middle East. In the US, core PCE inflation rose to 3.4% over 12 months, a three-year high. Markets see an 80% to 85% chance of another rate hike in January, and the 10-year yield is near 5.02%."
  ]
 }
