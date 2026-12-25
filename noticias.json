@@ -1,6 +1,16 @@
 {
- "atualizadoEm": 1798128191234,
+ "atualizadoEm": 1798200159911,
  "itens": [
+  {
+   "tk": "PRIO3",
+   "data": "2026-12-24T18:01:00-03:00",
+   "tom": "positiva",
+   "titulo": "BTG mantém a recomendação de compra da PRIO e vê espaço para distribuir de 20% a 25% do valor de mercado em 2027, com Brent entre US$ 70 e US$ 80; o banco considera pequeno o dividendo de R$ 1,15 bilhão",
+   "titulo_en": "BTG keeps its buy rating on PRIO and sees room to distribute 20% to 25% of its market value in 2027, with Brent between US$ 70 and US$ 80; the bank considers the R$ 1.15 billion dividend small",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/empresas/prio-prio3-deve-distribuir-ate-25-do-seu-valor-de-mercado-aos-acionistas-e-dividendo-bilionario-foi-pouco-diz-btg-julw/",
+   "precoRef": 56.53
+  },
   {
    "tk": "PRIO3",
    "data": "2026-12-24T13:00:00-03:00",
@@ -60,6 +70,16 @@
    "fonte": "Times Brasil",
    "url": "https://timesbrasil.com.br/brasil/csn-assina-venda-de-siderurgica-na-alemanha-ao-grupo-espanhol-megasa-por-r-33-bilhoes-para-reduzir-endividamento/",
    "precoRef": 2.97
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-23T23:28:00-03:00",
+   "tom": "neutra",
+   "titulo": "Petrobras fecha acordo com a EDF para construir uma usina eólica de 167,4 MW na Bahia, com 50% de participação e investimento total estimado em R$ 1,2 bilhão; início previsto para 2029, sujeito a aprovações",
+   "titulo_en": "Petrobras signs a deal with EDF to build a 167.4 MW wind farm in Bahia, with a 50% stake and total investment estimated at R$ 1.2 billion; start-up planned for 2029, subject to approvals",
+   "fonte": "Finance News",
+   "url": "https://financenews.com.br/2026/12/petrobras-e-edf-power-solutions-firmam-parceria-para-implantacao-de-usina-eolica-na-bahia/",
+   "precoRef": 41.04
   },
   {
    "tk": "ENEV3",
@@ -540,106 +560,6 @@
    "fonte": "Investidor10",
    "url": "https://investidor10.com.br/noticias/yduqs-yduq3-anuncia-r-190-milhoes-em-dividendos-veja-se-tem-direito-124461/",
    "precoRef": 10.87
-  },
-  {
-   "tk": "CPFE3",
-   "data": "2026-12-18T08:11:00-03:00",
-   "tom": "positiva",
-   "titulo": "CPFL aprova assinar termo com o governo para buscar compensação por cortes de geração de energia entre setembro de 2023 e novembro de 2025; o valor não foi informado",
-   "titulo_en": "CPFL approves signing an agreement with the government to seek compensation for power generation cuts between September 2023 and November 2025; the amount was not disclosed",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/cpfl-aprova-assinatura-de-termo-para-compensacao-por-cortes-de-geracao/",
-   "precoRef": 42.54
-  },
-  {
-   "tk": "ITUB4",
-   "data": "2026-12-18T07:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Diretor financeiro do Itaú diz que o banco deve manter a política de dividendos em 2027 e prevê nova distribuição em fevereiro ou março",
-   "titulo_en": "Itaú's CFO says the bank should keep its dividend policy in 2027 and expects a new payout in February or March",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/cfo-do-itau-itub4-diz-estar-pronto-para-matar-o-leao-de-2027-sem-mexer-no-dividendo-extra/",
-   "precoRef": 38.31
-  },
-  {
-   "tk": "LREN3",
-   "data": "2026-12-17T20:19:00-03:00",
-   "tom": "positiva",
-   "titulo": "Lojas Renner aprova R$ 233,9 milhões em JCP, cerca de R$ 0,249 por ação, para quem tiver a ação em 22 de dezembro; pagamento a partir de 12 de janeiro de 2027",
-   "titulo_en": "Lojas Renner approves R$ 233.9 million in interest on equity, about R$ 0.249 per share, for holders on December 22; payment from January 12, 2027",
-   "fonte": "Seu Dinheiro",
-   "url": "https://www.seudinheiro.com/2026/empresas/r-875-milhoes-na-mesa-sanepar-sapr11-e-mais-3-empresas-anunciam-proventos-veja-como-garantir-sua-fatia/",
-   "precoRef": 8.75
-  },
-  {
-   "tk": "DIRR3",
-   "data": "2026-12-17T20:06:00-03:00",
-   "tom": "positiva",
-   "titulo": "Direcional aprova R$ 259,4 milhões em dividendos, R$ 0,50 por ação, para quem tiver a ação em 28 de dezembro; pagamento em 12 de janeiro de 2027",
-   "titulo_en": "Direcional approves R$ 259.4 million in dividends, R$ 0.50 per share, for holders on December 28; payment on January 12, 2027",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/",
-   "precoRef": 9.58
-  },
-  {
-   "tk": "SUZB3",
-   "data": "2026-12-17T19:02:00-03:00",
-   "tom": "neutra",
-   "titulo": "Suzano prevê investir R$ 10 bilhões em 2027, 11,5% menos que os R$ 11,3 bilhões estimados para 2026",
-   "titulo_en": "Suzano plans to invest R$ 10 billion in 2027, 11.5% less than the R$ 11.3 billion estimated for 2026",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/suzano-suzb3-preve-investimentos-de-r-10-bilhoes-em-2027-queda-de-115-em-relacao-a-2026/",
-   "precoRef": 46.67
-  },
-  {
-   "tk": "POMO4",
-   "data": "2026-12-17T18:20:00-03:00",
-   "tom": "positiva",
-   "titulo": "Marcopolo aprova dividendos de R$ 0,08 por ação, para quem tiver a ação em 22 de dezembro; pagamento a partir de 6 de janeiro de 2027",
-   "titulo_en": "Marcopolo approves dividends of R$ 0.08 per share, for holders on December 22; payment from January 6, 2027",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/marcopolo-pomo4-aprova-dividendos-veja-quem-recebe/",
-   "precoRef": 3.04
-  },
-  {
-   "tk": "SUZB3",
-   "data": "2026-12-17T17:46:00-03:00",
-   "tom": "positiva",
-   "titulo": "Moody's eleva a nota de crédito da Suzano de Baa3 para Baa2, com perspectiva estável",
-   "titulo_en": "Moody's upgrades Suzano's credit rating from Baa3 to Baa2, with a stable outlook",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
-   "precoRef": 47.92
-  },
-  {
-   "tk": "DIRR3",
-   "data": "2026-12-17T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Direcional sobe 6,4% e lidera as altas do Ibovespa, a R$ 9,58, depois que o Conselho do FGTS elevou os limites de valor dos imóveis e cortou juros do Minha Casa, Minha Vida",
-   "titulo_en": "Direcional rises 6.4% and leads the Ibovespa gains, at R$ 9.58, after the FGTS council raised property value limits and cut interest rates in the Minha Casa, Minha Vida housing program",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/dirr3-tend3-e-mais-construtoras-saltam-com-decisoes-do-conselho-do-fgts-sobre-mcmv/",
-   "precoRef": 9.0
-  },
-  {
-   "tk": "PRIO3",
-   "data": "2026-12-17T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "PRIO sobe 3% e fecha a R$ 56,15, entre as maiores altas do Ibovespa, com o petróleo Brent em alta de 4%",
-   "titulo_en": "PRIO rises 3% and closes at R$ 56.15, among the Ibovespa's biggest gains, with Brent oil up 4%",
-   "fonte": "TradeMap",
-   "url": "https://trademap.com.br/noticias/news-8726592",
-   "precoRef": 54.5
-  },
-  {
-   "tk": "VIVA3",
-   "data": "2026-12-17T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Vivara cai 3,6% e lidera as quedas do Ibovespa, a R$ 14,45, em dia de baixa de outras varejistas, como Azzas e Renner",
-   "titulo_en": "Vivara falls 3.6% and leads the Ibovespa losses, at R$ 14.45, on a down day for other retailers such as Azzas and Renner",
-   "fonte": "TradeMap",
-   "url": "https://trademap.com.br/noticias/news-8726592",
-   "precoRef": 14.99
   }
  ]
 }
