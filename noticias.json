@@ -1,6 +1,36 @@
 {
- "atualizadoEm": 1798545830588,
+ "atualizadoEm": 1798560181250,
  "itens": [
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-29T12:26:00-03:00",
+   "tom": "neutra",
+   "titulo": "Segundo a Folha, Lula avisou Tarciana Medeiros de que ela deixará a presidência do Banco do Brasil; o sucessor escolhido seria Rossano Maranhão, sem anúncio oficial",
+   "titulo_en": "According to the newspaper Folha, Lula told Tarciana Medeiros she will leave the presidency of Banco do Brasil; the chosen successor is reportedly Rossano Maranhão, with no official announcement",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-lidera-altas-entre-os-bancos-apos-noticia-de-troca-de-comando-mazv/",
+   "precoRef": 14.55
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-29T11:51:00-03:00",
+   "tom": "negativa",
+   "titulo": "Magazine Luiza nega ter acordo assinado ou conversas em andamento com a chinesa JD e diz que os controladores não pretendem vender o controle",
+   "titulo_en": "Magazine Luiza denies having a signed agreement or ongoing talks with China's JD and says its controlling shareholders do not intend to sell control",
+   "fonte": "Seu Dinheiro",
+   "url": "https://www.seudinheiro.com/2026/empresas/o-balde-de-agua-fria-da-magalu-mglu3-varejista-nega-acordo-com-chinesa-jd-e-acoes-despencam-laml/",
+   "precoRef": 10.07
+  },
+  {
+   "tk": "RAIL3",
+   "data": "2026-12-29T08:12:00-03:00",
+   "tom": "neutra",
+   "titulo": "Conselho da Rumo autoriza a subsidiária Rumo Malha Paulista a contratar até R$ 1,013 bilhão do BNDES",
+   "titulo_en": "Rumo's board authorizes its subsidiary Rumo Malha Paulista to borrow up to R$ 1.013 billion from BNDES",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8755660",
+   "precoRef": 15.61
+  },
   {
    "tk": "TOTS3",
    "data": "2026-12-29T08:12:00-03:00",
@@ -10,16 +40,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/totvs-axia-raia-drogasil-americanas-e-mais-acoes-para-acompanhar-hoje/",
    "precoRef": 31.05
-  },
-  {
-   "tk": "RAIL3",
-   "data": "2026-12-29T08:12:00-03:00",
-   "tom": "neutra",
-   "titulo": "Rumo aprova a captação de R$ 181 milhões junto ao BNDES",
-   "titulo_en": "Rumo approves raising R$ 181 million from BNDES",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/totvs-axia-raia-drogasil-americanas-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 15.61
   },
   {
    "tk": "AXIA3",
@@ -420,56 +440,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/copel-cple3-bbi-ve-acao-como-opcao-defensiva-para-2027-e-eleva-preco-alvo-a-r-20/",
    "precoRef": 15.19
-  },
-  {
-   "tk": "CMIN3",
-   "data": "2026-12-22T12:53:00-03:00",
-   "tom": "negativa",
-   "titulo": "BTG diz que a CSN Mineração opera com rentabilidade muito baixa com o minério de ferro perto de US$ 85 por tonelada, menor nível desde 2022",
-   "titulo_en": "BTG says CSN Mineração is operating at very low profitability with iron ore near US$ 85 a tonne, the lowest level since 2022",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/",
-   "precoRef": 4.99
-  },
-  {
-   "tk": "EMBJ3",
-   "data": "2026-12-22T11:40:00-03:00",
-   "tom": "positiva",
-   "titulo": "Eve, subsidiária da Embraer, conclui o primeiro voo de transição completa do protótipo de seu veículo elétrico de decolagem vertical",
-   "titulo_en": "Eve, an Embraer subsidiary, completes the first full transition flight of its electric vertical takeoff aircraft prototype",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
-   "precoRef": 111.65
-  },
-  {
-   "tk": "IRBR3",
-   "data": "2026-12-22T11:38:00-03:00",
-   "tom": "negativa",
-   "titulo": "IRB tem lucro de R$ 12,4 milhões em outubro, queda de 81,5% em um ano, com menos prêmios emitidos e mais sinistros",
-   "titulo_en": "IRB posts October profit of R$ 12.4 million, down 81.5% in a year, with lower written premiums and higher claims",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
-   "precoRef": 60.74
-  },
-  {
-   "tk": "VALE3",
-   "data": "2026-12-22T11:02:00-03:00",
-   "tom": "negativa",
-   "titulo": "Vale cai 2,65% durante o pregão, a R$ 54,27, com a baixa do minério de ferro na China e de mineradoras no exterior",
-   "titulo_en": "Vale falls 2.65% during the session, to R$ 54.27, as iron ore in China and mining stocks abroad decline",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
-   "precoRef": 55.75
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-22T09:52:00-03:00",
-   "tom": "neutra",
-   "titulo": "Itaú BBA reduz o preço-alvo da Petrobras de R$ 64 para R$ 60 para o fim de 2027 e mantém a recomendação de compra",
-   "titulo_en": "Itaú BBA cuts its Petrobras target price from R$ 64 to R$ 60 for the end of 2027 and keeps its buy rating",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/petrobras-bba-corta-preco-alvo-mas-ve-potencial-de-alta-e-mantem-compra-para-petr4/",
-   "precoRef": 41.57
   }
  ]
 }
