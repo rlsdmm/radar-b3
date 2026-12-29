@@ -1,6 +1,96 @@
 {
- "atualizadoEm": 1798214600439,
+ "atualizadoEm": 1798545830588,
  "itens": [
+  {
+   "tk": "TOTS3",
+   "data": "2026-12-29T08:12:00-03:00",
+   "tom": "neutra",
+   "titulo": "Conselho da Totvs aprova crédito de R$ 300 milhões do BNDES para um plano de inovação em agentes de inteligência artificial",
+   "titulo_en": "Totvs' board approves R$ 300 million in BNDES credit for an innovation plan in artificial intelligence agents",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/totvs-axia-raia-drogasil-americanas-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 31.05
+  },
+  {
+   "tk": "RAIL3",
+   "data": "2026-12-29T08:12:00-03:00",
+   "tom": "neutra",
+   "titulo": "Rumo aprova a captação de R$ 181 milhões junto ao BNDES",
+   "titulo_en": "Rumo approves raising R$ 181 million from BNDES",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/totvs-axia-raia-drogasil-americanas-e-mais-acoes-para-acompanhar-hoje/",
+   "precoRef": 15.61
+  },
+  {
+   "tk": "AXIA3",
+   "data": "2026-12-29T08:08:00-03:00",
+   "tom": "neutra",
+   "titulo": "Axia Energia eleva a previsão de investimentos para 2027, de R$ 12 a 14 bilhões para R$ 13 a 15 bilhões",
+   "titulo_en": "Axia Energia raises its 2027 investment forecast from R$ 12-14 billion to R$ 13-15 billion",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8754144",
+   "precoRef": 49.12
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-28T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "CSN sobe 5,7% e fecha a R$ 3,14, entre as maiores altas do Ibovespa",
+   "titulo_en": "CSN rises 5.7% and closes at R$ 3.14, among the top gainers on the Ibovespa",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8753796",
+   "precoRef": 2.97
+  },
+  {
+   "tk": "PRIO3",
+   "data": "2026-12-28T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "PRIO sobe 3,7% e fecha a R$ 58,63, entre as maiores altas do Ibovespa",
+   "titulo_en": "PRIO rises 3.7% and closes at R$ 58.63, among the top gainers on the Ibovespa",
+   "fonte": "Exame",
+   "url": "https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/",
+   "precoRef": 56.53
+  },
+  {
+   "tk": "RENT3",
+   "data": "2026-12-28T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Localiza cai 3,6% e fecha a R$ 28,22, a maior queda do Ibovespa",
+   "titulo_en": "Localiza falls 3.6% and closes at R$ 28.22, the biggest drop on the Ibovespa",
+   "fonte": "Exame",
+   "url": "https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/",
+   "precoRef": 29.27
+  },
+  {
+   "tk": "VAMO3",
+   "data": "2026-12-28T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Vamos cai 3,4% e fecha a R$ 2,84, entre as maiores quedas do Ibovespa",
+   "titulo_en": "Vamos falls 3.4% and closes at R$ 2.84, among the biggest drops on the Ibovespa",
+   "fonte": "Exame",
+   "url": "https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/",
+   "precoRef": 2.94
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-28T10:10:00-03:00",
+   "tom": "positiva",
+   "titulo": "Segundo o jornal Valor, a chinesa JD negocia comprar uma fatia minoritária do Magazine Luiza; a ação fechou em alta de 12,4%, a R$ 10,07",
+   "titulo_en": "According to the newspaper Valor, China's JD is in talks to buy a minority stake in Magazine Luiza; the stock closed up 12.4% at R$ 10.07",
+   "fonte": "Times Brasil",
+   "url": "https://timesbrasil.com.br/brasil/magalu-dispara-124-na-bolsa-com-possivel-compra-de-fatia-pela-chinesa-jd-com/",
+   "precoRef": 8.96
+  },
+  {
+   "tk": "BBSE3",
+   "data": "2026-12-28T10:10:00-03:00",
+   "tom": "positiva",
+   "titulo": "BB Seguridade aprova destinar 100% do lucro líquido de 2026 a dividendos, descontado o que já foi pago no primeiro semestre",
+   "titulo_en": "BB Seguridade approves allocating 100% of its 2026 net income to dividends, minus what was already paid for the first half",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8751105",
+   "precoRef": 36.26
+  },
   {
    "tk": "PRIO3",
    "data": "2026-12-24T18:01:00-03:00",
@@ -380,156 +470,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/petrobras-bba-corta-preco-alvo-mas-ve-potencial-de-alta-e-mantem-compra-para-petr4/",
    "precoRef": 41.57
-  },
-  {
-   "tk": "ALOS3",
-   "data": "2026-12-22T08:23:00-03:00",
-   "tom": "neutra",
-   "titulo": "BlackRock volta a ter mais de 5% da Allos, com 25,27 milhões de ações, 5,014% do capital",
-   "titulo_en": "BlackRock again holds more than 5% of Allos, with 25.27 million shares, 5.014% of the capital",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 27.21
-  },
-  {
-   "tk": "AXIA3",
-   "data": "2026-12-22T08:23:00-03:00",
-   "tom": "neutra",
-   "titulo": "Axia Energia conclui a emissão de R$ 1,1 bilhão em debêntures, com juros de 14,2462% ao ano e vencimento em junho de 2032",
-   "titulo_en": "Axia Energia completes a R$ 1.1 billion debenture issue, paying 14.2462% a year and maturing in June 2032",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/",
-   "precoRef": 49.97
-  },
-  {
-   "tk": "CMIG4",
-   "data": "2026-12-22T06:53:00-03:00",
-   "tom": "positiva",
-   "titulo": "Governo prorroga por 30 anos as concessões das hidrelétricas Emborcação e Nova Ponte, da Cemig, que somam 1.702 MW de potência",
-   "titulo_en": "Government extends for 30 years the concessions of Cemig's Emborcação and Nova Ponte hydro plants, with 1,702 MW of combined capacity",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/cemig-tem-concessoes-de-duas-usinas-prorrogadas-por-30-anos/",
-   "precoRef": 11.32
-  },
-  {
-   "tk": "ISAE4",
-   "data": "2026-12-22T06:49:00-03:00",
-   "tom": "positiva",
-   "titulo": "ISA Energia recebe licença do Ibama para iniciar as obras do projeto Itatiaia, de 522 km de linhas de transmissão e investimento estimado em R$ 2,7 bilhões",
-   "titulo_en": "ISA Energia gets environmental license to start building the Itatiaia project, with 522 km of transmission lines and estimated investment of R$ 2.7 billion",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/isa-energia-obtem-licenca-do-ibama-para-iniciar-projeto-de-transmissao-de-r-2-7-bilhoes",
-   "precoRef": 26.27
-  },
-  {
-   "tk": "VAMO3",
-   "data": "2026-12-21T19:55:00-03:00",
-   "tom": "positiva",
-   "titulo": "Vamos aprova R$ 240 milhões em JCP, cerca de R$ 0,196 por ação, para quem tiver a ação em 28 de dezembro; pagamento em 1º de abril de 2027",
-   "titulo_en": "Vamos approves R$ 240 million in interest on equity, about R$ 0.196 per share, for holders on December 28; payment on April 1, 2027",
-   "fonte": "Agora São Paulo",
-   "url": "https://agorasp.com/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito",
-   "precoRef": 2.74
-  },
-  {
-   "tk": "RECV3",
-   "data": "2026-12-21T18:57:00-03:00",
-   "tom": "neutra",
-   "titulo": "PetroReconcavo assina contrato de cinco anos para vender gás à Bahiagás a partir de 2027; o volume começa em 300 mil m³ por dia e chega a 600 mil em 2029",
-   "titulo_en": "PetroReconcavo signs a five-year contract to sell gas to Bahiagás from 2027; volume starts at 300,000 m³ a day and reaches 600,000 in 2029",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/petroreconcavo-recv3-fecha-contrato-de-cinco-anos-com-bahiagas-veja-os-detalhes/",
-   "precoRef": 10.1
-  },
-  {
-   "tk": "MULT3",
-   "data": "2026-12-21T18:39:00-03:00",
-   "tom": "positiva",
-   "titulo": "Multiplan aprova R$ 261 milhões em JCP, cerca de R$ 0,533 por ação, para quem tiver a ação em 28 de dezembro; total de R$ 680 milhões em JCP no ano",
-   "titulo_en": "Multiplan approves R$ 261 million in interest on equity, about R$ 0.533 per share, for holders on December 28; R$ 680 million in total for the year",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/multiplan-mult3-anuncia-r-261-milhoes-em-jcp-veja-quem-tem-direito/",
-   "precoRef": 27.97
-  },
-  {
-   "tk": "RENT3",
-   "data": "2026-12-21T18:12:00-03:00",
-   "tom": "positiva",
-   "titulo": "Localiza aprova R$ 632,7 milhões em JCP, cerca de R$ 0,581 por ação, para quem tiver a ação em 28 de dezembro; pagamento em 17 de fevereiro de 2027",
-   "titulo_en": "Localiza approves R$ 632.7 million in interest on equity, about R$ 0.581 per share, for holders on December 28; payment on February 17, 2027",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/localiza-rent3-aprova-pagamento-de-r-6327-milhoes-em-jcp-veja-quem-tem-direito/",
-   "precoRef": 29.07
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-21T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "CSN sobe 10,5% e lidera as altas do Ibovespa, a R$ 3,06, com o mercado atento às negociações sobre a dívida da empresa",
-   "titulo_en": "CSN rises 10.5% and leads Ibovespa gains at R$ 3.06, with the market watching talks over the company's debt",
-   "fonte": "Jovem Pan",
-   "url": "https://jovempan.com.br/economia/ibovespa-fecha-21-12-2026/",
-   "precoRef": 2.77
-  },
-  {
-   "tk": "BRAV3",
-   "data": "2026-12-21T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Brava Energia sobe 4,6% e fecha a R$ 10,98, entre as maiores altas do Ibovespa, em dia de alta do petróleo",
-   "titulo_en": "Brava Energia rises 4.6% to close at R$ 10.98, among the top Ibovespa gainers, on a day of higher oil prices",
-   "fonte": "Jovem Pan",
-   "url": "https://jovempan.com.br/economia/ibovespa-fecha-21-12-2026/",
-   "precoRef": 10.5
-  },
-  {
-   "tk": "HAPV3",
-   "data": "2026-12-21T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Hapvida sobe 4,4% e fecha a R$ 5,88, entre as maiores altas do Ibovespa",
-   "titulo_en": "Hapvida rises 4.4% to close at R$ 5.88, among the top Ibovespa gainers",
-   "fonte": "Jovem Pan",
-   "url": "https://jovempan.com.br/economia/ibovespa-fecha-21-12-2026/",
-   "precoRef": 5.63
-  },
-  {
-   "tk": "ASAI3",
-   "data": "2026-12-21T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Assaí cai 5,7% e lidera as quedas do Ibovespa, a R$ 10,36, devolvendo parte da alta de mais de 15% da semana passada",
-   "titulo_en": "Assaí falls 5.7% and leads Ibovespa losses at R$ 10.36, giving back part of last week's gain of more than 15%",
-   "fonte": "AVNews",
-   "url": "https://www.ativovirtual.com.br/avnews/artigos/ibovespa-sobe-141-e-dolar-cai-a-r-56565",
-   "precoRef": 10.99
-  },
-  {
-   "tk": "ENEV3",
-   "data": "2026-12-21T11:32:00-03:00",
-   "tom": "neutra",
-   "titulo": "Eneva vende a fundos parte da receita futura da térmica Maranhão III, entre 2029 e 2036, por até R$ 1,285 bilhão, para investir em novos projetos",
-   "titulo_en": "Eneva sells to funds part of the future revenue of its Maranhão III thermal plant, from 2029 to 2036, for up to R$ 1.285 billion, to invest in new projects",
-   "fonte": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/fundos-de-investimentos/eneva-fidcs-recebiveis-maranhao-iii",
-   "precoRef": 26.86
-  },
-  {
-   "tk": "MRVE3",
-   "data": "2026-12-18T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "MRV fecha em queda de 6,8%, a R$ 4,77, depois de vender terreno e equipamentos da Resia nos EUA por US$ 16,3 milhões; JPMorgan diz que os equipamentos saíram 60% abaixo do valor contábil",
-   "titulo_en": "MRV closes down 6.8% at R$ 4.77 after selling land and equipment of Resia in the US for US$ 16.3 million; JPMorgan says the equipment went for 60% below book value",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/mrv-vende-terreno-e-equipamentos-da-resia-nos-eua-por-us-16-3-milhoes",
-   "precoRef": 5.12
-  },
-  {
-   "tk": "ASAI3",
-   "data": "2026-12-18T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Assaí sobe 6,1% e lidera as altas do Ibovespa, a R$ 10,99, no primeiro pregão sem direito ao JCP de R$ 470 milhões; na semana, a alta foi de 15,6%",
-   "titulo_en": "Assaí rises 6.1% and leads Ibovespa gains at R$ 10.99, on its first session without the right to the R$ 470 million interest on equity; it gained 15.6% on the week",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/ibovespa-destaque-da-semana-51-lils/",
-   "precoRef": 10.79
   }
  ]
 }
