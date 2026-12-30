@@ -1,6 +1,36 @@
 {
- "atualizadoEm": 1798632217974,
+ "atualizadoEm": 1798646612614,
  "itens": [
+  {
+   "tk": "MBRF3",
+   "data": "2026-12-30T12:22:00-03:00",
+   "tom": "positiva",
+   "titulo": "JPMorgan eleva o preço-alvo da MBRF de R$ 24 para R$ 24,50 e mantém a recomendação de compra, com expectativa de margens melhores na carne bovina nos Estados Unidos; a ação subia 6,3% no fim da manhã",
+   "titulo_en": "JPMorgan raises its MBRF target price from R$ 24 to R$ 24.50 and keeps its buy rating, expecting better beef margins in the United States; the stock was up 6.3% in the late morning",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/jpmorgan-eleva-preco-alvo-de-jbs-e-mbrf-acoes-sobem-com-aposta-em-margens-nos-eua/",
+   "precoRef": 18.54
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-30T11:08:00-03:00",
+   "tom": "neutra",
+   "titulo": "Citi mantém a recomendação de venda do Banco do Brasil mesmo após avaliar bem a indicação de Rossano Maranhão; a XP diz que ainda é cedo para medir os efeitos da troca",
+   "titulo_en": "Citi keeps its sell rating on Banco do Brasil even after viewing Rossano Maranhão's nomination favorably; XP says it is still too early to gauge the effects of the change",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-ganha-folego-na-b3-com-rossano-maranhao-mas-o-que-fazer-com-a-acao-agora-miql/",
+   "precoRef": 14.92
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-30T08:42:00-03:00",
+   "tom": "positiva",
+   "titulo": "CSN assina contrato para vender ações da CSN Cimentos a um fundo por R$ 5,53 bilhões à vista, etapa da venda à chinesa Huaxin, que antecipa mais R$ 1,128 bilhão; o dinheiro vai pagar 80% de um empréstimo-ponte",
+   "titulo_en": "CSN signs a contract to sell CSN Cimentos shares to a fund for R$ 5.53 billion in cash, a step in the sale to China's Huaxin, which is advancing another R$ 1.128 billion; the money will repay 80% of a bridge loan",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/business/csn-antecipa-venda-de-unidade-de-cimentos-e-reforca-caixa-com-r-66-bi-2/",
+   "precoRef": 3.2
+  },
   {
    "tk": "BEEF3",
    "data": "2026-12-29T20:51:00-03:00",
@@ -52,6 +82,16 @@
    "precoRef": 10.07
   },
   {
+   "tk": "MBRF3",
+   "data": "2026-12-29T16:01:00-03:00",
+   "tom": "positiva",
+   "titulo": "CVM absolve Marcos Molina, fundador da Marfrig (hoje MBRF), da acusação de inflar o volume de negociação das ações em 2018",
+   "titulo_en": "Brazil's securities regulator (CVM) clears Marcos Molina, founder of Marfrig (now MBRF), of charges of inflating the stock's trading volume in 2018",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-30-12-26-davs/",
+   "precoRef": 18.12
+  },
+  {
    "tk": "BBAS3",
    "data": "2026-12-29T15:54:00-03:00",
    "tom": "positiva",
@@ -79,6 +119,16 @@
    "titulo_en": "The Mero field, operated by Petrobras in the pre-salt, exceeds 800,000 barrels of oil per day, above its designed capacity of 770,000",
    "fonte": "Terra / Reuters",
    "url": "https://www.terra.com.br/economia/producao-de-mero-supera-800-mil-bpd-diz-petrobras,f2fb668b5d41a046e4800b7973506ee8oqtu4vku.html",
+   "precoRef": 41.63
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-29T12:26:00-03:00",
+   "tom": "positiva",
+   "titulo": "Plataforma P-82 da Petrobras, com capacidade de 225 mil barris de petróleo por dia, chega ao campo de Búzios; o início da operação está previsto para 2027",
+   "titulo_en": "Petrobras's P-82 platform, with capacity of 225,000 barrels of oil per day, arrives at the Búzios field; operations are scheduled to start in 2027",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/infra/petrobras-informa-que-plataforma-p-82-chegou-ao-campo-de-buzios/",
    "precoRef": 41.63
   },
   {
@@ -360,56 +410,6 @@
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
    "precoRef": 5.36
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-23T13:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Petrobras conclui a compra dos 50% que faltavam nos campos de Tartaruga Verde e Espadarte (Módulo III), negócio de US$ 450 milhões; a produção é de cerca de 55 mil barris por dia",
-   "titulo_en": "Petrobras completes the purchase of the remaining 50% of the Tartaruga Verde and Espadarte (Module III) fields, a US$ 450 million deal; output is about 55,000 barrels per day",
-   "fonte": "ADVFN",
-   "url": "https://br.advfn.com/jornal/2026/12/petrobras-conclui-compra-de-tartaruga-verde-e-espadarte-e-retoma-100-dos-campos/",
-   "precoRef": 40.8
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-23T11:35:00-03:00",
-   "tom": "positiva",
-   "titulo": "Petrobras assina contrato com a Yinson para construir a plataforma P-88, de até 120 mil barris de petróleo por dia, no campo de Albacora; o início da operação está previsto para 2031",
-   "titulo_en": "Petrobras signs a contract with Yinson to build the P-88 platform, with capacity of up to 120,000 barrels of oil per day, for the Albacora field; operations are scheduled to start in 2031",
-   "fonte": "Times Brasil",
-   "url": "https://timesbrasil.com.br/empresas-e-negocios/energia/petrobras-plataforma-p88-albacora-yinson/",
-   "precoRef": 40.8
-  },
-  {
-   "tk": "ENEV3",
-   "data": "2026-12-23T10:25:00-03:00",
-   "tom": "positiva",
-   "titulo": "Eneva assina memorando com o governo da Venezuela para avaliar campos de petróleo, ainda sem compromisso de investir; Bradesco BBI e Itaú BBA veem possível nova frente de crescimento",
-   "titulo_en": "Eneva signs a memorandum with Venezuela's government to assess oil fields, with no commitment to invest yet; Bradesco BBI and Itaú BBA see a possible new avenue of growth",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/eneva-enev3-da-1o-passo-na-venezuela-e-bancos-veem-nova-avenida-de-crescimento/",
-   "precoRef": 27.09
-  },
-  {
-   "tk": "BRAV3",
-   "data": "2026-12-23T10:20:00-03:00",
-   "tom": "negativa",
-   "titulo": "Brava Energia cai 2,1% no começo do pregão, em manhã de baixa do petróleo e de outras petroleiras, como PRIO e PetroReconcavo",
-   "titulo_en": "Brava Energia falls 2.1% in early trading, on a morning of lower oil prices and declines in other oil companies such as PRIO and PetroReconcavo",
-   "fonte": "BPMoney",
-   "url": "https://bpmoney.com.br/economia/ibovespa-cai-com-petrobras-e-ipca-15-no-radar-dolar-oscila-a-r-564",
-   "precoRef": 10.94
-  },
-  {
-   "tk": "SANB11",
-   "data": "2026-12-23T09:35:00-03:00",
-   "tom": "neutra",
-   "titulo": "Grupo Santander lança a oferta voluntária para trocar ações do Santander Brasil por recibos de ações (BDRs) do banco espanhol, a 0,4246 BDR por unit; o leilão será em 28 de janeiro",
-   "titulo_en": "Santander Group launches its voluntary offer to exchange Santander Brasil shares for depositary receipts (BDRs) of the Spanish bank, at 0.4246 BDR per unit; the auction is on January 28",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/santander-sanb11-lanca-opa-de-permuta-no-brasil-e-oferta-nos-eua-apos-aval-da-cvm-e-da-b3-veja-lmrs/",
-   "precoRef": 26.98
   }
  ]
 }
