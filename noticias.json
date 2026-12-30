@@ -1,6 +1,86 @@
 {
- "atualizadoEm": 1798560181250,
+ "atualizadoEm": 1798632217974,
  "itens": [
+  {
+   "tk": "BEEF3",
+   "data": "2026-12-29T20:51:00-03:00",
+   "tom": "neutra",
+   "titulo": "Presidente do conselho da Minerva, Norberto Giangrande Júnior, renuncia ao cargo; João Sampaio Filho assume até a assembleia de abril de 2027, e a empresa não informou o motivo",
+   "titulo_en": "Minerva's chairman, Norberto Giangrande Júnior, resigns; João Sampaio Filho takes over until the April 2027 shareholder meeting, and the company gave no reason",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8758593",
+   "precoRef": 3.62
+  },
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-29T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Hapvida sobe 6,7% e fecha a R$ 5,25, a maior alta do Ibovespa",
+   "titulo_en": "Hapvida rises 6.7% and closes at R$ 5.25, the biggest gain on the Ibovespa",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8758247",
+   "precoRef": 4.92
+  },
+  {
+   "tk": "ASAI3",
+   "data": "2026-12-29T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Assaí sobe 4,3% e fecha a R$ 10,28; o UOL publicou que o grupo Muffato negocia ampliar sua fatia de 15,02%, e o grupo negou",
+   "titulo_en": "Assaí rises 4.3% and closes at R$ 10.28; UOL reported that the Muffato group is negotiating to increase its 15.02% stake, which the group denied",
+   "fonte": "InfoMoney",
+   "url": "https://infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido",
+   "precoRef": 9.86
+  },
+  {
+   "tk": "VBBR3",
+   "data": "2026-12-29T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Vibra sobe 3,95% e fecha a R$ 33,68, entre as maiores altas do Ibovespa",
+   "titulo_en": "Vibra rises 3.95% and closes at R$ 33.68, among the top gainers on the Ibovespa",
+   "fonte": "TradeMap",
+   "url": "https://trademap.com.br/noticias/news-8758247",
+   "precoRef": 32.4
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-29T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Magazine Luiza cai 19,8% e fecha a R$ 8,08, a maior queda do Ibovespa, depois de negar negociação com a chinesa JD",
+   "titulo_en": "Magazine Luiza falls 19.8% and closes at R$ 8.08, the biggest drop on the Ibovespa, after denying talks with China's JD",
+   "fonte": "InfoMoney",
+   "url": "https://infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido",
+   "precoRef": 10.07
+  },
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-29T15:54:00-03:00",
+   "tom": "positiva",
+   "titulo": "Banco do Brasil confirma em fato relevante a indicação de Rossano Maranhão para a presidência, ainda sujeita à análise de governança; o Citi considerou a escolha positiva, e a ação fechou em alta de 2,5%",
+   "titulo_en": "Banco do Brasil confirms in a regulatory filing the nomination of Rossano Maranhão as CEO, still subject to governance review; Citi considered the choice positive, and the stock closed up 2.5%",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
+   "precoRef": 14.55
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-29T15:22:00-03:00",
+   "tom": "neutra",
+   "titulo": "Segundo a Reuters, a CSN negocia com bancos um empréstimo de R$ 5 a 6 bilhões, como adiantamento do dinheiro da venda da unidade de cimento à chinesa Huaxin; ainda não havia contrato assinado",
+   "titulo_en": "According to Reuters, CSN is negotiating a R$ 5-6 billion loan with banks, as an advance on proceeds from the sale of its cement unit to China's Huaxin; no contract had been signed yet",
+   "fonte": "Terra / Reuters",
+   "url": "https://www.terra.com.br/economia/csn-busca-fechar-emprestimo-de-ate-r6-bi-ligado-a-venda-de-unidade-de-cimento-dizem-fontes,d42d2ce93c874db91245fa6c4145b539440qbomf.html",
+   "precoRef": 3.14
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-29T15:08:00-03:00",
+   "tom": "positiva",
+   "titulo": "Campo de Mero, operado pela Petrobras no pré-sal, supera 800 mil barris de petróleo por dia, acima da capacidade projetada de 770 mil",
+   "titulo_en": "The Mero field, operated by Petrobras in the pre-salt, exceeds 800,000 barrels of oil per day, above its designed capacity of 770,000",
+   "fonte": "Terra / Reuters",
+   "url": "https://www.terra.com.br/economia/producao-de-mero-supera-800-mil-bpd-diz-petrobras,f2fb668b5d41a046e4800b7973506ee8oqtu4vku.html",
+   "precoRef": 41.63
+  },
   {
    "tk": "BBAS3",
    "data": "2026-12-29T12:26:00-03:00",
@@ -330,116 +410,6 @@
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/santander-sanb11-lanca-opa-de-permuta-no-brasil-e-oferta-nos-eua-apos-aval-da-cvm-e-da-b3-veja-lmrs/",
    "precoRef": 26.98
-  },
-  {
-   "tk": "BRKM5",
-   "data": "2026-12-23T08:33:00-03:00",
-   "tom": "positiva",
-   "titulo": "Governo volta a cobrar a tarifa antidumping cheia sobre o polietileno dos EUA e do Canadá até abril de 2031; a medida encarece resinas que concorrem com as da Braskem",
-   "titulo_en": "Government restores the full anti-dumping duty on polyethylene from the US and Canada until April 2031; the measure makes resins that compete with Braskem's more expensive",
-   "fonte": "Times Brasil | CNBC",
-   "url": "https://timesbrasil.com.br/empresas-e-negocios/petroquimicos/braskem-antidumping-polietileno-eua-canada/",
-   "precoRef": 1.82
-  },
-  {
-   "tk": "AXIA3",
-   "data": "2026-12-22T19:33:00-03:00",
-   "tom": "neutra",
-   "titulo": "Axia Energia aprova o resgate de todas as ações preferenciais classe C restantes, por R$ 2,2 bilhões, a R$ 49,97 cada; o dono pode trocá-las por ações ordinárias entre 4 e 6 de janeiro",
-   "titulo_en": "Axia Energia approves the redemption of all remaining class C preferred shares for R$ 2.2 billion, at R$ 49.97 each; holders may convert them into common shares from January 4 to 6",
-   "fonte": "Ativo Virtual",
-   "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-axia-energia-axia3-o-resgate-que-encerra-as-acoes-pnc",
-   "precoRef": 49.1
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-22T19:16:00-03:00",
-   "tom": "neutra",
-   "titulo": "Petrobras prorroga por até seis meses, até 30 de junho de 2027, o prazo para avaliar sua política de preços de diesel e gasolina de 2026; a medida não é um reajuste",
-   "titulo_en": "Petrobras extends by up to six months, to June 30, 2027, the period for assessing its 2026 diesel and gasoline pricing policy; the measure is not a price adjustment",
-   "fonte": "Suno",
-   "url": "https://www.suno.com.br/noticias/petrobras-petr4-estrategia-precos-combustiveis-novo-diretor/",
-   "precoRef": 40.8
-  },
-  {
-   "tk": "SBSP3",
-   "data": "2026-12-22T18:24:00-03:00",
-   "tom": "positiva",
-   "titulo": "Sabesp diz que cumpriu todas as metas de expansão de água e esgoto do contrato de concessão para 2024 a 2026; os dados ainda passam por auditoria da agência reguladora",
-   "titulo_en": "Sabesp says it met all water and sewage expansion targets in its concession contract for 2024 to 2026; the data are still subject to audit by the regulator",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-supera-metas-de-expansao-de-agua-e-esgoto-previstas-para-2026/",
-   "precoRef": 27.4
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-22T17:52:00-03:00",
-   "tom": "negativa",
-   "titulo": "Fitch corta a nota de crédito da CSN de CCC+ para CCC, e a S&P, de B- para CCC+, citando dívida alta e consumo de caixa",
-   "titulo_en": "Fitch cuts CSN's credit rating from CCC+ to CCC, and S&P from B- to CCC+, citing high debt and cash burn",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/csn-csna3-tem-notas-credito-rebaixadas-por-sp-e-fitch/",
-   "precoRef": 3.06
-  },
-  {
-   "tk": "HAPV3",
-   "data": "2026-12-22T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Hapvida cai 8,8% e lidera as quedas do Ibovespa, a R$ 5,36, depois da alta de 4,4% na véspera",
-   "titulo_en": "Hapvida falls 8.8% and leads the Ibovespa losers, at R$ 5.36, after rising 4.4% the day before",
-   "fonte": "SpaceMoney",
-   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026",
-   "precoRef": 5.88
-  },
-  {
-   "tk": "MRVE3",
-   "data": "2026-12-22T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "MRV cai 5,1% e fecha a R$ 4,66, a segunda maior queda do Ibovespa",
-   "titulo_en": "MRV falls 5.1% to close at R$ 4.66, the second-largest drop in the Ibovespa",
-   "fonte": "SpaceMoney",
-   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026",
-   "precoRef": 4.91
-  },
-  {
-   "tk": "VAMO3",
-   "data": "2026-12-22T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Vamos sobe 4,7% e lidera as altas do Ibovespa, a R$ 2,87, no pregão seguinte ao anúncio de R$ 240 milhões em JCP",
-   "titulo_en": "Vamos rises 4.7% and leads the Ibovespa gainers, at R$ 2.87, in the session after announcing R$ 240 million in interest on equity",
-   "fonte": "SpaceMoney",
-   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026",
-   "precoRef": 2.74
-  },
-  {
-   "tk": "PRIO3",
-   "data": "2026-12-22T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "PRIO sobe 1,6% e fecha a R$ 56,75, entre as maiores altas do Ibovespa, com o petróleo Brent em alta de 3,6%",
-   "titulo_en": "PRIO rises 1.6% to close at R$ 56.75, among the biggest Ibovespa gainers, with Brent crude up 3.6%",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
-   "precoRef": 55.85
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-22T16:54:00-03:00",
-   "tom": "neutra",
-   "titulo": "Magazine Luiza adia o vencimento de R$ 2 bilhões em dívida com o Banco do Brasil, que será paga entre 2029 e 2030; o custo sobe de CDI + 1,75% para CDI + 1,95% ao ano",
-   "titulo_en": "Magazine Luiza postpones R$ 2 billion in debt with Banco do Brasil, now payable between 2029 and 2030; the cost rises from CDI + 1.75% to CDI + 1.95% a year",
-   "fonte": "Brazil Journal",
-   "url": "https://braziljournal.com/magalu-alonga-divida-de-r-2-bi-com-bb-e-mira-maior-share-no-varejo",
-   "precoRef": 8.83
-  },
-  {
-   "tk": "CPLE3",
-   "data": "2026-12-22T13:30:00-03:00",
-   "tom": "positiva",
-   "titulo": "Bradesco BBI eleva o preço-alvo da Copel de R$ 19 para R$ 20 para o fim de 2027 e mantém a recomendação equivalente a compra",
-   "titulo_en": "Bradesco BBI raises its Copel price target from R$ 19 to R$ 20 for the end of 2027 and keeps its buy-equivalent rating",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/copel-cple3-bbi-ve-acao-como-opcao-defensiva-para-2027-e-eleva-preco-alvo-a-r-20/",
-   "precoRef": 15.19
   }
  ]
 }
