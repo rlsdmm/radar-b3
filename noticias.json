@@ -1,12 +1,102 @@
 {
- "atualizadoEm": 1798646612614,
+ "atualizadoEm": 1798718623651,
  "itens": [
+  {
+   "tk": "SANB11",
+   "data": "2026-12-30T22:56:00-03:00",
+   "tom": "positiva",
+   "titulo": "Santander Brasil aprova R$ 1,25 bilhão em JCP, cerca de R$ 0,33 por unit, para quem tiver a ação em 11 de janeiro, com pagamento a partir do dia 20; o valor reduzirá a proporção de troca na oferta da matriz espanhola",
+   "titulo_en": "Santander Brasil approves R$ 1.25 billion in interest on equity (JCP), about R$ 0.33 per unit, for shareholders of record on January 11, with payment starting on the 20th; the amount will reduce the exchange ratio in the Spanish parent's offer",
+   "fonte": "Times Brasil",
+   "url": "https://timesbrasil.com.br/brasil/economia-brasileira/santander-brasil-pagara-r-125-bi-a-acionistas-e-mudara-condicoes-de-troca-de-acoes-com-matriz-espanhola/",
+   "precoRef": 27.4
+  },
+  {
+   "tk": "BRKM5",
+   "data": "2026-12-30T20:16:00-03:00",
+   "tom": "positiva",
+   "titulo": "Braskem prorroga até 31 de março de 2027 o limite de crédito de R$ 2,35 bilhões com a Petrobras, usado para comprar matéria-prima com prazo de pagamento de até 30 dias",
+   "titulo_en": "Braskem extends until March 31, 2027 its R$ 2.35 billion credit limit with Petrobras, used to buy raw materials with payment terms of up to 30 days",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/braskem-prorroga-ate-marco-de-2027-acordo-de-credito-de-r-235-bilhoes-com-petrobras/",
+   "precoRef": 1.62
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-30T18:50:00-03:00",
+   "tom": "positiva",
+   "titulo": "Petrobras recebe R$ 14,86 bilhões do programa do governo que subsidia o preço do diesel; no ano, com gasolina e gás de cozinha, o total chega a R$ 42,6 bilhões",
+   "titulo_en": "Petrobras receives R$ 14.86 billion from the government program that subsidizes diesel prices; for the year, including gasoline and cooking gas, the total reaches R$ 42.6 billion",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-1486-bi-em-subvencao-ao-diesel/",
+   "precoRef": 41.8
+  },
+  {
+   "tk": "BRAV3",
+   "data": "2026-12-30T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Brava Energia cai 4,0% e fecha a R$ 10,75, a maior queda do Ibovespa, no quinto dia seguido de baixa do petróleo",
+   "titulo_en": "Brava Energia falls 4.0% and closes at R$ 10.75, the biggest drop on the Ibovespa, on the fifth straight day of falling oil prices",
+   "fonte": "Money Times",
+   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/",
+   "precoRef": 11.2
+  },
+  {
+   "tk": "VALE3",
+   "data": "2026-12-30T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Vale cai 1,4% e fecha a R$ 54,06, o menor nível em 52 semanas, acompanhando a queda do minério de ferro na China",
+   "titulo_en": "Vale falls 1.4% and closes at R$ 54.06, its lowest level in 52 weeks, tracking the drop in iron ore prices in China",
+   "fonte": "Monitor do Mercado",
+   "url": "https://monitordomercado.com.br/noticias/443975-ibovespa-bolsa-recua-ata-fed-caged",
+   "precoRef": 54.84
+  },
+  {
+   "tk": "HAPV3",
+   "data": "2026-12-30T17:00:00-03:00",
+   "tom": "negativa",
+   "titulo": "Hapvida cai 2,1% e fecha a R$ 5,14, a segunda maior queda do Ibovespa",
+   "titulo_en": "Hapvida falls 2.1% and closes at R$ 5.14, the second-biggest drop on the Ibovespa",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
+   "precoRef": 5.25
+  },
+  {
+   "tk": "BEEF3",
+   "data": "2026-12-30T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Minerva sobe 4,7% e fecha a R$ 3,79, a segunda maior alta do Ibovespa, em dia positivo para as empresas de carnes",
+   "titulo_en": "Minerva rises 4.7% and closes at R$ 3.79, the second-biggest gain on the Ibovespa, on a positive day for meat companies",
+   "fonte": "Monitor do Mercado",
+   "url": "https://monitordomercado.com.br/noticias/443975-ibovespa-bolsa-recua-ata-fed-caged",
+   "precoRef": 3.62
+  },
+  {
+   "tk": "AZZA3",
+   "data": "2026-12-30T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Azzas sobe 3,0% e fecha a R$ 14,52, a terceira maior alta do Ibovespa",
+   "titulo_en": "Azzas rises 3.0% and closes at R$ 14.52, the third-biggest gain on the Ibovespa",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
+   "precoRef": 14.1
+  },
+  {
+   "tk": "MGLU3",
+   "data": "2026-12-30T17:00:00-03:00",
+   "tom": "positiva",
+   "titulo": "Magazine Luiza sobe 2,6% e fecha a R$ 8,29, um dia depois de cair 19,8%",
+   "titulo_en": "Magazine Luiza rises 2.6% and closes at R$ 8.29, one day after falling 19.8%",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
+   "precoRef": 8.08
+  },
   {
    "tk": "MBRF3",
    "data": "2026-12-30T12:22:00-03:00",
    "tom": "positiva",
-   "titulo": "JPMorgan eleva o preço-alvo da MBRF de R$ 24 para R$ 24,50 e mantém a recomendação de compra, com expectativa de margens melhores na carne bovina nos Estados Unidos; a ação subia 6,3% no fim da manhã",
-   "titulo_en": "JPMorgan raises its MBRF target price from R$ 24 to R$ 24.50 and keeps its buy rating, expecting better beef margins in the United States; the stock was up 6.3% in the late morning",
+   "titulo": "JPMorgan eleva o preço-alvo da MBRF de R$ 24 para R$ 24,50 e mantém a recomendação de compra, com expectativa de margens melhores na carne bovina nos Estados Unidos; a ação subiu 7,9% e fechou a R$ 20,01, a maior alta do Ibovespa",
+   "titulo_en": "JPMorgan raises its MBRF target price from R$ 24 to R$ 24.50 and keeps its buy rating, expecting better beef margins in the United States; the stock rose 7.9% to close at R$ 20.01, the biggest gain on the Ibovespa",
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/jpmorgan-eleva-preco-alvo-de-jbs-e-mbrf-acoes-sobem-com-aposta-em-margens-nos-eua/",
    "precoRef": 18.54
@@ -310,106 +400,6 @@
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/",
    "precoRef": 41.04
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-24T07:48:00-03:00",
-   "tom": "positiva",
-   "titulo": "CSN assina contrato para vender a siderúrgica alemã Stahlwerk Thüringen ao grupo espanhol Megasa, em negócio que avalia a empresa em 550 milhões de euros; falta uma aprovação regulatória",
-   "titulo_en": "CSN signs a contract to sell German steelmaker Stahlwerk Thüringen to Spanish group Megasa, in a deal valuing the company at 550 million euros; one regulatory approval is pending",
-   "fonte": "Times Brasil",
-   "url": "https://timesbrasil.com.br/brasil/csn-assina-venda-de-siderurgica-na-alemanha-ao-grupo-espanhol-megasa-por-r-33-bilhoes-para-reduzir-endividamento/",
-   "precoRef": 2.97
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-23T23:28:00-03:00",
-   "tom": "neutra",
-   "titulo": "Petrobras fecha acordo com a EDF para construir uma usina eólica de 167,4 MW na Bahia, com 50% de participação e investimento total estimado em R$ 1,2 bilhão; início previsto para 2029, sujeito a aprovações",
-   "titulo_en": "Petrobras signs a deal with EDF to build a 167.4 MW wind farm in Bahia, with a 50% stake and total investment estimated at R$ 1.2 billion; start-up planned for 2029, subject to approvals",
-   "fonte": "Finance News",
-   "url": "https://financenews.com.br/2026/12/petrobras-e-edf-power-solutions-firmam-parceria-para-implantacao-de-usina-eolica-na-bahia/",
-   "precoRef": 41.04
-  },
-  {
-   "tk": "ENEV3",
-   "data": "2026-12-23T19:00:00-03:00",
-   "tom": "neutra",
-   "titulo": "Eneva aprova a emissão de R$ 3 bilhões em debêntures (títulos de dívida), em duas séries",
-   "titulo_en": "Eneva approves the issue of R$ 3 billion in debentures (debt securities), in two series",
-   "fonte": "Visno Invest",
-   "url": "https://visnoinvest.com.br/news/17355/eneva-enev3-emite-r-3-bi-em-debentures-na-15a-emissao",
-   "precoRef": 27.06
-  },
-  {
-   "tk": "PRIO3",
-   "data": "2026-12-23T18:46:00-03:00",
-   "tom": "positiva",
-   "titulo": "PRIO aprova R$ 1,15 bilhão em dividendos, cerca de R$ 1,46 por ação, para quem tiver a ação em 30 de dezembro, e um programa para recomprar até 74,3 milhões de ações; pagamento em 21 de janeiro de 2027",
-   "titulo_en": "PRIO approves R$ 1.15 billion in dividends, about R$ 1.46 per share, for shareholders of record on December 30, and a program to buy back up to 74.3 million shares; payment on January 21, 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi/",
-   "precoRef": 56.53
-  },
-  {
-   "tk": "AZZA3",
-   "data": "2026-12-23T17:28:00-03:00",
-   "tom": "neutra",
-   "titulo": "Acionistas da Azzas aprovam a separação da empresa em duas companhias listadas na Bolsa, Arezzo&Co e Soma, prevista para 1º de janeiro de 2027 e ainda sujeita a uma condição do acordo",
-   "titulo_en": "Azzas shareholders approve splitting the company into two listed companies, Arezzo&Co and Soma, scheduled for January 1, 2027 and still subject to a condition in the agreement",
-   "fonte": "BP Money",
-   "url": "https://bpmoney.com.br/negocios/empresas-na-bolsa/azza3-acionistas-azzas-2154-aprovam-cisao-soma/",
-   "precoRef": 13.85
-  },
-  {
-   "tk": "KLBN11",
-   "data": "2026-12-23T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Klabin sobe 3,8% e lidera as altas do Ibovespa, a R$ 14,06",
-   "titulo_en": "Klabin rises 3.8% and leads Ibovespa gains, at R$ 14.06",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-   "precoRef": 13.54
-  },
-  {
-   "tk": "POMO4",
-   "data": "2026-12-23T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Marcopolo sobe 3,7%, já descontado o dividendo de R$ 0,08, e tem a segunda maior alta do Ibovespa, a R$ 3,11",
-   "titulo_en": "Marcopolo rises 3.7%, adjusted for the R$ 0.08 dividend, the second-biggest Ibovespa gain, at R$ 3.11",
-   "fonte": "Suno",
-   "url": "https://www.suno.com.br/noticias/ibovespa-alta-natal-equipe-economica-trabuco/",
-   "precoRef": 3.08
-  },
-  {
-   "tk": "EMBJ3",
-   "data": "2026-12-23T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Embraer sobe 3,4% e fecha a R$ 115,47, entre as maiores altas do Ibovespa",
-   "titulo_en": "Embraer rises 3.4% to close at R$ 115.47, among the biggest Ibovespa gainers",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-   "precoRef": 111.65
-  },
-  {
-   "tk": "MGLU3",
-   "data": "2026-12-23T17:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Magazine Luiza sobe 3,2% e fecha a R$ 8,96, entre as maiores altas do Ibovespa",
-   "titulo_en": "Magazine Luiza rises 3.2% to close at R$ 8.96, among the biggest Ibovespa gainers",
-   "fonte": "Suno",
-   "url": "https://www.suno.com.br/noticias/ibovespa-alta-natal-equipe-economica-trabuco/",
-   "precoRef": 8.68
-  },
-  {
-   "tk": "HAPV3",
-   "data": "2026-12-23T17:00:00-03:00",
-   "tom": "negativa",
-   "titulo": "Hapvida cai 3,7% e fecha a R$ 5,16, a segunda maior queda do Ibovespa; em dezembro, a perda chega a 29,5%",
-   "titulo_en": "Hapvida falls 3.7% to close at R$ 5.16, the second-biggest Ibovespa drop; its December loss reaches 29.5%",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-   "precoRef": 5.36
   }
  ]
 }
