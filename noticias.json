@@ -9,7 +9,9 @@
    "titulo_en": "Santander Brasil approves R$ 1.25 billion in interest on equity (JCP), about R$ 0.33 per unit, for shareholders of record on January 11, with payment starting on the 20th; the amount will reduce the exchange ratio in the Spanish parent's offer",
    "fonte": "Times Brasil",
    "url": "https://timesbrasil.com.br/brasil/economia-brasileira/santander-brasil-pagara-r-125-bi-a-acionistas-e-mudara-condicoes-de-troca-de-acoes-com-matriz-espanhola/",
-   "precoRef": 27.4
+   "precoRef": 27.4,
+   "impacto": 2,
+   "tipo": "provento"
   },
   {
    "tk": "BRKM5",
@@ -19,7 +21,9 @@
    "titulo_en": "Braskem extends until March 31, 2027 its R$ 2.35 billion credit limit with Petrobras, used to buy raw materials with payment terms of up to 30 days",
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/braskem-prorroga-ate-marco-de-2027-acordo-de-credito-de-r-235-bilhoes-com-petrobras/",
-   "precoRef": 1.62
+   "precoRef": 1.62,
+   "impacto": 2,
+   "tipo": "fato"
   },
   {
    "tk": "PETR4",
@@ -29,7 +33,9 @@
    "titulo_en": "Petrobras receives R$ 14.86 billion from the government program that subsidizes diesel prices; for the year, including gasoline and cooking gas, the total reaches R$ 42.6 billion",
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-1486-bi-em-subvencao-ao-diesel/",
-   "precoRef": 41.8
+   "precoRef": 41.8,
+   "impacto": 2,
+   "tipo": "fato"
   },
   {
    "tk": "BRAV3",
@@ -39,7 +45,9 @@
    "titulo_en": "Brava Energia falls 4.0% and closes at R$ 10.75, the biggest drop on the Ibovespa, on the fifth straight day of falling oil prices",
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/",
-   "precoRef": 11.2
+   "precoRef": 11.2,
+   "impacto": 1,
+   "tipo": "preco"
   },
   {
    "tk": "VALE3",
@@ -49,7 +57,9 @@
    "titulo_en": "Vale falls 1.4% and closes at R$ 54.06, its lowest level in 52 weeks, tracking the drop in iron ore prices in China",
    "fonte": "Monitor do Mercado",
    "url": "https://monitordomercado.com.br/noticias/443975-ibovespa-bolsa-recua-ata-fed-caged",
-   "precoRef": 54.84
+   "precoRef": 54.84,
+   "impacto": 1,
+   "tipo": "preco"
   },
   {
    "tk": "HAPV3",
@@ -59,7 +69,9 @@
    "titulo_en": "Hapvida falls 2.1% and closes at R$ 5.14, the second-biggest drop on the Ibovespa",
    "fonte": "Suno",
    "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
-   "precoRef": 5.25
+   "precoRef": 5.25,
+   "impacto": 1,
+   "tipo": "preco"
   },
   {
    "tk": "BEEF3",
@@ -69,7 +81,9 @@
    "titulo_en": "Minerva rises 4.7% and closes at R$ 3.79, the second-biggest gain on the Ibovespa, on a positive day for meat companies",
    "fonte": "Monitor do Mercado",
    "url": "https://monitordomercado.com.br/noticias/443975-ibovespa-bolsa-recua-ata-fed-caged",
-   "precoRef": 3.62
+   "precoRef": 3.62,
+   "impacto": 1,
+   "tipo": "preco"
   },
   {
    "tk": "AZZA3",
@@ -79,7 +93,9 @@
    "titulo_en": "Azzas rises 3.0% and closes at R$ 14.52, the third-biggest gain on the Ibovespa",
    "fonte": "Suno",
    "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
-   "precoRef": 14.1
+   "precoRef": 14.1,
+   "impacto": 1,
+   "tipo": "preco"
   },
   {
    "tk": "MGLU3",
@@ -89,7 +105,9 @@
    "titulo_en": "Magazine Luiza rises 2.6% and closes at R$ 8.29, one day after falling 19.8%",
    "fonte": "Suno",
    "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
-   "precoRef": 8.08
+   "precoRef": 8.08,
+   "impacto": 1,
+   "tipo": "preco"
   },
   {
    "tk": "MBRF3",
@@ -99,7 +117,9 @@
    "titulo_en": "JPMorgan raises its MBRF target price from R$ 24 to R$ 24.50 and keeps its buy rating, expecting better beef margins in the United States; the stock rose 7.9% to close at R$ 20.01, the biggest gain on the Ibovespa",
    "fonte": "InfoMoney",
    "url": "https://www.infomoney.com.br/mercados/jpmorgan-eleva-preco-alvo-de-jbs-e-mbrf-acoes-sobem-com-aposta-em-margens-nos-eua/",
-   "precoRef": 18.54
+   "precoRef": 18.54,
+   "impacto": 2,
+   "tipo": "fato"
   },
   {
    "tk": "BBAS3",
@@ -109,7 +129,9 @@
    "titulo_en": "Citi keeps its sell rating on Banco do Brasil even after viewing Rossano Maranhão's nomination favorably; XP says it is still too early to gauge the effects of the change",
    "fonte": "Money Times",
    "url": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-ganha-folego-na-b3-com-rossano-maranhao-mas-o-que-fazer-com-a-acao-agora-miql/",
-   "precoRef": 14.92
+   "precoRef": 14.92,
+   "impacto": 2,
+   "tipo": "fato"
   },
   {
    "tk": "CSNA3",

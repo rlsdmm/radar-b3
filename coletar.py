@@ -164,6 +164,7 @@ def precos_agora():
     ibov = d[MERCADO["ibov"]].dropna() if MERCADO["ibov"] in d else []
     if len(ibov):
         dados["ibov"] = round(float(ibov.iloc[-1]), 2)
+        dados["ibovMm20"] = round(float(ibov.iloc[-20:].mean()), 2)  # média de 20 pregões: abaixo dela, mercado em baixa
     else:
         print("Ibovespa sem dados nesta coleta")
     return dados

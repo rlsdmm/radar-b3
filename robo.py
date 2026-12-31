@@ -1,12 +1,13 @@
 """Robôs de notícias: jogam na carteira simulada das salas do Radar B3 (dinheiro de mentira).
 
 São dois robôs, com as regras gravadas na carteira para a página mostrar:
-- Compra R$ 600 de uma ação quando entra uma notícia positiva sobre ela no noticias.json,
-  se tiver menos de 5 ações. O cauteloso só compra com fato novo (não vale "a ação subiu hoje"
-  nem anúncio de dividendo) e se a ação ainda não subiu mais de 2% desde a notícia; o apressado
-  compra de qualquer jeito.
-- Vende tudo da ação no que acontecer primeiro: notícia negativa dela, queda de 8% sobre o
-  preço pago, alta de 10%, ou 10 pregões desde a compra.
+- Cada notícia traz uma nota de impacto de 1 a 5 (campo impacto do noticias.json, dada por quem pesquisa).
+  O robô compra R$ 600 da ação com notícia positiva de nota alta o bastante, da maior nota para a menor.
+- Compra metade do valor quando o Ibovespa está abaixo da média de 20 pregões, e limita ações do mesmo setor.
+- Com 5 ações, troca a de menor nota se a notícia nova tiver nota maior.
+- Vende tudo da ação no que acontecer primeiro: notícia negativa dela com nota 3 ou mais (ou sem nota),
+  queda de 8% sobre o preço pago, recuo desde o pico depois de um bom ganho, ou 10 pregões desde a compra.
+- O cauteloso exige nota maior, só aceita fato novo e realiza o lucro antes; o apressado arrisca mais.
 - Dividendos e JCP entram no caixa na data ex (valor bruto, sem imposto) e contam no resultado da ação.
 - Só opera no pregão (10h às 17h55 em Brasília), pelo último preço coletado, e só se a coleta
   trouxe preço de hoje: em feriado não há preço novo e o robô fica parado.
@@ -20,14 +21,18 @@ import json, os, re, sys, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from coletar import SETOR, firebase_db
+
 AQUI = Path(__file__).parent
 DB_URL = "https://radar-b3-ibov-default-rtdb.firebaseio.com"
 BRT = timezone(timedelta(hours=-3))
-REGRAS = dict(valorCompra=600, maxPosicoes=5, maxAltaNoticia=5, stop=-8, alvo=10, maxPregoes=10, janelaHoras=24)
-# Dois robôs que só diferem na compra: o cauteloso filtra as notícias, o apressado compra em qualquer uma positiva.
+# trava: depois de ganhar `ativa`%, vende se o ganho recuar `recuo` pontos desde o pico
+REGRAS = dict(valorCompra=600, maxPosicoes=5, stop=-8, maxPregoes=10, janelaHoras=24, minNegativa=3)
 ROBOS = [
-    dict(id="robonoticias01", tipo="cauteloso", nome="Robô cauteloso", regras={**REGRAS, "maxAltaNoticia": 2, "tipos": ["fato"]}),
-    dict(id="robonoticias02", tipo="apressado", nome="Robô apressado", regras={**REGRAS, "maxAltaNoticia": None}),
+    dict(id="robonoticias01", tipo="cauteloso", nome="Robô cauteloso",
+         regras={**REGRAS, "minImpacto": 4, "tipos": ["fato"], "maxAltaNoticia": 2, "maxSetor": 1, "trava": dict(ativa=6, recuo=3)}),
+    dict(id="robonoticias02", tipo="apressado", nome="Robô apressado",
+         regras={**REGRAS, "minImpacto": 3, "tipos": ["fato", "provento"], "maxAltaNoticia": 5, "maxSetor": 2, "trava": dict(ativa=10, recuo=5)}),
 ]
 
 
@@ -60,6 +65,8 @@ PROVENTO = re.compile(r"\b(dividendos?|jcp)\b", re.I)
 
 def tipo_noticia(n):
     """'preco' (só conta que a ação subiu), 'provento' (dividendo/JCP) ou 'fato'."""
+    if n.get("tipo"):  # quem pesquisou já classificou; o título só decide nas notícias antigas
+        return n["tipo"]
     titulo = n.get("titulo", "")
     if SO_PRECO.search(titulo):
         return "preco"
@@ -74,18 +81,15 @@ def ms(iso):
     return int(datetime.fromisoformat(iso).timestamp() * 1000)
 
 
-def sem_nulos(d):
-    return {k: v for k, v in d.items() if v is not None}
-
-
 def nova_carteira(agora_ms, robo, ibov):
     return dict(ibovIni=ibov, nome=robo["nome"], robo=True, roboTipo=robo["tipo"], inicial=3000, caixa=3000, cdiPct=100, criadaEm=agora_ms,
-                posicoes={}, historico=[], log=[], vistas=[], regras=sem_nulos(robo["regras"]))
+                posicoes={}, historico=[], log=[], vistas=[], regras=robo["regras"])
 
 
-def decidir(cart, noticias, precos, agora_ms, regras, pregoes, div, rever_desde_ms=None):
+def decidir(cart, noticias, precos, agora_ms, regras, pregoes, div, setores, em_baixa, rever_desde_ms=None):
     """Aplica as regras. Devolve a carteira nova e as decisões desta rodada (sem gravar nada).
-    pregoes: dias com pregão; div: {ação: {data ex: valor por ação}}.
+    pregoes: dias com pregão; div: {ação: {data ex: valor por ação}}; setores: {ação: setor};
+    em_baixa: Ibovespa abaixo da média de 20 pregões.
     rever_desde_ms: olha de novo as notícias publicadas desde esse momento, mesmo as já vistas
     ou de antes do robô existir (usado uma vez, à mão, pelo workflow)."""
     c = json.loads(json.dumps(cart))
@@ -113,66 +117,81 @@ def decidir(cart, noticias, precos, agora_ms, regras, pregoes, div, rever_desde_
                 p["divs"] = p.get("divs", []) + [ex]
                 registrar(acao="dividendo", motivo="provento_recebido", tk=tk, qtd=p["qtd"], valor=total)
 
-    # 1) vendas
-    for tk, p in list(c["posicoes"].items()):
-        preco = precos.get(tk)
-        if not preco:
-            continue
-        ret = ((preco * p["qtd"] + p.get("div", 0)) / p["custo"] - 1) * 100
-        neg = next((n for n in novas if n["tk"] == tk and n.get("tom") == "negativa" and ms(n["data"]) >= p["desde"]), None)
-        motivo, extra = None, {}
-        if neg:
-            motivo, extra = "noticia_negativa", dict(titulo=neg.get("titulo"), titulo_en=neg.get("titulo_en"))
-        elif ret <= regras["stop"]:
-            motivo = "stop"
-        elif ret >= regras["alvo"]:
-            motivo = "alvo"
-        elif pregoes_entre(p["desde"], agora_ms, pregoes) >= regras["maxPregoes"]:
-            motivo = "tempo"
-        if motivo:
-            c["caixa"] = round(c["caixa"] + p["qtd"] * preco, 2)
-            del c["posicoes"][tk]
-            c["historico"].append(dict(t=agora_ms, tipo="venda", tk=tk, qtd=p["qtd"], preco=preco))
-            registrar(acao="venda", tk=tk, qtd=p["qtd"], preco=preco, motivo=motivo, ret=round(ret, 1), **extra)
+    def retorno(tk):
+        p = c["posicoes"][tk]
+        return ((precos[tk] * p["qtd"] + p.get("div", 0)) / p["custo"] - 1) * 100
 
-    # 2) compras (cada notícia só é olhada uma vez)
-    for n in novas:
+    def vender(tk, motivo, **extra):
+        ret = retorno(tk)
+        p = c["posicoes"].pop(tk)
+        c["caixa"] = round(c["caixa"] + p["qtd"] * precos[tk], 2)
+        c["historico"].append(dict(t=agora_ms, tipo="venda", tk=tk, qtd=p["qtd"], preco=precos[tk]))
+        registrar(acao="venda", tk=tk, qtd=p["qtd"], preco=precos[tk], motivo=motivo, ret=round(ret, 1), **extra)
+
+    # 1) vendas
+    trava = regras["trava"]
+    for tk, p in list(c["posicoes"].items()):
+        if not precos.get(tk):
+            continue
+        ret = retorno(tk)
+        p["pico"] = round(max(ret, p.get("pico", 0)), 2)
+        neg = next((n for n in novas if n["tk"] == tk and n.get("tom") == "negativa" and ms(n["data"]) >= p["desde"]
+                    and n.get("impacto", 5) >= regras["minNegativa"]), None)
+        if neg:
+            vender(tk, "noticia_negativa", titulo=neg.get("titulo"), titulo_en=neg.get("titulo_en"))
+        elif ret <= regras["stop"]:
+            vender(tk, "stop")
+        elif p["pico"] >= trava["ativa"] and p["pico"] - ret >= trava["recuo"]:
+            vender(tk, "trava", pico=round(p["pico"], 1))
+        elif pregoes_entre(p["desde"], agora_ms, pregoes) >= regras["maxPregoes"]:
+            vender(tk, "tempo")
+
+    # 2) compras, da maior nota para a menor (cada notícia só é olhada uma vez)
+    valor = regras["valorCompra"] / (2 if em_baixa else 1)
+    for n in sorted(novas, key=lambda n: -n.get("impacto", 0)):
         vistas.add(nid(n))
         if n.get("tom") != "positiva":
             continue
         if ms(n["data"]) < corte:
             continue  # notícia de antes do robô existir (ou de antes do período revisto)
-        tk, preco = n["tk"], precos.get(n["tk"])
-        base = dict(tk=tk, titulo=n.get("titulo"), titulo_en=n.get("titulo_en"))
-        if not preco:
-            registrar(acao="ignorou", motivo="sem_preco", **base)
-            continue
-        alta = round((preco / n["precoRef"] - 1) * 100, 1) if n.get("precoRef") else None
-        limite_alta = regras.get("maxAltaNoticia")
+        tk, preco, nota = n["tk"], precos.get(n["tk"]), n.get("impacto")
+        base = dict(tk=tk, titulo=n.get("titulo"), titulo_en=n.get("titulo_en"), nota=nota)
+        alta = round((preco / n["precoRef"] - 1) * 100, 1) if preco and n.get("precoRef") else None
         tipo = tipo_noticia(n)
-        if regras.get("tipos") and tipo not in regras["tipos"]:
-            registrar(acao="ignorou", motivo="tipo_" + tipo, **base)
-        elif alta is not None and limite_alta is not None and alta > limite_alta:
-            registrar(acao="ignorou", motivo="ja_subiu", alta=alta, **base)
-        elif tk in c["posicoes"]:
-            registrar(acao="ignorou", motivo="ja_tem", **base)
-        elif len(c["posicoes"]) >= regras["maxPosicoes"]:
-            registrar(acao="ignorou", motivo="limite", **base)
-        elif int(min(regras["valorCompra"], c["caixa"]) // preco) < 1:
-            registrar(acao="ignorou", motivo="sem_caixa", **base)
-        else:
-            qtd = int(min(regras["valorCompra"], c["caixa"]) // preco)
-            custo = round(qtd * preco, 2)
-            c["caixa"] = round(c["caixa"] - custo, 2)
-            c["posicoes"][tk] = dict(qtd=qtd, custo=custo, desde=agora_ms)
-            c["historico"].append(dict(t=agora_ms, tipo="compra", tk=tk, qtd=qtd, preco=preco))
-            registrar(acao="compra", motivo="noticia_positiva", qtd=qtd, preco=preco, alta=alta, **base)
+        cheio = len(c["posicoes"]) >= regras["maxPosicoes"]
+        # a mais fraca: menor nota e, no empate, pior resultado
+        fraca = min((t for t in c["posicoes"] if precos.get(t)), default=None,
+                    key=lambda t: (c["posicoes"][t].get("nota", 0), retorno(t))) if cheio else None
+        if fraca and c["posicoes"][fraca].get("nota", 0) >= (nota or 0):
+            fraca = None
+        mesmo_setor = sum(setores[t] == setores.get(tk) for t in c["posicoes"] if t != fraca)
+        disponivel = c["caixa"] + (c["posicoes"][fraca]["qtd"] * precos[fraca] if fraca else 0)
+        qtd = int(min(valor, disponivel) // preco) if preco else 0
+        motivo = ("sem_preco" if not preco else
+                  "tipo_" + tipo if tipo not in regras["tipos"] else
+                  "sem_nota" if nota is None else
+                  "nota_baixa" if nota < regras["minImpacto"] else
+                  "ja_subiu" if alta is not None and alta > regras["maxAltaNoticia"] else
+                  "ja_tem" if tk in c["posicoes"] else
+                  "limite" if cheio and not fraca else
+                  "setor" if mesmo_setor >= regras["maxSetor"] else
+                  "sem_caixa" if qtd < 1 else None)
+        if motivo:
+            registrar(acao="ignorou", motivo=motivo, alta=alta, **base)
+            continue
+        if fraca:
+            vender(fraca, "troca", por=tk)
+        custo = round(qtd * preco, 2)
+        c["caixa"] = round(c["caixa"] - custo, 2)
+        c["posicoes"][tk] = dict(qtd=qtd, custo=custo, desde=agora_ms, nota=nota)
+        c["historico"].append(dict(t=agora_ms, tipo="compra", tk=tk, qtd=qtd, preco=preco))
+        registrar(acao="compra", motivo="noticia_positiva", qtd=qtd, preco=preco, alta=alta, **base)
 
     ids_atuais = {nid(n) for n in noticias if n.get("tk") and n.get("data")}
     c["vistas"] = sorted(v for v in vistas if v in ids_atuais)
     c["log"] = (c["log"] + decisoes)[-60:]
     c["historico"] = c["historico"][-200:]
-    c["regras"] = sem_nulos(regras)
+    c["regras"] = regras
     c["rodouEm"] = agora_ms
     return c, decisoes
 
@@ -181,23 +200,24 @@ def brl(v):
     return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def texto_aviso(d, regras=REGRAS, nome="Robô"):
+def texto_aviso(d, regras, nome):
     """Título e mensagem do aviso no celular para uma compra ou venda do robô."""
     if d["acao"] == "compra":
         alta = d.get("alta")
         andou = f" A ação já tinha andado {alta:+.1f}% desde a notícia.".replace(".", ",", 1) if alta is not None else ""
         return (f"{nome} comprou {d['tk']}",
                 f"Comprou {d['qtd']} {d['tk']} a R$ {brl(d['preco'])} (R$ {brl(d['qtd'] * d['preco'])}). "
-                f"Notícia positiva: {d.get('titulo', '')}.{andou} Carteira simulada, dinheiro de mentira.")
+                f"Notícia positiva, nota {d['nota']} de 5: {d.get('titulo', '')}.{andou} Carteira simulada, dinheiro de mentira.")
     motivos = dict(noticia_negativa=f"notícia negativa: {d.get('titulo', '')}", stop=f"caiu além do limite de {abs(regras['stop'])}%",
-                   alvo=f"bateu a meta de +{regras['alvo']}%", tempo=f"completou {regras['maxPregoes']} pregões")
+                   trava=f"o ganho chegou a {d.get('pico')}% e recuou", troca=f"trocou por {d.get('por')}, com notícia mais forte",
+                   tempo=f"completou {regras['maxPregoes']} pregões")
     ret = f"{d['ret']:+.1f}%".replace(".", ",")
     return (f"{nome} vendeu {d['tk']} ({ret})",
             f"Vendeu {d['qtd']} {d['tk']} a R$ {brl(d['preco'])}. Motivo: {motivos.get(d['motivo'], d['motivo'])}. "
             f"Carteira simulada, dinheiro de mentira.")
 
 
-def avisar(decisoes, sala, robo=ROBOS[0]):
+def avisar(decisoes, sala, robo):
     """Manda um aviso no celular (app ntfy) para cada compra ou venda. O tópico fica no segredo NTFY_TOPIC."""
     topico = os.environ.get("NTFY_TOPIC", "").strip()
     if not topico:
@@ -242,10 +262,14 @@ def main():
                 print(f"{quem}: robô criado com R$ 3.000")
             elif not aberto:
                 print(f"{quem}: pregão fechado, nada a fazer")
+                if cart.get("regras") != robo["regras"] and not seco:  # a página mostra as regras gravadas
+                    firebase_db().reference(f"{caminho}/regras").set(robo["regras"])
+                    print(f"{quem}: regras atualizadas")
                 continue
             else:
                 cart, decisoes = decidir(cart, noticias, mercado["p"], agora_ms, robo["regras"],
-                                         mercado["pregoes"], mercado.get("div", {}), rever_desde)
+                                         mercado["pregoes"], mercado.get("div", {}), SETOR,
+                                         mercado["ibov"] < mercado["ibovMm20"], rever_desde)
                 cart["nome"], cart["roboTipo"] = robo["nome"], robo["tipo"]
             for d in decisoes:
                 print(f"{quem}: {d['acao']} {d['tk']} ({d['motivo']})")
@@ -254,8 +278,6 @@ def main():
             if seco:
                 print("(--seco) nada foi gravado")
                 continue
-            sys.path.insert(0, str(AQUI))
-            from coletar import firebase_db
             firebase_db().reference(caminho).set(cart)
             avisar(decisoes, sala, robo)
 
