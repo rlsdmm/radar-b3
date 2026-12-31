@@ -2,30 +2,31 @@
 
 São dois robôs, com as regras gravadas na carteira para a página mostrar:
 - Compra R$ 600 de uma ação quando entra uma notícia positiva sobre ela no noticias.json,
-  se tiver menos de 5 ações. O cauteloso só compra se a ação ainda não subiu mais de 5%
-  desde a notícia; o apressado compra de qualquer jeito.
+  se tiver menos de 5 ações. O cauteloso só compra com fato novo (não vale "a ação subiu hoje"
+  nem anúncio de dividendo) e se a ação ainda não subiu mais de 2% desde a notícia; o apressado
+  compra de qualquer jeito.
 - Vende tudo da ação no que acontecer primeiro: notícia negativa dela, queda de 8% sobre o
   preço pago, alta de 10%, ou 10 pregões desde a compra.
-- Só opera no pregão (dias úteis, 10h às 17h55 em Brasília), pelo último preço coletado.
+- Dividendos e JCP entram no caixa na data ex (valor bruto, sem imposto) e contam no resultado da ação.
+- Só opera no pregão (10h às 17h55 em Brasília), pelo último preço coletado, e só se a coleta
+  trouxe preço de hoje: em feriado não há preço novo e o robô fica parado.
 
 Uso:
   python robo.py            grava no Firebase (precisa de FIREBASE_SA e ROBO_SALAS)
   python robo.py --seco     só mostra o que faria, sem gravar (lê os dados públicos)
 ROBO_SALAS: códigos das salas separados por vírgula (fica num segredo do GitHub, não no código).
 """
-import json, os, sys, urllib.request
+import json, os, re, sys, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-
-import numpy as np
 
 AQUI = Path(__file__).parent
 DB_URL = "https://radar-b3-ibov-default-rtdb.firebaseio.com"
 BRT = timezone(timedelta(hours=-3))
 REGRAS = dict(valorCompra=600, maxPosicoes=5, maxAltaNoticia=5, stop=-8, alvo=10, maxPregoes=10, janelaHoras=24)
-# Dois robôs com as mesmas regras, menos uma: o apressado compra mesmo que a ação já tenha subido desde a notícia.
+# Dois robôs que só diferem na compra: o cauteloso filtra as notícias, o apressado compra em qualquer uma positiva.
 ROBOS = [
-    dict(id="robonoticias01", tipo="cauteloso", nome="Robô cauteloso", regras=REGRAS),
+    dict(id="robonoticias01", tipo="cauteloso", nome="Robô cauteloso", regras={**REGRAS, "maxAltaNoticia": 2, "tipos": ["fato"]}),
     dict(id="robonoticias02", tipo="apressado", nome="Robô apressado", regras={**REGRAS, "maxAltaNoticia": None}),
 ]
 
@@ -42,10 +43,27 @@ def pregao_aberto(agora):
     return a.weekday() < 5 and 10 <= h < 17 + 55 / 60
 
 
-def pregoes_entre(ms_ini, ms_fim):
-    d0 = datetime.fromtimestamp(ms_ini / 1000, BRT).date()
-    d1 = datetime.fromtimestamp(ms_fim / 1000, BRT).date()
-    return int(np.busday_count(d0, d1))
+def dia(ms_):
+    return f"{datetime.fromtimestamp(ms_ / 1000, BRT):%Y-%m-%d}"
+
+
+def pregoes_entre(ms_ini, ms_fim, pregoes):
+    """Quantos pregões houve depois do dia da compra, até hoje."""
+    return sum(dia(ms_ini) < d <= dia(ms_fim) for d in pregoes)
+
+
+# Título que começa contando a alta da ação ("Vale sobe 3%..."), e não a de um resultado ("Lucro da Vale sobe 10%")
+SO_PRECO = re.compile(r"^(?!.*\b(lucro|receita|produção|vendas|ebitda)\b.*\b(sobe|sobem|subir)\b)"
+                      r"[^;,]{0,40}\b(sobe|sobem|passa a subir|lidera as altas)\b", re.I)
+PROVENTO = re.compile(r"\b(dividendos?|jcp)\b", re.I)
+
+
+def tipo_noticia(n):
+    """'preco' (só conta que a ação subiu), 'provento' (dividendo/JCP) ou 'fato'."""
+    titulo = n.get("titulo", "")
+    if SO_PRECO.search(titulo):
+        return "preco"
+    return "provento" if PROVENTO.search(titulo) else "fato"
 
 
 def nid(n):
@@ -60,13 +78,14 @@ def sem_nulos(d):
     return {k: v for k, v in d.items() if v is not None}
 
 
-def nova_carteira(agora_ms, robo=ROBOS[0]):
-    return dict(nome=robo["nome"], robo=True, roboTipo=robo["tipo"], inicial=3000, caixa=3000, cdiPct=100, criadaEm=agora_ms,
+def nova_carteira(agora_ms, robo, ibov):
+    return dict(ibovIni=ibov, nome=robo["nome"], robo=True, roboTipo=robo["tipo"], inicial=3000, caixa=3000, cdiPct=100, criadaEm=agora_ms,
                 posicoes={}, historico=[], log=[], vistas=[], regras=sem_nulos(robo["regras"]))
 
 
-def decidir(cart, noticias, precos, agora_ms, regras=REGRAS, rever_desde_ms=None):
+def decidir(cart, noticias, precos, agora_ms, regras, pregoes, div, rever_desde_ms=None):
     """Aplica as regras. Devolve a carteira nova e as decisões desta rodada (sem gravar nada).
+    pregoes: dias com pregão; div: {ação: {data ex: valor por ação}}.
     rever_desde_ms: olha de novo as notícias publicadas desde esse momento, mesmo as já vistas
     ou de antes do robô existir (usado uma vez, à mão, pelo workflow)."""
     c = json.loads(json.dumps(cart))
@@ -84,12 +103,22 @@ def decidir(cart, noticias, precos, agora_ms, regras=REGRAS, rever_desde_ms=None
     novas = sorted((n for n in noticias if n.get("tk") and n.get("data") and nid(n) not in vistas
                     and ms(n["data"]) <= agora_ms), key=lambda n: ms(n["data"]))
 
+    # 0) dividendos: recebe quem comprou antes da data ex (cada data só uma vez)
+    for tk, p in c["posicoes"].items():
+        for ex, valor in sorted(div.get(tk, {}).items()):
+            if dia(p["desde"]) < ex <= dia(agora_ms) and ex not in p.get("divs", []):
+                total = round(p["qtd"] * valor, 2)
+                c["caixa"] = round(c["caixa"] + total, 2)
+                p["div"] = round(p.get("div", 0) + total, 2)
+                p["divs"] = p.get("divs", []) + [ex]
+                registrar(acao="dividendo", motivo="provento_recebido", tk=tk, qtd=p["qtd"], valor=total)
+
     # 1) vendas
     for tk, p in list(c["posicoes"].items()):
         preco = precos.get(tk)
         if not preco:
             continue
-        ret = (preco * p["qtd"] / p["custo"] - 1) * 100
+        ret = ((preco * p["qtd"] + p.get("div", 0)) / p["custo"] - 1) * 100
         neg = next((n for n in novas if n["tk"] == tk and n.get("tom") == "negativa" and ms(n["data"]) >= p["desde"]), None)
         motivo, extra = None, {}
         if neg:
@@ -98,7 +127,7 @@ def decidir(cart, noticias, precos, agora_ms, regras=REGRAS, rever_desde_ms=None
             motivo = "stop"
         elif ret >= regras["alvo"]:
             motivo = "alvo"
-        elif pregoes_entre(p["desde"], agora_ms) >= regras["maxPregoes"]:
+        elif pregoes_entre(p["desde"], agora_ms, pregoes) >= regras["maxPregoes"]:
             motivo = "tempo"
         if motivo:
             c["caixa"] = round(c["caixa"] + p["qtd"] * preco, 2)
@@ -120,7 +149,10 @@ def decidir(cart, noticias, precos, agora_ms, regras=REGRAS, rever_desde_ms=None
             continue
         alta = round((preco / n["precoRef"] - 1) * 100, 1) if n.get("precoRef") else None
         limite_alta = regras.get("maxAltaNoticia")
-        if alta is not None and limite_alta is not None and alta > limite_alta:
+        tipo = tipo_noticia(n)
+        if regras.get("tipos") and tipo not in regras["tipos"]:
+            registrar(acao="ignorou", motivo="tipo_" + tipo, **base)
+        elif alta is not None and limite_alta is not None and alta > limite_alta:
             registrar(acao="ignorou", motivo="ja_subiu", alta=alta, **base)
         elif tk in c["posicoes"]:
             registrar(acao="ignorou", motivo="ja_tem", **base)
@@ -184,16 +216,6 @@ def avisar(decisoes, sala, robo=ROBOS[0]):
             print("aviso falhou:", e)
 
 
-def precos_atuais():
-    acoes = ler("dados/acoes") or {}
-    precos = {tk: d["preco"] for tk, d in acoes.items() if d.get("preco")}
-    vivo = ler("dados/precos") or {}
-    ultima_coleta = max((d.get("precosEm", 0) for d in acoes.values()), default=0)
-    if vivo.get("p") and vivo.get("em", 0) > ultima_coleta:
-        precos.update(vivo["p"])
-    return precos
-
-
 def main():
     seco = "--seco" in sys.argv
     salas = [s.strip() for s in os.environ.get("ROBO_SALAS", "").split(",") if s.strip()]
@@ -202,26 +224,28 @@ def main():
         return
     agora = datetime.now(timezone.utc)
     agora_ms = int(agora.timestamp() * 1000)
-    aberto = pregao_aberto(agora)
+    mercado = ler("dados/precos")
+    # em feriado o último pregão da coleta não é o de hoje
+    aberto = pregao_aberto(agora) and mercado["pregoes"][-1] == dia(agora_ms)
     rever = int(sys.argv[sys.argv.index("--rever") + 1]) if "--rever" in sys.argv else 0
     rever_desde = agora_ms - rever * 86400_000 if rever > 0 else None
     if rever_desde:
         print(f"revendo as notícias dos últimos {rever} dias")
     noticias = json.loads((AQUI / "noticias.json").read_text(encoding="utf-8")).get("itens", [])
-    precos = precos_atuais()
     for i, sala in enumerate(salas, 1):
         for robo in ROBOS:
             quem = f"sala {i}, {robo['tipo']}"
             caminho = f"salas/{sala}/carteiras/{robo['id']}"
             cart = ler(caminho)
             if cart is None:
-                cart, decisoes = nova_carteira(agora_ms, robo), []
+                cart, decisoes = nova_carteira(agora_ms, robo, mercado["ibov"]), []
                 print(f"{quem}: robô criado com R$ 3.000")
             elif not aberto:
                 print(f"{quem}: pregão fechado, nada a fazer")
                 continue
             else:
-                cart, decisoes = decidir(cart, noticias, precos, agora_ms, robo["regras"], rever_desde)
+                cart, decisoes = decidir(cart, noticias, mercado["p"], agora_ms, robo["regras"],
+                                         mercado["pregoes"], mercado.get("div", {}), rever_desde)
                 cart["nome"], cart["roboTipo"] = robo["nome"], robo["tipo"]
             for d in decisoes:
                 print(f"{quem}: {d['acao']} {d['tk']} ({d['motivo']})")

@@ -135,9 +135,11 @@ def macro():
 
 
 def precos_agora():
-    """Preço atual das ações (para os preços ao vivo durante o pregão)."""
-    d = yf.download([t + ".SA" for t in SETOR], period="5d", interval="1d", auto_adjust=False,
-                    progress=False, threads=False)["Close"]
+    """Preço atual das ações (para os preços ao vivo durante o pregão), mais o que os robôs usam:
+    os dias que tiveram pregão, os dividendos/JCP por data ex e o Ibovespa."""
+    bruto = yf.download([t + ".SA" for t in SETOR] + [MERCADO["ibov"]], period="3mo", interval="1d",
+                        auto_adjust=False, actions=True, progress=False, threads=False)
+    d = bruto["Close"]
     p, pa = {}, {}  # preço atual e fechamento do pregão anterior (para a variação do dia)
     for t in SETOR:
         col = t + ".SA"
@@ -148,7 +150,23 @@ def precos_agora():
             if len(s) > 1:
                 pa[t] = round(float(s.iloc[-2]), 2)
     print(len(p), "preços ao vivo")
-    return dict(em=int(time.time() * 1000), p=p, pa=pa)
+    # dia de pregão = dia em que pelo menos metade das ações tem preço (feriado não aparece aqui)
+    acoes = d[[c for c in d.columns if c.endswith(".SA")]]
+    pregoes = [f"{x:%Y-%m-%d}" for x in acoes.index[acoes.notna().sum(axis=1) >= len(SETOR) / 2]]
+    div = {}
+    for t in SETOR:
+        if t + ".SA" in bruto["Dividends"]:
+            s = bruto["Dividends"][t + ".SA"]
+            s = s[s > 0]
+            if len(s):
+                div[t] = {f"{x:%Y-%m-%d}": round(float(v), 6) for x, v in s.items()}
+    dados = dict(em=int(time.time() * 1000), p=p, pa=pa, pregoes=pregoes, div=div)
+    ibov = d[MERCADO["ibov"]].dropna() if MERCADO["ibov"] in d else []
+    if len(ibov):
+        dados["ibov"] = round(float(ibov.iloc[-1]), 2)
+    else:
+        print("Ibovespa sem dados nesta coleta")
+    return dados
 
 
 def firebase_db():

@@ -473,14 +473,16 @@ pt:{
   sinceNews:"desde a notícia", today:"no dia", newsBadge:"Notícia {t} recente",
   rankHint:"Toque num participante para ver as ações dele.", rkNone:"Sem ações agora.", rkCash:"Dinheiro livre: {v}", rkLine:"{q} × {p} → {a}",
   botName:"Robô de notícias", bot_cauteloso:"Robô cauteloso", bot_apressado:"Robô apressado", roboTitle:"Como o {n} joga e o que ele fez",
-  roboR1:"Compra {v} de uma ação quando entra uma notícia positiva sobre ela, se a ação ainda não subiu mais de {a}% desde a notícia e ele tiver menos de {m} ações.",
+  roboR1:"Compra {v} de uma ação quando entra um fato novo positivo sobre ela (não vale \"a ação subiu hoje\" nem anúncio de dividendo), se a ação ainda não subiu mais de {a}% desde a notícia e ele tiver menos de {m} ações.",
   roboR1b:"Compra {v} de uma ação sempre que entra uma notícia positiva sobre ela, não importa quanto a ação já subiu, se ele tiver menos de {m} ações.",
   roboR2:"Vende tudo da ação no que acontecer primeiro: notícia negativa dela, queda de {s}% sobre o preço pago, alta de {g}% ou {p} pregões desde a compra.",
+  roboR4:"Recebe os dividendos das ações que tem (valor bruto, na data em que a ação passa a ser negociada sem eles).", roboIbov:"Desde {d}: robô {r}%, Ibovespa {i}%.",
   roboR3:"Só opera durante o pregão, pelo último preço coletado (a cada 15 minutos). As notícias chegam às 9h e às 13h. É tudo dinheiro de mentira.",
   roboStamp:"Última rodada: {d}", roboNone:"Ainda não fez nenhuma operação. Ele age quando entra uma notícia positiva nova, ou negativa de uma ação que ele tem.",
   lg_compra:"{d} · Comprou {q} {tk} a {p}. Notícia positiva: \"{n}\"", lg_compra_alta:" (a ação já tinha andado {a}% desde a notícia)",
   lg_venda:"{d} · Vendeu {q} {tk} a {p} ({r}%). ", lg_noticia_negativa:"Notícia negativa: \"{n}\"", lg_stop:"Caiu além do limite de {s}%.", lg_alvo:"Bateu a meta de +{g}%.", lg_tempo:"Completou {p} pregões.",
-  lg_ignorou:"{d} · Não comprou {tk}. ", lg_ja_subiu:"Já tinha subido {a}% desde a notícia \"{n}\".", lg_ja_tem:"Já tem essa ação.", lg_limite:"Já está com {m} ações.", lg_sem_caixa:"Sem dinheiro livre.", lg_sem_preco:"Sem preço para a ação."
+  lg_ignorou:"{d} · Não comprou {tk}. ", lg_ja_subiu:"Já tinha subido {a}% desde a notícia \"{n}\".", lg_ja_tem:"Já tem essa ação.", lg_limite:"Já está com {m} ações.", lg_sem_caixa:"Sem dinheiro livre.", lg_sem_preco:"Sem preço para a ação.",
+  lg_tipo_preco:"A notícia só conta que a ação subiu: \"{n}\".", lg_tipo_provento:"É anúncio de dividendo: \"{n}\".", lg_dividendo:"{d} · Recebeu {v} em dividendos de {q} {tk}."
 },
 en:{
   eyebrow:"Ibovespa · your criteria",
@@ -548,14 +550,16 @@ en:{
   sinceNews:"since the news", today:"on the day", newsBadge:"Recent {t} news",
   rankHint:"Tap a player to see their stocks.", rkNone:"No stocks right now.", rkCash:"Cash: {v}", rkLine:"{q} × {p} → {a}",
   botName:"News bot", bot_cauteloso:"Careful bot", bot_apressado:"Eager bot", roboTitle:"How the {n} plays and what it did",
-  roboR1:"Buys {v} of a stock when positive news about it comes in, if the stock has not risen more than {a}% since the news and it holds fewer than {m} stocks.",
+  roboR1:"Buys {v} of a stock when a new positive fact about it comes in (\"the stock rose today\" and dividend announcements do not count), if the stock has not risen more than {a}% since the news and it holds fewer than {m} stocks.",
   roboR1b:"Buys {v} of a stock whenever positive news about it comes in, no matter how much the stock has already risen, if it holds fewer than {m} stocks.",
   roboR2:"Sells the whole position on whatever comes first: negative news about it, a {s}% drop from the price paid, a {g}% gain, or {p} trading days since buying.",
+  roboR4:"Receives the dividends of the stocks it holds (gross amount, on the ex-dividend date).", roboIbov:"Since {d}: bot {r}%, Ibovespa {i}%.",
   roboR3:"Only trades during market hours, at the last collected price (every 15 minutes). News arrives at 9 am and 1 pm. It is all fake money.",
   roboStamp:"Last run: {d}", roboNone:"No trades yet. It acts when new positive news comes in, or negative news about a stock it holds.",
   lg_compra:"{d} · Bought {q} {tk} at {p}. Positive news: \"{n}\"", lg_compra_alta:" (the stock had already moved {a}% since the news)",
   lg_venda:"{d} · Sold {q} {tk} at {p} ({r}%). ", lg_noticia_negativa:"Negative news: \"{n}\"", lg_stop:"Fell past the {s}% limit.", lg_alvo:"Hit the +{g}% target.", lg_tempo:"Completed {p} trading days.",
-  lg_ignorou:"{d} · Did not buy {tk}. ", lg_ja_subiu:"It had already risen {a}% since the news \"{n}\".", lg_ja_tem:"Already holds it.", lg_limite:"Already holds {m} stocks.", lg_sem_caixa:"No cash available.", lg_sem_preco:"No price for the stock."
+  lg_ignorou:"{d} · Did not buy {tk}. ", lg_ja_subiu:"It had already risen {a}% since the news \"{n}\".", lg_ja_tem:"Already holds it.", lg_limite:"Already holds {m} stocks.", lg_sem_caixa:"No cash available.", lg_sem_preco:"No price for the stock.",
+  lg_tipo_preco:"The news only says the stock rose: \"{n}\".", lg_tipo_provento:"It is a dividend announcement: \"{n}\".", lg_dividendo:"{d} · Received {v} in dividends from {q} {tk}."
 }};
 const SETOR_EN={"Banco":"Banks","Seguros":"Insurance","Petróleo e gás":"Oil & gas","Mineração e siderurgia":"Mining & steel","Papel e celulose":"Pulp & paper",
   "Energia":"Utilities (power)","Saneamento":"Water & sanitation","Indústria":"Industrials","Shopping":"Shopping malls","Saúde":"Healthcare",
@@ -816,9 +820,10 @@ function renderRobo(){
     const det=document.createElement("details");det.className="robobox";det.open=ROBO_ABERTO.has(id);
     det.addEventListener("toggle",()=>det.open?ROBO_ABERTO.add(id):ROBO_ABERTO.delete(id));
     const regras=[cauteloso?t("roboR1",{v:R$v(g.valorCompra||600),a:g.maxAltaNoticia,m:g.maxPosicoes||5}):t("roboR1b",{v:R$v(g.valorCompra||600),m:g.maxPosicoes||5}),
-      t("roboR2",{s:Math.abs(g.stop??8),g:g.alvo??10,p:g.maxPregoes??10}),t("roboR3")];
+      t("roboR2",{s:Math.abs(g.stop??8),g:g.alvo??10,p:g.maxPregoes??10}),t("roboR4"),t("roboR3")];
+    const sg=x=>(x>0?"+":"")+dec(x), ib=AOVIVO&&AOVIVO.ibov&&bot.ibovIni?t("roboIbov",{d:dia(bot.criadaEm),r:sg((totalDe(bot)/bot.inicial-1)*100),i:sg((AOVIVO.ibov/bot.ibovIni-1)*100)}):"";
     det.innerHTML=`<summary>${esc(t("roboTitle",{n:nomeRobo(bot)}))}</summary><ul>${regras.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
-      <div class="sub">${esc(bot.rodouEm?t("roboStamp",{d:quando(bot.rodouEm)}):"")}</div><ol>${logRobo(bot,g)}</ol>`;
+      ${ib?`<p><b>${esc(ib)}</b></p>`:""}<div class="sub">${esc(bot.rodouEm?t("roboStamp",{d:quando(bot.rodouEm)}):"")}</div><ol>${logRobo(bot,g)}</ol>`;
     $("robos").appendChild(det);
   });
 }
@@ -828,6 +833,7 @@ function logRobo(bot,g){
     const n=LANG==="en"&&d.titulo_en?d.titulo_en:(d.titulo||""), base={d:quando(d.t),q:d.qtd,tk:d.tk,p:brl(d.preco),n};
     let s;
     if(d.acao==="compra")s=t("lg_compra",base)+(d.alta!=null?t("lg_compra_alta",{a:(d.alta>0?"+":"")+dec(d.alta)}):"");
+    else if(d.acao==="dividendo")s=t("lg_dividendo",{...base,v:R$(d.valor)});
     else if(d.acao==="venda")s=t("lg_venda",{...base,r:(d.ret>0?"+":"")+dec(d.ret)})+t("lg_"+d.motivo,{n,s:Math.abs(g.stop??8),g:g.alvo??10,p:g.maxPregoes??10});
     else s=t("lg_ignorou",base)+t("lg_"+d.motivo,{n,a:(d.alta>0?"+":"")+dec(d.alta),m:g.maxPosicoes||5});
     return `<li class="${esc(d.acao)}">${esc(s)}</li>`;
