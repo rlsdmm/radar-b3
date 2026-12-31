@@ -1,6 +1,42 @@
 {
- "atualizadoEm": 1798718623651,
+ "atualizadoEm": 1798733088165,
  "itens": [
+  {
+   "tk": "EMBJ3",
+   "data": "2026-12-31T12:35:00-03:00",
+   "tom": "neutra",
+   "titulo": "Companhias aéreas dos Estados Unidos pedem ao governo Trump que não aplique a tarifa de 10% proposta em novembro sobre aviões brasileiros, como os da Embraer; ainda não há decisão",
+   "titulo_en": "US airlines ask the Trump administration not to impose the 10% tariff proposed in November on Brazilian aircraft, such as Embraer's; no decision has been made yet",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+   "precoRef": 114.98,
+   "impacto": 2,
+   "tipo": "fato"
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-31T11:43:00-03:00",
+   "tom": "neutra",
+   "titulo": "Petrobras conclui a compra de uma área do campo de Argonauta, por R$ 700 milhões mais US$ 150 milhões, e passa a ter 98,11% da jazida compartilhada de Jubarte",
+   "titulo_en": "Petrobras completes the purchase of an area of the Argonauta field, for R$ 700 million plus US$ 150 million, and now holds 98.11% of the shared Jubarte reservoir",
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/petrobras-conclui-aquisicao-de-parte-do-campo-de-argonauta-na-bacia-de-campos/",
+   "precoRef": 41.8,
+   "impacto": 1,
+   "tipo": "fato"
+  },
+  {
+   "tk": "CSNA3",
+   "data": "2026-12-31T11:04:00-03:00",
+   "tom": "negativa",
+   "titulo": "CSN deu as ações da Sepetiba Tecon, seu terminal de contêineres no Rio, como garantia do adiantamento de R$ 1,13 bilhão da chinesa Huaxin; a informação saiu em comunicado da Huaxin e não estava no fato relevante da CSN",
+   "titulo_en": "CSN pledged its shares in Sepetiba Tecon, its container terminal in Rio, as collateral for the R$ 1.13 billion advance from China's Huaxin; the information came from a Huaxin statement and was not in CSN's regulatory filing",
+   "fonte": "InvestNews",
+   "url": "https://investnews.com.br/negocios/csn-terminal-garantia-huaxin-cimento/",
+   "precoRef": 3.19,
+   "impacto": 2,
+   "tipo": "fato"
+  },
   {
    "tk": "SANB11",
    "data": "2026-12-30T22:56:00-03:00",
@@ -23,6 +59,30 @@
    "url": "https://www.moneytimes.com.br/braskem-prorroga-ate-marco-de-2027-acordo-de-credito-de-r-235-bilhoes-com-petrobras/",
    "precoRef": 1.62,
    "impacto": 2,
+   "tipo": "fato"
+  },
+  {
+   "tk": "BRAV3",
+   "data": "2026-12-30T19:46:00-03:00",
+   "tom": "positiva",
+   "titulo": "Brava Energia conclui a venda à Petrobras de uma área do campo de Argonauta, acertada em abril; a empresa tem direito a 23% do total de R$ 700 milhões mais US$ 150 milhões, pago em três parcelas",
+   "titulo_en": "Brava Energia completes the sale to Petrobras of an area of the Argonauta field, agreed in April; the company is entitled to 23% of the total of R$ 700 million plus US$ 150 million, paid in three installments",
+   "fonte": "Ativo Virtual",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-brava-brav3-venda-de-argonauta-a-petrobras-e-concluida-veja-o-que-muda",
+   "precoRef": 10.75,
+   "impacto": 2,
+   "tipo": "fato"
+  },
+  {
+   "tk": "IGTI11",
+   "data": "2026-12-30T19:01:00-03:00",
+   "tom": "neutra",
+   "titulo": "Iguatemi conclui a captação de R$ 500 milhões em títulos de dívida imobiliária (CRI), com vencimento em 2031 e juros de 98,5% do DI",
+   "titulo_en": "Iguatemi completes a R$ 500 million raise in real estate debt securities (CRI), maturing in 2031 with interest at 98.5% of the DI rate",
+   "fonte": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/noticias/iguatemi-capta-500-milhoes-cri-debentures",
+   "precoRef": 22.86,
+   "impacto": 1,
    "tipo": "fato"
   },
   {
@@ -362,66 +422,6 @@
    "fonte": "Seu Dinheiro",
    "url": "https://www.seudinheiro.com/2026/empresas/prio-prio3-deve-distribuir-ate-25-do-seu-valor-de-mercado-aos-acionistas-e-dividendo-bilionario-foi-pouco-diz-btg-julw/",
    "precoRef": 56.53
-  },
-  {
-   "tk": "PRIO3",
-   "data": "2026-12-24T13:00:00-03:00",
-   "tom": "positiva",
-   "titulo": "Goldman Sachs e Morgan Stanley mantêm a recomendação de compra da PRIO depois do anúncio de dividendos e recompra, com preços-alvo de R$ 71,05 e R$ 80",
-   "titulo_en": "Goldman Sachs and Morgan Stanley keep their buy ratings on PRIO after the dividend and buyback announcement, with target prices of R$ 71.05 and R$ 80",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
-   "precoRef": 56.53
-  },
-  {
-   "tk": "CSNA3",
-   "data": "2026-12-24T12:35:00-03:00",
-   "tom": "positiva",
-   "titulo": "Recibos de ações da CSN sobem 4,65% em Nova York no começo da tarde, após o acordo para vender a siderúrgica alemã; a Bolsa brasileira está fechada hoje",
-   "titulo_en": "CSN depositary receipts rise 4.65% in New York in the early afternoon, after the deal to sell its German steelmaker; the Brazilian stock exchange is closed today",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/",
-   "precoRef": 2.97
-  },
-  {
-   "tk": "EQTL3",
-   "data": "2026-12-24T11:49:00-03:00",
-   "tom": "positiva",
-   "titulo": "Equatorial aprova acordo para o Itaú investir R$ 3,2 bilhões na Equatorial Distribuição, em troca de 14,07% do capital da subsidiária; a conclusão depende de condições do acordo",
-   "titulo_en": "Equatorial approves a deal for Itaú to invest R$ 3.2 billion in Equatorial Distribuição, in exchange for 14.07% of the subsidiary's capital; closing depends on conditions in the agreement",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria/",
-   "precoRef": 34.98
-  },
-  {
-   "tk": "EQTL3",
-   "data": "2026-12-24T11:49:00-03:00",
-   "tom": "positiva",
-   "titulo": "Equatorial aprova R$ 98,9 milhões em JCP, com pagamento até o fim de 2027",
-   "titulo_en": "Equatorial approves R$ 98.9 million in interest on equity (JCP), to be paid by the end of 2027",
-   "fonte": "InfoMoney",
-   "url": "https://www.infomoney.com.br/mercados/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria/",
-   "precoRef": 34.98
-  },
-  {
-   "tk": "PRIO3",
-   "data": "2026-12-24T11:30:00-03:00",
-   "tom": "negativa",
-   "titulo": "Governo prorroga por mais 60 dias, a partir de 1º de janeiro, o imposto de 12% sobre a exportação de petróleo; a PRIO vende quase toda a sua produção para fora do país",
-   "titulo_en": "Government extends the 12% tax on oil exports for another 60 days, from January 1; PRIO sells almost all of its output abroad",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/",
-   "precoRef": 56.53
-  },
-  {
-   "tk": "PETR4",
-   "data": "2026-12-24T11:06:00-03:00",
-   "tom": "positiva",
-   "titulo": "Plataforma P-79 da Petrobras, no campo de Búzios, atinge a capacidade de 180 mil barris de petróleo por dia, mais de dois meses antes do previsto",
-   "titulo_en": "Petrobras's P-79 platform, in the Búzios field, reaches its capacity of 180,000 barrels of oil per day, more than two months ahead of schedule",
-   "fonte": "Money Times",
-   "url": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/",
-   "precoRef": 41.04
   }
  ]
 }
