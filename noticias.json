@@ -1,6 +1,30 @@
 {
- "atualizadoEm": 1798733088165,
+ "atualizadoEm": 1798805062673,
  "itens": [
+  {
+   "tk": "BBAS3",
+   "data": "2026-12-31T14:18:00-03:00",
+   "tom": "neutra",
+   "titulo": "Cielo, controlada por Bradesco e Banco do Brasil, adia de 2026 para 31 de dezembro de 2027 o pagamento de R$ 3,415 bilhões em dividendos aos dois bancos; é o segundo adiamento",
+   "titulo_en": "Cielo, controlled by Bradesco and Banco do Brasil, postpones from 2026 to December 31, 2027 the payment of R$ 3.415 billion in dividends to the two banks; it is the second postponement",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/cielo-adia-dividendos-bilhoes-bradesco-banco-do-brasil/",
+   "precoRef": 14.82,
+   "impacto": 1,
+   "tipo": "fato"
+  },
+  {
+   "tk": "BBDC4",
+   "data": "2026-12-31T14:18:00-03:00",
+   "tom": "neutra",
+   "titulo": "Cielo, controlada por Bradesco e Banco do Brasil, adia de 2026 para 31 de dezembro de 2027 o pagamento de R$ 3,415 bilhões em dividendos aos dois bancos; é o segundo adiamento",
+   "titulo_en": "Cielo, controlled by Bradesco and Banco do Brasil, postpones from 2026 to December 31, 2027 the payment of R$ 3.415 billion in dividends to the two banks; it is the second postponement",
+   "fonte": "Suno",
+   "url": "https://www.suno.com.br/noticias/cielo-adia-dividendos-bilhoes-bradesco-banco-do-brasil/",
+   "precoRef": 14.01,
+   "impacto": 1,
+   "tipo": "fato"
+  },
   {
    "tk": "EMBJ3",
    "data": "2026-12-31T12:35:00-03:00",
@@ -98,6 +122,18 @@
    "tipo": "fato"
   },
   {
+   "tk": "MOTV3",
+   "data": "2026-12-30T18:47:00-03:00",
+   "tom": "positiva",
+   "titulo": "Motiva assina aditivo que inclui mais 66,89 km da BR-101 em Santa Catarina na sua concessão, com cerca de R$ 5 bilhões em obras e aumento médio do pedágio de 19,1% ao ano acima da inflação até 2033; a data de início ainda não foi definida",
+   "titulo_en": "Motiva signs an amendment adding 66.89 km of the BR-101 highway in Santa Catarina to its concession, with about R$ 5 billion in works and average toll increases of 19.1% per year above inflation until 2033; the start date has not been set yet",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/motiva-assume-trecho-da-br-101-em-sc-com-r-5-bi-em-investimentos/",
+   "precoRef": 15.92,
+   "impacto": 2,
+   "tipo": "fato"
+  },
+  {
    "tk": "BRAV3",
    "data": "2026-12-30T17:00:00-03:00",
    "tom": "negativa",
@@ -168,6 +204,42 @@
    "precoRef": 8.08,
    "impacto": 1,
    "tipo": "preco"
+  },
+  {
+   "tk": "PETR4",
+   "data": "2026-12-30T16:12:00-03:00",
+   "tom": "negativa",
+   "titulo": "ANP recusa o plano da Petrobras de adequar só em 2032 a unidade de gás de Caraguatatuba (SP) e pede até 15 de janeiro um cronograma mais rápido; a unidade pode seguir operando em janeiro",
+   "titulo_en": "Oil and gas regulator ANP rejects Petrobras's plan to bring its Caraguatatuba (SP) gas unit up to standard only in 2032 and asks for a faster schedule by January 15; the unit may keep operating in January",
+   "fonte": "eixos",
+   "url": "https://eixos.com.br/gas-natural/mercado-de-gas/anp-recusa-proposta-da-petrobras-e-volta-a-cobrar-antecipacao-da-adequacao-da-utgca/",
+   "precoRef": 42.11,
+   "impacto": 1,
+   "tipo": "fato"
+  },
+  {
+   "tk": "PCAR3",
+   "data": "2026-12-30T15:09:00-03:00",
+   "tom": "positiva",
+   "titulo": "GPA fecha acordo com a Receita e a PGFN para quitar R$ 10,3 bilhões em dívidas e disputas tributárias por R$ 2,47 bilhões, em até 85 parcelas; a marca Pão de Açúcar entra como garantia",
+   "titulo_en": "GPA reaches a deal with Brazil's federal tax authorities to settle R$ 10.3 billion in tax debts and disputes for R$ 2.47 billion, in up to 85 installments; the Pão de Açúcar brand is pledged as collateral",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/gpa-fecha-acordo-e-tera-desconto-de-759-em-divida-tributaria-de-r-103-bi/",
+   "precoRef": 4.2,
+   "impacto": 3,
+   "tipo": "fato"
+  },
+  {
+   "tk": "ASAI3",
+   "data": "2026-12-30T15:09:00-03:00",
+   "tom": "neutra",
+   "titulo": "Assaí vira fiador de R$ 2,42 bilhões no acordo tributário do GPA: só paga se o GPA não pagar, e recebe contragarantias; em troca, vai encerrar a arbitragem contra GPA e Casino",
+   "titulo_en": "Assaí becomes guarantor of R$ 2.42 billion in GPA's tax deal: it pays only if GPA does not, and receives counter-guarantees; as a result, it will end the arbitration against GPA and Casino",
+   "fonte": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/gpa-fecha-acordo-e-tera-desconto-de-759-em-divida-tributaria-de-r-103-bi/",
+   "precoRef": 10.28,
+   "impacto": 2,
+   "tipo": "fato"
   },
   {
    "tk": "MBRF3",
@@ -412,16 +484,6 @@
    "fonte": "TradeMap",
    "url": "https://trademap.com.br/noticias/news-8751105",
    "precoRef": 36.26
-  },
-  {
-   "tk": "PRIO3",
-   "data": "2026-12-24T18:01:00-03:00",
-   "tom": "positiva",
-   "titulo": "BTG mantém a recomendação de compra da PRIO e vê espaço para distribuir de 20% a 25% do valor de mercado em 2027, com Brent entre US$ 70 e US$ 80; o banco considera pequeno o dividendo de R$ 1,15 bilhão",
-   "titulo_en": "BTG keeps its buy rating on PRIO and sees room to distribute 20% to 25% of its market value in 2027, with Brent between US$ 70 and US$ 80; the bank considers the R$ 1.15 billion dividend small",
-   "fonte": "Seu Dinheiro",
-   "url": "https://www.seudinheiro.com/2026/empresas/prio-prio3-deve-distribuir-ate-25-do-seu-valor-de-mercado-aos-acionistas-e-dividendo-bilionario-foi-pouco-diz-btg-julw/",
-   "precoRef": 56.53
   }
  ]
 }
