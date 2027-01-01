@@ -1,6 +1,18 @@
 {
- "atualizadoEm": 1798805062673,
+ "atualizadoEm": 1798819581431,
  "itens": [
+  {
+   "tk": "PETR4",
+   "data": "2027-01-01T10:48:00-03:00",
+   "tom": "neutra",
+   "titulo": "Petrobras reduz em 20,9% o preço do querosene de aviação vendido às distribuidoras a partir de 1º de janeiro, R$ 1,41 a menos por litro; o ajuste é mensal e segue fórmula prevista em contrato",
+   "titulo_en": "Petrobras cuts the price of jet fuel sold to distributors by 20.9% from January 1, R$ 1.41 less per liter; the adjustment is monthly and follows a formula set in contracts",
+   "fonte": "Investing.com / Reuters",
+   "url": "https://br.investing.com/news/commodities-news/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras-2163621",
+   "precoRef": 41.8,
+   "impacto": 1,
+   "tipo": "fato"
+  },
   {
    "tk": "BBAS3",
    "data": "2026-12-31T14:18:00-03:00",
